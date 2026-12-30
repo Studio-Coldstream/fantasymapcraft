@@ -1,0 +1,105 @@
+[
+  {
+    "why": "Future package drawings retain fixed physical kinds and explicitly use their built-in fallback.",
+    "tool": "map.new",
+    "args": {
+      "kind": "battle",
+      "seed": 53,
+      "title": "Future drawings",
+      "cells": [
+        12,
+        8
+      ],
+      "ground": "grass"
+    }
+  },
+  {
+    "tool": "battle.room",
+    "args": {
+      "corners": [
+        [
+          -192,
+          -128
+        ],
+        [
+          192,
+          -128
+        ],
+        [
+          192,
+          128
+        ],
+        [
+          -192,
+          128
+        ]
+      ],
+      "floor": "flagstone",
+      "material": "stone"
+    },
+    "as": "room"
+  },
+  {
+    "tool": "surface.draw",
+    "args": {
+      "kind": "dirt",
+      "outline": [
+        [
+          224,
+          -64
+        ],
+        [
+          320,
+          -64
+        ],
+        [
+          320,
+          64
+        ],
+        [
+          224,
+          64
+        ]
+      ]
+    },
+    "as": "surface"
+  },
+  {
+    "set": "/packs",
+    "packs": [
+      "battle-stone-and-timber",
+      "community.test-pack"
+    ]
+  },
+  {
+    "set": "/settings/ground_drawn_as",
+    "to": {
+      "pack": "community.test-pack",
+      "id": "ground.later"
+    }
+  },
+  {
+    "set": "/content/payload/wall_plan/walls/0/drawn_as",
+    "to": {
+      "pack": "community.test-pack",
+      "id": "wall.later"
+    },
+    "of": "$room/ids/object"
+  },
+  {
+    "set": "/content/payload/wall_plan/rooms/0/drawn_as",
+    "to": {
+      "pack": "community.test-pack",
+      "id": "floor.later"
+    },
+    "of": "$room/ids/object"
+  },
+  {
+    "set": "/content/payload/surface/drawn_as",
+    "to": {
+      "pack": "community.test-pack",
+      "id": "surface.later"
+    },
+    "of": "$surface/ids/object"
+  }
+]

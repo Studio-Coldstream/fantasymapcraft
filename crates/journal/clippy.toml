@@ -1,0 +1,55 @@
+# Clippy reads only the nearest clippy.toml: this file repeats every entry of the root one and adds
+# the I/O bans (architecture §1.1). `cargo xtask layers` checks both.
+
+allow-unwrap-in-tests = true
+allow-expect-in-tests = true
+allow-panic-in-tests = true
+allow-indexing-slicing-in-tests = true
+
+disallowed-types = [
+    # root
+    { path = "std::sync::Mutex", reason = "use fantasymapcraft_platform::sync::Mutex, which times out instead of hanging" },
+    { path = "std::sync::MutexGuard", reason = "use fantasymapcraft_platform::sync::MutexGuard" },
+    # I/O: only `platform` talks to the operating system; this crate receives capabilities and clocks.
+    { path = "std::fs::File", reason = "file access goes through base::io capabilities" },
+    { path = "std::fs::OpenOptions", reason = "file access goes through base::io capabilities" },
+    { path = "std::fs::DirBuilder", reason = "file access goes through base::io capabilities" },
+    { path = "std::net::TcpStream", reason = "no network access below platform" },
+    { path = "std::net::TcpListener", reason = "no network access below platform" },
+    { path = "std::net::UdpSocket", reason = "no network access below platform" },
+    { path = "std::process::Command", reason = "no processes below platform" },
+    { path = "std::time::Instant", reason = "time comes from an injected base::Clock" },
+    { path = "std::time::SystemTime", reason = "time comes from an injected base::Clock" },
+]
+
+disallowed-methods = [
+    { path = "std::fs::read", reason = "file access goes through base::io capabilities" },
+    { path = "std::fs::read_to_string", reason = "file access goes through base::io capabilities" },
+    { path = "std::fs::write", reason = "file access goes through base::io capabilities" },
+    { path = "std::fs::read_dir", reason = "file access goes through base::io capabilities" },
+    { path = "std::fs::metadata", reason = "file access goes through base::io capabilities" },
+    { path = "std::fs::symlink_metadata", reason = "file access goes through base::io capabilities" },
+    { path = "std::fs::canonicalize", reason = "file access goes through base::io capabilities" },
+    { path = "std::fs::create_dir", reason = "file access goes through base::io capabilities" },
+    { path = "std::fs::create_dir_all", reason = "file access goes through base::io capabilities" },
+    { path = "std::fs::remove_file", reason = "file access goes through base::io capabilities" },
+    { path = "std::fs::remove_dir", reason = "file access goes through base::io capabilities" },
+    { path = "std::fs::remove_dir_all", reason = "file access goes through base::io capabilities" },
+    { path = "std::fs::rename", reason = "file access goes through base::io capabilities" },
+    { path = "std::fs::copy", reason = "file access goes through base::io capabilities" },
+    { path = "std::fs::hard_link", reason = "file access goes through base::io capabilities" },
+    { path = "std::fs::read_link", reason = "file access goes through base::io capabilities" },
+    { path = "std::fs::set_permissions", reason = "file access goes through base::io capabilities" },
+    { path = "std::path::Path::metadata", reason = "file access goes through base::io capabilities" },
+    { path = "std::path::Path::symlink_metadata", reason = "file access goes through base::io capabilities" },
+    { path = "std::path::Path::exists", reason = "file access goes through base::io capabilities" },
+    { path = "std::path::Path::try_exists", reason = "file access goes through base::io capabilities" },
+    { path = "std::path::Path::is_file", reason = "file access goes through base::io capabilities" },
+    { path = "std::path::Path::is_dir", reason = "file access goes through base::io capabilities" },
+    { path = "std::path::Path::is_symlink", reason = "file access goes through base::io capabilities" },
+    { path = "std::path::Path::read_dir", reason = "file access goes through base::io capabilities" },
+    { path = "std::path::Path::read_link", reason = "file access goes through base::io capabilities" },
+    { path = "std::path::Path::canonicalize", reason = "file access goes through base::io capabilities" },
+    { path = "std::process::exit", reason = "no processes below platform" },
+    { path = "std::process::abort", reason = "no processes below platform" },
+]

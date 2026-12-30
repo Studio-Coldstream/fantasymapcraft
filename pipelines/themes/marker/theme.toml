@@ -1,0 +1,366 @@
+# Marker, a World theme (D273, D279; its drawings approved, D280): after the owner's own hand-drawn black and white map, whose style they gave for use. One
+# thick black pen with round ends on white paper, and one flat grey: no hatching, no texture, no tapering. The light comes
+# from the upper right, so the grey is on the left of a mountain.
+#
+# Palettes are authored in Oklab ([L, a, b]); `packtool check palette marker` holds them to E7. Bodies (land, crowns) are
+# the paper; the sea has the palest grey that is told from the land (the biome group asks for 0.05).
+
+id = "marker"
+name = "Marker"
+mode = "world"
+
+[palette]
+id = "marker-black"
+name = "Marker, Black and white"
+
+[palette.roles]
+paper = { oklab = [1.0, 0.0, 0.0] }
+ground = { oklab = [1.0, 0.0, 0.0] }
+sea = { oklab = [0.94, 0.0, 0.0] }
+# The one grey: a mountain's side, the patch under a hill, open ground.
+shade = { oklab = [0.80, 0.0, 0.0] }
+forest = { oklab = [1.0, 0.0, 0.0] }
+forest_shade = { oklab = [0.80, 0.0, 0.0] }
+ink = { oklab = [0.16, 0.0, 0.0] }
+water_ink = { oklab = [0.16, 0.0, 0.0] }
+settlement = { oklab = [0.16, 0.0, 0.0] }
+# Realms: Pencil's washes.
+realm_1 = { oklab = [0.7149, 0.0966, 0.0883] }  # #e7865e
+realm_2 = { oklab = [0.7267, -0.0280, -0.1271] }  # #71a8f7
+realm_3 = { oklab = [0.7844, -0.0626, 0.0499] }  # #9cc696
+realm_4 = { oklab = [0.7881, 0.0509, -0.0436] }  # #cdadd5
+realm_5 = { oklab = [0.7882, 0.0289, 0.1165] }  # #e6af5b
+realm_6 = { oklab = [0.8698, -0.0580, -0.0429] }  # #9de1f3
+realm_7 = { oklab = [0.7175, 0.1072, -0.0647] }  # #cf86ca
+realm_8 = { oklab = [0.7089, 0.0068, 0.0188] }  # #a99f94
+
+# Biomes (R5 BI1): Pencil's soft washes of ground colour.
+biome_grass = { oklab = [0.8710, -0.0301, 0.0520] }  # #cfdbaf
+biome_forest = { oklab = [0.7964, -0.0362, 0.0620] }  # #b6c490
+biome_farmland = { oklab = [0.9095, -0.0088, 0.1009] }  # #f6e192
+biome_marsh = { oklab = [0.8209, -0.0475, -0.0023] }  # #a3cfc7
+biome_desert = { oklab = [0.8563, 0.0083, 0.1048] }  # #efcb7d
+biome_highland = { oklab = [0.7476, 0.0189, 0.0379] }  # #c1a892
+biome_tundra = { oklab = [0.9159, -0.0095, -0.0369] }  # #d3e5fd
+biome_waste = { oklab = [0.7454, 0.0011, -0.0160] }  # #a9acb7
+
+[palette.print]
+paper = { grey = 255 }
+ground = { grey = 255 }
+sea = { grey = 255, pattern = "water-lines" }
+shade = { grey = 200, pattern = "stipple" }
+forest = { grey = 255 }
+forest_shade = { grey = 225 }
+ink = { grey = 20 }
+water_ink = { grey = 40 }
+settlement = { grey = 20 }
+realm_1 = { grey = 170, pattern = "border-dash" }
+realm_2 = { grey = 170, pattern = "border-dot" }
+realm_3 = { grey = 170, pattern = "border-dash-dot" }
+realm_4 = { grey = 170, pattern = "border-long-dash" }
+realm_5 = { grey = 170, pattern = "border-dash-dot-dot" }
+realm_6 = { grey = 170, pattern = "border-double" }
+realm_7 = { grey = 170, pattern = "border-tick" }
+realm_8 = { grey = 170, pattern = "border-cross" }
+biome_grass = { grey = 216 }
+biome_forest = { grey = 212, pattern = "stipple" }
+biome_farmland = { grey = 212, pattern = "hatch" }
+biome_marsh = { grey = 174, pattern = "hatch" }
+biome_desert = { grey = 250, pattern = "hatch" }
+biome_highland = { grey = 174, pattern = "stipple" }
+biome_tundra = { grey = 250, pattern = "stipple" }
+biome_waste = { grey = 178 }
+
+# Symbols: every one is drawn by `marker.draw` (pipelines/packtool/src/gen/marker/), `kind` saying what. Lengths are grid
+# quanta of the box (1/1024 map unit, the box 4x its map size); widths and heights are shares of it. The pen is as wide in
+# every box, so a tree is a small ring in the same line as a castle, as when one pen draws a whole map.
+[symbols]
+seeds = [1, 6]
+
+# 1100 quanta of pen (275 on the map), nearly even; a hand that wavers slowly; blunt round ends.
+[symbols.hand]
+weight = 1100.0
+variation = 0.12
+wobble = 130.0
+wavelength = 3600.0
+taper = 0.0
+hatch_angle = 0.0
+hatch_spacing = 400.0
+stipple = 400.0
+light = [1.0, -1.0]
+view = "oblique"
+step = 160.0
+tolerance = 0.02
+
+[[symbols.slot]]
+id = "terrain.mountain"
+generator = "marker.draw"
+
+[symbols.slot.params]
+kind = "mountain"
+width = [0.68, 0.88]
+height = [0.62, 0.88]
+placed = { name = "mountain", group = "range", size = [14336, 14848], base_y = 14144, footprint = 640 }
+
+[[symbols.slot]]
+id = "terrain.range.left"
+generator = "marker.draw"
+seeds = [1, 4]
+
+[symbols.slot.params]
+kind = "range_left"
+width = [0.88, 0.92]
+height = [0.76, 0.88]
+placed = { name = "range-left", group = "range", size = [28672, 14848], base_y = 14144, footprint = 640 }
+
+[[symbols.slot]]
+id = "terrain.range.middle"
+generator = "marker.draw"
+seeds = [1, 4]
+
+[symbols.slot.params]
+kind = "range_middle"
+width = [0.88, 0.92]
+height = [0.76, 0.88]
+placed = { name = "range-middle", group = "range", size = [28672, 14848], base_y = 14144, footprint = 640 }
+
+[[symbols.slot]]
+id = "terrain.range.right"
+generator = "marker.draw"
+seeds = [1, 4]
+
+[symbols.slot.params]
+kind = "range_right"
+width = [0.88, 0.92]
+height = [0.76, 0.88]
+placed = { name = "range-right", group = "range", size = [28672, 14848], base_y = 14144, footprint = 640 }
+
+[[symbols.slot]]
+id = "terrain.hill"
+generator = "marker.draw"
+
+[symbols.slot.params]
+kind = "hill"
+width = [0.66, 0.88]
+height = [0.34, 0.56]
+placed = { name = "hill", size = [16384, 7680], base_y = 6976, footprint = 640 }
+
+[[symbols.slot]]
+id = "terrain.plain"
+generator = "marker.draw"
+
+[symbols.slot.params]
+kind = "plain"
+width = [0.6, 0.92]
+height = [0.2, 0.4]
+placed = { name = "plain", size = [24576, 4608], base_y = 3904, footprint = 640 }
+
+[[symbols.slot]]
+id = "terrain.marsh"
+generator = "marker.draw"
+
+[symbols.slot.params]
+kind = "marsh"
+width = [0.72, 0.88]
+height = [0.78, 0.88]
+placed = { name = "marsh", size = [14336, 14848], base_y = 14144, footprint = 640 }
+
+[[symbols.slot]]
+id = "tree.broadleaf"
+generator = "marker.draw"
+
+[symbols.slot.params]
+kind = "broadleaf"
+width = [0.54, 0.7]
+height = [0.46, 0.64]
+stem = 0.3
+placed = { name = "broadleaf", group = "forest", size = [6144, 7680], base_y = 6976, footprint = 640 }
+
+[[symbols.slot]]
+id = "tree.conifer"
+generator = "marker.draw"
+
+[symbols.slot.params]
+kind = "conifer"
+width = [0.54, 0.7]
+height = [0.5, 0.66]
+stem = 0.35
+placed = { name = "conifer", group = "forest", size = [6144, 7680], base_y = 6976, footprint = 640 }
+
+[[symbols.slot]]
+id = "place.hamlet"
+generator = "marker.draw"
+seeds = [1, 4]
+
+[symbols.slot.params]
+kind = "dot"
+width = [0.42, 0.6]
+height = [0.42, 0.62]
+placed = { name = "hamlet", size = [6144, 6656], base_y = 5952, footprint = 640 }
+
+[[symbols.slot]]
+id = "place.village"
+generator = "marker.draw"
+seeds = [2, 5]
+
+[symbols.slot.params]
+kind = "village"
+width = [0.5, 0.8]
+height = [0.5, 0.8]
+placed = { name = "village", size = [10240, 10752], base_y = 10048, footprint = 640 }
+
+[[symbols.slot]]
+id = "place.town"
+generator = "marker.draw"
+seeds = [1, 4]
+
+[symbols.slot.params]
+kind = "town"
+width = [0.74, 0.9]
+height = [0.66, 0.84]
+placed = { name = "town", size = [20480, 12800], base_y = 12096, footprint = 640 }
+
+[[symbols.slot]]
+id = "place.city"
+generator = "marker.draw"
+seeds = [1, 4]
+
+[symbols.slot.params]
+kind = "city"
+court = [1.0, 1.0, 0.9, 1.0]
+width = [0.78, 0.92]
+height = [0.72, 0.9]
+placed = { name = "city", size = [28672, 17920], base_y = 17216, footprint = 640 }
+
+[[symbols.slot]]
+id = "settlement.walled"
+generator = "marker.draw"
+seeds = [1, 4]
+
+[symbols.slot.params]
+kind = "city"
+court = [1.0, 1.0, 0.9, 1.0]
+width = [0.76, 0.9]
+height = [0.72, 0.88]
+placed = { name = "walled", size = [24576, 15872], base_y = 15168, footprint = 640 }
+
+[[symbols.slot]]
+id = "landmark.castle"
+generator = "marker.draw"
+seeds = [1, 4]
+
+[symbols.slot.params]
+kind = "castle"
+width = [0.74, 0.92]
+height = [0.72, 0.88]
+placed = { name = "castle", size = [24576, 20992], base_y = 20288, footprint = 640 }
+
+[[symbols.slot]]
+id = "landmark.cave"
+generator = "marker.draw"
+seeds = [2, 5]
+
+[symbols.slot.params]
+kind = "cave"
+width = [0.56, 0.76]
+height = [0.44, 0.68]
+placed = { name = "cave", size = [9216, 6656], base_y = 5952, footprint = 640 }
+
+[[symbols.slot]]
+id = "landmark.ruin"
+generator = "marker.draw"
+seeds = [2, 5]
+
+[symbols.slot.params]
+kind = "ruin"
+width = [0.64, 0.84]
+height = [0.62, 0.84]
+placed = { name = "ruin", size = [14336, 11776], base_y = 11072, footprint = 640 }
+
+[[symbols.slot]]
+id = "landmark.tower"
+generator = "marker.draw"
+seeds = [1, 4]
+
+[symbols.slot.params]
+kind = "tower"
+width = [0.6, 0.84]
+height = [0.7, 0.88]
+placed = { name = "tower", size = [12288, 17920], base_y = 17216, footprint = 640 }
+
+[[symbols.slot]]
+id = "landmark.temple"
+generator = "marker.draw"
+seeds = [1, 4]
+
+[symbols.slot.params]
+kind = "temple"
+width = [0.68, 0.86]
+height = [0.62, 0.82]
+placed = { name = "temple", size = [15360, 12800], base_y = 12096, footprint = 640 }
+
+[[symbols.slot]]
+id = "landmark.port"
+generator = "marker.draw"
+seeds = [1, 4]
+
+[symbols.slot.params]
+kind = "port"
+width = [0.62, 0.8]
+height = [0.68, 0.86]
+placed = { name = "port", size = [11264, 12800], base_y = 12096, footprint = 640 }
+
+[[symbols.slot]]
+id = "landmark.stones"
+generator = "marker.draw"
+seeds = [1, 4]
+
+[symbols.slot.params]
+kind = "stones"
+width = [0.66, 0.84]
+height = [0.56, 0.76]
+placed = { name = "stones", size = [12288, 8704], base_y = 8000, footprint = 640 }
+
+[[symbols.slot]]
+id = "landmark.windmill"
+generator = "marker.draw"
+seeds = [1, 4]
+
+[symbols.slot.params]
+kind = "windmill"
+width = [0.62, 0.84]
+height = [0.7, 0.86]
+placed = { name = "windmill", size = [14336, 16896], base_y = 16192, footprint = 640 }
+
+[[symbols.slot]]
+id = "landmark.bridge"
+generator = "marker.draw"
+seeds = [1, 4]
+
+[symbols.slot.params]
+kind = "bridge"
+width = [0.7, 0.88]
+height = [0.5, 0.7]
+placed = { name = "bridge", size = [15360, 8704], base_y = 8000, footprint = 640 }
+
+[[symbols.slot]]
+id = "ornament.arrow"
+generator = "marker.draw"
+seeds = [1, 4]
+
+[symbols.slot.params]
+kind = "arrow"
+width = [0.66, 0.86]
+height = [0.48, 0.68]
+placed = { name = "arrow", size = [14336, 7680], base_y = 6976, footprint = 640 }
+
+[[symbols.slot]]
+id = "compass.rose"
+generator = "marker.draw"
+seeds = [1, 4]
+
+[symbols.slot.params]
+kind = "compass"
+width = [0.88, 0.92]
+height = [0.86, 0.9]
+placed = { name = "compass", size = [30720, 32256], base_y = 31552, footprint = 640 }

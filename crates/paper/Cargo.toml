@@ -1,0 +1,23 @@
+[package]
+name = "fantasymapcraft-paper"
+description = "FantasyMapCraft layer 4: weathered paper from its parameters (edge displacement, wear and age tint), on canonical arithmetic"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+fantasymapcraft-base.workspace = true
+# The paper's parameters, as the document stores them (`PaperSheet`).
+fantasymapcraft-doc.workspace = true
+fantasymapcraft-geom.workspace = true
+# The sheet's colour is the `Colour` the display list paints with.
+fantasymapcraft-pack.workspace = true
+
+[dev-dependencies]
+# Hostile-input sweeps (`hostile::hammer`).
+craft-testkit.workspace = true

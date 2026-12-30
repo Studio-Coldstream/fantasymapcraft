@@ -1,0 +1,54 @@
+id = "market-town"
+name = "Market Town"
+mode = "city"
+
+[roles]
+ground = "#e6dcc4"
+shade = "#3a2f2a"
+ink = "#2e2a26"
+street = "#f6f0e2"
+roof_tile = "#b4583e"
+roof_slate = "#64707a"
+landmark = "#d7b98a"
+water = "#7fa3b1"
+quay = "#c5baa4"
+green = "#a1ae78"
+window = "#3f4b55"
+
+[print.ground]
+grey = 218
+
+[print.shade]
+grey = 60
+
+[print.ink]
+grey = 26
+
+[print.street]
+grey = 255
+
+[print.roof_tile]
+grey = 120
+pattern = "hatch-sparse"
+
+[print.roof_slate]
+grey = 90
+pattern = "hatch-dense"
+
+[print.landmark]
+grey = 210
+
+[print.water]
+grey = 255
+pattern = "water-lines"
+
+[print.quay]
+grey = 190
+pattern = "joints"
+
+[print.green]
+grey = 235
+pattern = "stipple"
+
+[print.window]
+grey = 60

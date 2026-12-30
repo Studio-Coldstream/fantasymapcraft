@@ -1,0 +1,33 @@
+[package]
+name = "fantasymapcraft-mcp"
+description = "FantasyMapCraft layer 8: the MCP server over stdio, every registered command a tool, run under the automation roots"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+# The protocol layer (JSON-RPC over stdio, lifecycle, tool schemas and argument checks); our
+# `Tools` implementation and the cancel and progress plumbing are here.
+craft-mcp-server.workspace = true
+# The loopback channel to an open editor (`mcp --connect`): listener, token files and client.
+craft-control.workspace = true
+fantasymapcraft-base.workspace = true
+fantasymapcraft-derive.workspace = true
+fantasymapcraft-doc.workspace = true
+fantasymapcraft-engine.workspace = true
+fantasymapcraft-format.workspace = true
+fantasymapcraft-pack.workspace = true
+# A preview's image block, as PNG.
+fantasymapcraft-render.workspace = true
+fantasymapcraft-tools.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+# The recovery folders of the crash tests, in memory.
+fantasymapcraft-testkit.workspace = true

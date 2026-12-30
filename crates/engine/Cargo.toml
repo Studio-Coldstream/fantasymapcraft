@@ -1,0 +1,59 @@
+[package]
+name = "fantasymapcraft-engine"
+description = "FantasyMapCraft layer 7: the command registry and specs, the transaction sequencer, history, the memory ledger and durability through the journal"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+# The trait the app's settings implement; `platform` opens their file.
+craft-settings.workspace = true
+fantasymapcraft-base.workspace = true
+# What a virtual tabletop is told of a wall plan (`export.vtt`).
+fantasymapcraft-battle.workspace = true
+# Strokes: the Hand's adapter, the wet chain and the dry body (P1 PR 7).
+fantasymapcraft-brush.workspace = true
+# Polygon fills are brush stacks of one polygon entry.
+fantasymapcraft-brush-model.workspace = true
+fantasymapcraft-derive.workspace = true
+fantasymapcraft-doc.workspace = true
+# Committed transactions are format 0 patches, the edits the journal will store (engine PR 4).
+fantasymapcraft-format.workspace = true
+fantasymapcraft-geom.workspace = true
+# Durability: committed transactions are journal groups in the map's recovery folder (§3.5).
+fantasymapcraft-journal.workspace = true
+fantasymapcraft-marks.workspace = true
+fantasymapcraft-pack.workspace = true
+fantasymapcraft-region.workspace = true
+fantasymapcraft-render.workspace = true
+# The Hand, which conditions a stroke's samples into knots.
+fantasymapcraft-stroke.workspace = true
+# Parameter schemas of the command specs (architecture §3.1), for the CLI, MCP and the parameter sheet.
+schemars.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+craft-pdf = { workspace = true, features = ["paths"] }
+craft-fonts.workspace = true
+# Deadlines per case for the panic hunt over every spec, and per seed of the kill tests.
+craft-testkit.workspace = true
+# The durability tests: the native folder for the real-process kill test, the in-memory file system
+# with fault injection and the kill harness's pieces.
+fantasymapcraft-platform.workspace = true
+fantasymapcraft-testkit.workspace = true
+# Exports are checked by decoding the files they write.
+png.workspace = true
+# The memory test's counting allocator (`tests/memory`, its own binary so no other test runs under it).
+cap = { version = "0.1", features = ["stats"] }
+
+# Counts every allocation of real exports against the memory they were admitted for. A binary of its
+# own (beside `tests/it`): its global allocator must not count any other test.
+[[test]]
+name = "memory"
+path = "tests/memory/main.rs"

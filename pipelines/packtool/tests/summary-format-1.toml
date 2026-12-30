@@ -1,0 +1,138 @@
+format = 1
+base = "golden base"
+passed = false
+nothing_to_check = false
+packs = ["test-records"]
+records = 2
+attribution = """
+| Path | Origin | Author | Licence | Notes |
+|---|---|---|---|---|
+| `packs/test-records/` | Pack `test-records`, built by `packtool build`: symbols drawn by code (packtool's generators), files written by hand, files derived by packtool's transforms; approved by the receipts in `pipelines/approvals/test-records.toml` (code-drawn or made by hand only, D77) | FantasyMapCraft contributors | CC0-1.0 | Each file's origin, approval and hash: `packs/test-records/ledger.toml` |
+| `pipelines/approvals/` | The packs' approvals: append-only receipts (R4 plan §3.4) written by `packtool accept`, and in `sheets/` the review sheets kept for approval (cited by receipts once approved), drawn by `packtool sheet`, each named by its SHA-256 | FantasyMapCraft contributors | CC0-1.0 | Records of the pipeline, not shipped |
+| `pipelines/snapshots/` | Parameter snapshots (R4 plan §3.3): the parameters of one generator for a slot, or a theme's palette for `palette.srgb`, resolved by packtool and named by their SHA-256 | FantasyMapCraft contributors | CC0-1.0 | Records of the pipeline, not shipped |
+"""
+notes = []
+
+[[rule]]
+number = 1
+name = "records are append-only"
+verdict = "fails"
+refusals = 2
+
+[[rule]]
+number = 2
+name = "approved means this exact output"
+verdict = "holds"
+refusals = 0
+
+[[rule]]
+number = 3
+name = "revisions run in order; one identity, one output"
+verdict = "holds"
+refusals = 0
+
+[[rule]]
+number = 4
+name = "every file has its entry"
+verdict = "holds"
+refusals = 0
+
+[[rule]]
+number = 5
+name = "code-drawn or hand-made only"
+verdict = "holds"
+refusals = 0
+
+[[rule]]
+number = 6
+name = "it rebuilds to its approved bytes"
+verdict = "holds"
+refusals = 0
+
+[[rule]]
+number = 7
+name = "approvals are visible"
+verdict = "holds"
+refusals = 0
+
+[[rule]]
+number = 8
+name = "inputs under the input roots"
+verdict = "holds"
+refusals = 0
+
+[[rule]]
+number = 9
+name = "the pack reads"
+verdict = "holds"
+refusals = 0
+
+[[refusal]]
+rule = 1
+subject = "pipelines/snapshots/not-a-hash.toml"
+detail = "a record here is a file named by its SHA-256, `<sha256>.toml`"
+
+[[refusal]]
+rule = 1
+subject = "pipelines/snapshots/not-a-hash.toml"
+detail = "a record here is named by its SHA-256, `<sha256>.toml`"
+
+[[approval]]
+pack = "test-records"
+receipt = 1
+asset = "symbols/hill.1.toml"
+revision = 1
+by = "owner"
+on = "2026-11-27"
+anchor = false
+sheet = "pipelines/approvals/sheets/3543bd3b22165b19adf60c8a4692a640b12b70837c5b68f70891eb981e425b87.svg"
+
+[[approval]]
+pack = "test-records"
+receipt = 2
+asset = "symbols/hill.2.toml"
+revision = 1
+by = "owner"
+on = "2026-11-27"
+anchor = false
+sheet = "pipelines/approvals/sheets/3543bd3b22165b19adf60c8a4692a640b12b70837c5b68f70891eb981e425b87.svg"
+
+[[approval]]
+pack = "test-records"
+receipt = 3
+asset = "symbols/hill.3.toml"
+revision = 1
+by = "owner"
+on = "2026-11-27"
+anchor = false
+sheet = "pipelines/approvals/sheets/3543bd3b22165b19adf60c8a4692a640b12b70837c5b68f70891eb981e425b87.svg"
+
+[[approval]]
+pack = "test-records"
+receipt = 4
+asset = "pack.toml"
+revision = 1
+by = "coordinator"
+on = "2026-11-27"
+anchor = false
+pr = 7
+
+[[approval]]
+pack = "test-records"
+receipt = 5
+asset = "palettes/parchment.toml"
+revision = 1
+by = "coordinator"
+on = "2026-11-27"
+anchor = false
+pr = 7
+
+[[approval]]
+pack = "test-records"
+receipt = 6
+asset = "palettes/parchment-print.toml"
+revision = 1
+by = "coordinator"
+on = "2026-11-27"
+anchor = false
+pr = 7

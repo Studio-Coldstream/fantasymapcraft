@@ -1,0 +1,20 @@
+# A pointed tree on a short trunk, in an 8 by 12 map unit box.
+id = "tree-conifer"
+mode = "world"
+slot = "forest.tree"
+weight = 1
+view = "oblique"
+size = [8192, 12288]
+anchor = [4096, 11264]
+default_size = 2048
+footprint = { outer = [[2048, 10240], [2048, 12288], [6144, 12288], [6144, 10240]] }
+
+[[parts]]
+role = "forest"
+kind = "fill"
+fill = [{ outer = [[1024, 10240], [7168, 10240], [4096, 1024]] }]
+
+[[parts]]
+role = "ink"
+kind = "ink"
+line = { points = [[4096, 10240], [4096, 12288]] }

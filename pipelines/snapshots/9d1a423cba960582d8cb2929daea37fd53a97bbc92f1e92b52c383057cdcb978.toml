@@ -1,0 +1,51 @@
+generator = "pencil.range"
+version = 1
+
+[params]
+aspect = [0.95, 1.5]
+depth = 0.016
+height = [8500.0, 11000.0]
+high = [0.65, 0.92]
+lean = 0.25
+low = [0.5, 0.62]
+overlap = [0.25, 0.5]
+piece = "left"
+slot = "terrain.range.left"
+
+[params.face]
+bulge = [0.0, 0.12]
+hatch = [0.1, 0.24]
+jag = 0.07
+knee = [0.4, 0.65]
+spur = [0.15, 0.45]
+twin = 0.2
+
+[params.hand]
+hatch_angle = 0.03
+hatch_spacing = 380.0
+light = [-1.0, -1.0]
+step = 112.0
+stipple = 400.0
+taper = 0.35
+tolerance = 0.02
+variation = 0.55
+view = "oblique"
+wavelength = 2000.0
+weight = 280.0
+wobble = 40.0
+
+[params.placed]
+base_y = 13312
+footprint = 512
+group = "range"
+name = "range-left"
+size = [28672, 14336]
+
+[params.touch]
+bands = [4, 6]
+offset = [0.7, 1.5]
+overshoot = [1.0, 3.0]
+press = 1.9
+reach = [0.6, 0.85]
+restate = 0.7
+span = [0.35, 0.7]

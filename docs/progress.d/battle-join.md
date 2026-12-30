@@ -1,0 +1,6 @@
+# Battle: joining, cutting and splitting rooms in the editor (R7 B8)
+
+- `tools`: four new commands over `battle::ops`, each one undo step: `battle.merge` joins two rooms that share a wall, `battle.cut` takes an outline out of a room, `battle.split` splits a room along a line, `battle.move_corner` moves a plan corner with its walls. Results name the walls and rooms that changed, went or were made, and `openings_gone`; a door on a wall a join or cut takes away goes, said, and undo brings it back bit for bit. Every wall id a Battle result names is now true of the plan before and after the edit. A locked Openings layer refuses a join, cut or corner move that would move or take away a door. `Seen` finds the room at a point, a point to show a room at, and the rooms a line reaches. The Battle kill test also joins, cuts, splits and moves corners.
+- `ui-egui`: Join, Cut and Split on the Floors and Walls trays. Join takes a click or Space in each room, or Tab to each room's node on the canvas and Enter; Cut and Split place points as Room does. A shape or line that reaches into no room, or into several, is said and changes nothing.
+- `fantasymapcraft-cli`: the room sheet example draws B8's before and after pictures.
+- Roadmap: R7 Battle mode moves (its B8 step); no item flips. Moving a corner has no tray tool of its own, and restyling a wall has no command yet.

@@ -1,0 +1,35 @@
+id = "stone-and-timber"
+name = "Stone and Timber"
+mode = "battle"
+palette = "stone-and-timber"
+# Its room numbers and notes (D264).
+theme = "stone-and-timber"
+
+# The colours are the Stone and Timber palette's (05-themes 4.3, accepted as a look in D46); the
+# palette paints the floors and walls by role, and these styles stand in where no role does. Every
+# layer's ink is the palette's ink, so a map's own ink changes them all.
+
+# Ground: bare rock and earth, darker and greyer than a laid floor (the palette's stone).
+[styles."battle.ground"]
+fill = "#8c867b"
+ink = "#1d1a17"
+
+# Floors: flagstone (the palette's floor).
+[styles."battle.floors"]
+fill = "#a69e90"
+ink = "#1d1a17"
+
+# Walls: near-black (the palette's wall).
+[styles."battle.walls"]
+fill = "#2b2724"
+ink = "#1d1a17"
+
+[styles."battle.openings"]
+fill = "#2b2724"
+ink = "#1d1a17"
+
+[styles."battle.props"]
+ink = "#1d1a17"
+
+[styles."battle.notes"]
+ink = "#1d1a17"

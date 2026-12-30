@@ -1,0 +1,23 @@
+[
+  {"why": "Every ground, water through a cliff, trees above and what stands locked.", "tool": "map.new", "args": {"kind": "battle", "seed": 42, "title": "Fords", "cells": [20, 14], "ground": "grass"}},
+  {"tool": "surface.draw", "args": {"kind": "dirt", "outline": [[-600, -420], [-460, -420], [-460, -280], [-600, -280]]}},
+  {"tool": "surface.draw", "args": {"kind": "stone", "outline": [[-430, -420], [-290, -420], [-290, -280], [-430, -280]]}},
+  {"tool": "surface.draw", "args": {"kind": "bog", "outline": [[-260, -420], [-120, -420], [-120, -280], [-260, -280]]}},
+  {"tool": "surface.draw", "args": {"kind": "deep_water", "outline": [[-90, -420], [50, -420], [50, -280], [-90, -280]]}},
+  {"tool": "surface.draw", "args": {"kind": "planks", "outline": [[80, -420], [220, -420], [220, -280], [80, -280]], "core": "battle.floors"}},
+  {"tool": "surface.draw", "args": {"kind": "flagstone", "outline": [[250, -420], [390, -420], [390, -280], [250, -280]], "core": "battle.floors"}},
+  {"tool": "surface.draw", "args": {"kind": "grass", "outline": [[420, -420], [560, -420], [560, -280], [420, -280]]}},
+  {"tool": "surface.paint", "args": {"kind": "dirt", "radius": 40, "softness": 20, "device": "mouse", "default_scale": 1.0, "samples": [{"t_ms": 0, "x": -500, "y": 300}, {"t_ms": 60, "x": -300, "y": 340}]}},
+  {"tool": "surface.draw", "as": "cliff", "args": {"kind": "rock", "outline": [[-600, -160], [-80, -160], [-80, 60], [-600, 60]]}},
+  {"tool": "surface.draw", "as": "stream", "args": {"kind": "water", "outline": [[-420, -240], [-330, -240], [-330, 180], [-420, 180]], "cuts": false}},
+  {"tool": "battle.room", "as": "room", "args": {"corners": [[64, -128], [384, -128], [384, 128], [64, 128]], "floor": "grass", "material": "timber"}},
+  {"tool": "battle.describe", "as": "west", "args": {"at": [64, 0]}},
+  {"tool": "battle.opening", "args": {"wall": "$west/here/nearest_wall/wall", "at": 64, "kind": "door", "state": "locked"}},
+  {"why": "Openings turned to either side of their wall.", "tool": "battle.opening", "args": {"wall": "$west/here/nearest_wall/wall", "at": 0, "width": 48, "kind": "window", "toward": [0, 0]}},
+  {"tool": "battle.opening", "args": {"wall": "$west/here/nearest_wall/wall", "at": 160, "width": 48, "kind": "window", "toward": [128, 0]}},
+  {"tool": "scatter.fill", "as": "trees", "args": {"polygon": [[[-600, 120], [-80, 120], [-80, 420], [-600, 420]]], "mix": [{"slot": "tree.broadleaf"}], "density": 0.5, "seed": 3}},
+  {"tool": "symbol.place", "args": {"slot": "tree.conifer", "x": 500, "y": 300, "seed": 2}},
+  {"set": "/meta/grid", "to": {"log2": 16, "units": {"amount": 5, "unit": "feet"}}},
+  {"set": "/content/payload/surface/water_through", "of": "$stream/ids/object", "to": false},
+  {"set": "/map_look/overrides", "to": {"grid_opacity": 40}}
+]

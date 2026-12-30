@@ -1,0 +1,122 @@
+id = "parchment-print"
+name = "Parchment print"
+mode = "world"
+
+[roles]
+paper = "#ffffff"
+ground = "#ffffff"
+sea = "water-lines"
+shade = "#d6d6d6"
+forest = "stipple"
+forest_shade = "stipple"
+ink = "#1a1a1a"
+water_ink = "#3a3a3a"
+settlement = "#1a1a1a"
+realm_1 = "border-dash"
+realm_2 = "border-dot"
+realm_3 = "border-dash-dot"
+realm_4 = "border-long-dash"
+realm_5 = "border-dash-dot-dot"
+realm_6 = "border-double"
+realm_7 = "border-tick"
+realm_8 = "border-cross"
+biome_grass = "#d8d8d8"
+biome_forest = "stipple"
+biome_farmland = "hatch"
+biome_marsh = "hatch"
+biome_desert = "hatch"
+biome_highland = "stipple"
+biome_tundra = "stipple"
+biome_waste = "#b2b2b2"
+
+[print.paper]
+grey = 255
+
+[print.ground]
+grey = 255
+
+[print.sea]
+grey = 255
+pattern = "water-lines"
+
+[print.shade]
+grey = 214
+
+[print.forest]
+grey = 230
+pattern = "stipple"
+
+[print.forest_shade]
+grey = 200
+pattern = "stipple"
+
+[print.ink]
+grey = 26
+
+[print.water_ink]
+grey = 58
+
+[print.settlement]
+grey = 26
+
+[print.realm_1]
+grey = 170
+pattern = "border-dash"
+
+[print.realm_2]
+grey = 170
+pattern = "border-dot"
+
+[print.realm_3]
+grey = 170
+pattern = "border-dash-dot"
+
+[print.realm_4]
+grey = 170
+pattern = "border-long-dash"
+
+[print.realm_5]
+grey = 170
+pattern = "border-dash-dot-dot"
+
+[print.realm_6]
+grey = 170
+pattern = "border-double"
+
+[print.realm_7]
+grey = 170
+pattern = "border-tick"
+
+[print.realm_8]
+grey = 170
+pattern = "border-cross"
+
+[print.biome_grass]
+grey = 216
+
+[print.biome_forest]
+grey = 212
+pattern = "stipple"
+
+[print.biome_farmland]
+grey = 212
+pattern = "hatch"
+
+[print.biome_marsh]
+grey = 174
+pattern = "hatch"
+
+[print.biome_desert]
+grey = 250
+pattern = "hatch"
+
+[print.biome_highland]
+grey = 174
+pattern = "stipple"
+
+[print.biome_tundra]
+grey = 250
+pattern = "stipple"
+
+[print.biome_waste]
+grey = 178

@@ -1,0 +1,31 @@
+generator = "prop.bookshelf"
+version = 1
+
+[params]
+books = [0.6, 0.95]
+corner = 0.35
+depth = [0.28, 0.45]
+fallen = 0.3
+height = [0.9, 1.5]
+length = [1.0, 1.7]
+pair = 0.3
+slot = "prop.bookshelf"
+turn = 0.05
+
+[params.hand]
+hatch_angle = 0.02
+hatch_spacing = 115.0
+light = [-1.0, -1.0]
+step = 48.0
+stipple = 200.0
+taper = 0.04
+tolerance = 0.01
+variation = 0.2
+view = "top_down"
+wavelength = 1600.0
+weight = 130.0
+wobble = 14.0
+
+[params.placed]
+name = "bookshelf"
+size = [16384, 16384]

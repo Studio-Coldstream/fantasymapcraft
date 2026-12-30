@@ -1,0 +1,27 @@
+# A single peak. Points in quanta (1/1024 map unit), x right and y down, in a 16 by 16 map unit
+# box; fills and the footprint in geom's canonical form.
+id = "mountain-a"
+mode = "world"
+slot = "terrain.mountain"
+variant_group = "mountains"
+weight = 3
+view = "oblique"
+size = [16384, 16384]
+anchor = [8192, 15360]
+default_size = 6144
+footprint = { outer = [[1024, 14336], [1024, 16384], [15360, 16384], [15360, 14336]] }
+
+[[parts]]
+role = "ground"
+kind = "fill"
+fill = [{ outer = [[1024, 15360], [15360, 15360], [8192, 1024]] }]
+
+[[parts]]
+role = "shade"
+kind = "shade"
+fill = [{ outer = [[8192, 1024], [8192, 15360], [15360, 15360]] }]
+
+[[parts]]
+role = "ink"
+kind = "ink"
+line = { points = [[1024, 15360], [8192, 1024], [15360, 15360]] }

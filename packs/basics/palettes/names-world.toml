@@ -1,0 +1,12 @@
+id = "names-world"
+name = "Plain letters"
+mode = "world"
+
+# For a look without a palette.
+[roles]
+ink = "#3b2f22"
+paper = "#f0e6d0"
+
+[print]
+ink = { grey = 20 }
+paper = { grey = 240 }

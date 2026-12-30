@@ -1,0 +1,31 @@
+
+format = 1
+id = "land-ragged"
+version = 1
+name = "Ragged shore"
+kind = "region"
+compose = "unite"
+
+[hand]
+# No dejitter, stabiliser or prediction_ms: every device keeps its own defaults
+# (stroke::DeviceDefaults), by brush::hand's rule.
+
+[hand.mouse]
+# Land draws at a set width (D60): land-rough's hand, unchanged.
+speed_to_pressure = { points = [[0.0, 1.0], [1.0, 1.0]] }
+taper_in = { px = 24.0 }
+taper_out = { px = 24.0 }
+
+[body]
+nib = "round"
+size = { px = 40.0 }
+min_size_ratio = 0.25
+end_taper = { length = { px = 0.0 } }
+
+[[edge]]
+rough = { amp = { px = 4.0 }, scale = { px = 24.0 }, octaves = 4, style = "ragged" }
+
+[budget]
+max_vertices_per_mu = 65536
+max_cells = 1
+max_instances = 0

@@ -1,0 +1,28 @@
+# A hill, baked to the grid: points in quanta (1/1024 map unit), x right and y down, in a box of
+# 16 by 12 map units. The fill and the footprint are written in geom's canonical form. Each part
+# names the colour role it paints and its kind; the look's palette gives the colour.
+id = "hill"
+mode = "world"
+slot = "terrain.hill"
+variant_group = "hills"
+weight = 2
+view = "oblique"
+size = [16384, 12288]
+anchor = [8192, 11264]
+default_size = 4096
+footprint = { outer = [[1024, 10240], [1024, 12288], [15360, 12288], [15360, 10240]] }
+
+[[parts]]
+role = "ground"
+kind = "fill"
+fill = [{ outer = [[1024, 11264], [15360, 11264], [12288, 4096], [8192, 1024], [4096, 4096]] }]
+
+[[parts]]
+role = "ink"
+kind = "ink"
+line = { points = [[1024, 11264], [4096, 4096], [8192, 1024], [12288, 4096], [15360, 11264]] }
+
+[[parts]]
+role = "shade"
+kind = "shade"
+line = { points = [[6144, 8192], [8192, 5120], [10240, 8192]] }

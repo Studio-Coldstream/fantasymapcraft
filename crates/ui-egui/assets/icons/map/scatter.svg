@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <!-- FantasyMapCraft map icon "scatter": our own drawing on a 24-unit grid; MIT OR Apache-2.0 -->
+  <path d="M3.5 10 6.3 5l2.8 5"/>
+  <circle cx="16.5" cy="6.5" r="2.5"/>
+  <path d="M12.5 19.5l2.8-5 2.8 5"/>
+  <circle cx="6.5" cy="17" r="2.5"/>
+  <path d="M12 11.5h.01M20.5 12.5h.01M10.5 3h.01"/>
+</svg>

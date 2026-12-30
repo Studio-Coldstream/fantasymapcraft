@@ -1,0 +1,460 @@
+# Market Town, the v1 City look (plan 05-themes §4.2): a clear colour town plan seen from straight
+# above, terracotta and slate roofs with their ridge lines, pale streets with a thin kerb line, a
+# stone quay along the water, stippled greens.
+#
+# Authored in Oklab ([L, a, b]); `packtool check palette market-town` gives the sRGB (the trailing
+# comment on each role) and holds it to the label, mark, colour-vision and print relations
+# (pipelines/packtool/src/palette.rs). `described` is the colour 05 §4.2 asked for. 05 also names a
+# label colour (#2e2a26, which is `ink`) and a water label colour (#14262e); the City vocabulary has
+# no label roles, so labels are set in `ink`, which reads on the water at 5.3:1.
+
+id = "market-town"
+name = "Market Town"
+mode = "city"
+
+[palette]
+id = "market-town"
+name = "Market Town"
+
+[palette.roles]
+# Open ground between buildings: a pale warm sand, darker than the streets so they
+# read as paved ways through it.
+ground = { oklab = [0.8961, 0.0011, 0.0338], described = "#e6dcc4" }  # #e6dcc4
+
+# Streets and squares: the lightest role, and the labels' halo, since street names sit
+# along streets (ink on it 12.5:1).
+street = { oklab = [0.956, 0.0009, 0.0196], described = "#f6f0e2" }  # #f6f0e2
+
+# Terracotta roofs: 3.5:1 on the ground and 4.2:1 on the street, so a house is found
+# as a mark before its ridge line is seen.
+roof_tile = { oklab = [0.5676, 0.1012, 0.0753], described = "#b4583e" }  # #b4583e
+
+# Slate roofs: a cool blue-grey, apart from terracotta in every view (ΔE ≥ 0.087).
+roof_slate = { oklab = [0.5386, -0.0096, -0.0191], described = "#64707a" }  # #64707a
+
+# The shaded half of each roof and the cast shade of walls, drawn translucent over the
+# roof or ground below.
+shade = { oklab = [0.3157, 0.0128, 0.0132], described = "#3a2f2a" }  # #3a2f2a
+
+# Temples, keeps, halls and gatehouses: a sandstone fill, found by its heavy ink outline
+# and shade rather than by its fill against the ground.
+landmark = { oklab = [0.8004, 0.014, 0.0696], described = "#d7b98a" }  # #d7b98a
+
+# River and harbour water: a soft grey-blue on which ink names still reach 5.3:1.
+water = { oklab = [0.6936, -0.0321, -0.0307], described = "#7fa3b1" }  # #7fa3b1
+
+# The stone quay band. Moved: 05 gives #b8ad98, which under protanopia, deuteranopia and
+# tritanopia came within ΔE 0.037 to 0.043 of the greens (the floor is 0.05); a paler
+# stone (Oklab L + 0.04, same hue) keeps them 0.068 apart, and the quay's ink edge and
+# joint line are unchanged.
+quay = { oklab = [0.7921, 0.0031, 0.0325], described = "#b8ad98" }  # #c5baa4
+
+# Gardens, commons and orchards, stippled: ink names on them reach 6.0:1.
+green = { oklab = [0.727, -0.0369, 0.0656], described = "#a1ae78" }  # #a1ae78
+
+# Outlines, ridge lines, heavy town walls and every label.
+ink = { oklab = [0.2879, 0.0036, 0.0085], described = "#2e2a26" }  # #2e2a26
+
+# Glass where a plan shows it (landmark lanterns, skylights): a dark blue-grey that
+# reads on terracotta and sandstone alike. Not described in 05; a later night look
+# repaints this role as lit windows.
+window = { oklab = [0.4061, -0.0102, -0.0204] }  # #3f4b55
+
+# How each role prints without colour: a grey (0 black to 255 white) and, where greys alone
+# would not tell areas apart, a pattern (names only until the pack format has patterns, FL1).
+[palette.print]
+ground = { grey = 218 }
+street = { grey = 255 }
+roof_tile = { grey = 120, pattern = "hatch-sparse" }
+roof_slate = { grey = 90, pattern = "hatch-dense" }
+shade = { grey = 60 }
+landmark = { grey = 210 }
+water = { grey = 255, pattern = "water-lines" }
+quay = { grey = 190, pattern = "joints" }
+green = { grey = 235, pattern = "stipple" }
+ink = { grey = 26 }
+window = { grey = 60 }
+
+# The town plan's pieces (R4 C1): `packtool gen market-town` draws each slot's candidates, `sheet`
+# lays them out painted in the palette above, and `check` holds them to E6. Every piece is drawn
+# from straight above at 4x its map size in its box: a map unit is 4096 quanta of the box, and a
+# piece's default size is its box's width / 4 (in 1/1024ths of a unit). Lengths in the slots are
+# units; shares and chances are 0 to 1. The look, in 05 §4.2's words: "terracotta and slate roofs
+# with their ridge lines, ... a stone quay along the water, stippled greens"; "walls are heavy ink
+# with round towers and gates"; "house footprints in three sizes with hip-roof ridges and a shaded
+# half; landmark buildings ... in the landmark role".
+#
+# Shade: one light from the upper left. Each piece casts its outline 0.3 of its height away from it
+# (the props' one elevation, packtool's `prop::SHADOW`) onto the ground and the lower pieces it
+# crosses; a roof's faces whose slope runs away from the light are in shade. Everything in shade is
+# hatched with one set of `shade` strokes (the hand's hatch spacing, 0.6 of the pen), so the roof or
+# ground shows between them: City's `shade` is opaque, and the strokes stand in for 05's "drawn
+# translucent".
+[symbols]
+# Four seeds a slot keep C1's thirteen slots on one sheet (a sheet shows at most 64 cells; the special buildings below are drawn on one of their own). E6 is
+# held on the variants a pack ships (these); runs of more seeds are reported, not enforced.
+seeds = [1, 4]
+
+# The pen: 110 quanta wide (under 3 % of a unit on the map), steadier than the props' (a plan is
+# drawn with a ruler more than by hand), barely tapering. The shade's strokes are 150 apart.
+[symbols.hand]
+weight = 110.0
+variation = 0.15
+wobble = 8.0
+wavelength = 2400.0
+taper = 0.03
+hatch_angle = 0.0
+hatch_spacing = 150.0
+stipple = 200.0
+light = [-1.0, -1.0]
+view = "top_down"
+step = 96.0
+tolerance = 0.01
+
+# The roof style preset (for R6, which roofs its generated lots with it; every roof here is drawn
+# from it too): three roofs in ten are slate, the rest terracotta tile; six in ten are hipped at
+# their ends, the hip running a half to all of the way the sides' pitch would take it, the rest
+# gabled. A roof rises 0.9 of half its short side over walls half a unit high; its ridge and hips
+# are drawn at 0.7 of the pen.
+[symbols.roof]
+slate = 0.3
+hipped = 0.6
+hip = [0.5, 1.0]
+pitch = 0.9
+eaves = 0.5
+ridge = 0.7
+
+# A cottage: now and then a lower annex behind it, often a chimney.
+[[symbols.slot]]
+id = "town.house.small"
+generator = "town.house"
+
+[symbols.slot.params]
+placed = { name = "house-small", size = [8192, 8192] }
+count = [1, 1]
+width = [0.5, 0.95]
+depth = [0.4, 0.7]
+stagger = 0.0
+lean = 0.02
+wing = 0.0
+both = 0.0
+annex = 0.45
+chimney = 0.6
+
+# A town house: now and then an annex behind it, or a back wing at one end.
+[[symbols.slot]]
+id = "town.house.medium"
+generator = "town.house"
+
+[symbols.slot.params]
+placed = { name = "house-medium", size = [12288, 12288] }
+count = [1, 1]
+width = [0.8, 1.2]
+depth = [0.6, 0.9]
+stagger = 0.0
+lean = 0.02
+wing = 0.25
+both = 0.0
+annex = 0.5
+chimney = 0.7
+
+# A merchant's house: mostly with a back wing at one end (an L), and about half of those with one
+# at each end (a U round its yard).
+[[symbols.slot]]
+id = "town.house.large"
+generator = "town.house"
+
+[symbols.slot.params]
+placed = { name = "house-large", size = [16384, 16384] }
+count = [1, 1]
+width = [1.3, 1.8]
+depth = [0.8, 1.1]
+stagger = 0.0
+lean = 0.02
+wing = 0.85
+both = 0.45
+annex = 0.0
+chimney = 0.8
+
+# A row of three or four houses built over time (N-C-03): each its own frontage, depth and roof, a
+# little forward or back of its neighbours and out of true; now and then an annex behind one.
+[[symbols.slot]]
+id = "town.row"
+generator = "town.house"
+
+[symbols.slot.params]
+placed = { name = "row", size = [20480, 12288] }
+count = [3, 4]
+width = [0.5, 0.9]
+depth = [0.6, 0.9]
+stagger = 0.08
+lean = 0.015
+wing = 0.0
+both = 0.0
+annex = 0.35
+chimney = 0.6
+
+# A church: nave, chancel and west tower; now and then a spire, now and then transepts with a
+# lantern over the crossing.
+[[symbols.slot]]
+id = "town.church"
+generator = "town.church"
+
+[symbols.slot.params]
+placed = { name = "church", size = [20480, 16384] }
+length = [1.2, 1.9]
+width = [0.55, 0.8]
+chancel = [0.25, 0.4]
+tower = [0.85, 1.1]
+spire = 0.35
+transept = 0.5
+arms = [0.35, 0.6]
+lean = 0.015
+
+# A market hall: now and then a lantern on its ridge (or two), a porch, a cross wing at one end, a
+# clock turret at the other.
+[[symbols.slot]]
+id = "town.hall"
+generator = "town.hall"
+
+[symbols.slot.params]
+placed = { name = "hall", size = [16384, 16384] }
+length = [1.2, 2.1]
+width = [0.7, 1.2]
+lantern = 0.6
+porch = 0.4
+wing = 0.35
+turret = 0.35
+lean = 0.01
+
+# A length of town wall, bent a little at a joint; now and then buttressed, or with a stair up its
+# town side.
+[[symbols.slot]]
+id = "town.wall"
+generator = "town.wall"
+
+[symbols.slot.params]
+placed = { name = "wall", size = [20480, 12288] }
+masonry = { thickness = [0.16, 0.24], height = [0.7, 1.0], merlon = 0.22 }
+length = [2.6, 3.4]
+kink = 0.025
+corner = 0.0
+buttress = 0.35
+stair = 0.3
+
+# A corner of the wall, turning towards the town.
+[[symbols.slot]]
+id = "town.wall.corner"
+generator = "town.wall"
+
+[symbols.slot.params]
+placed = { name = "wall-corner", size = [16384, 16384] }
+masonry = { thickness = [0.16, 0.24], height = [0.7, 1.0], merlon = 0.22 }
+length = [2.4, 3.0]
+kink = 0.0
+corner = 1.0
+buttress = 0.35
+stair = 0.3
+
+# A tower astride the wall: round under a cone roof, now and then open and crenellated, now and
+# then square under a pyramid roof.
+[[symbols.slot]]
+id = "town.tower"
+generator = "town.tower"
+
+[symbols.slot.params]
+placed = { name = "tower", size = [16384, 12288] }
+masonry = { thickness = [0.16, 0.24], height = [0.7, 1.0], merlon = 0.22 }
+radius = [0.32, 0.45]
+stub = [0.7, 1.0]
+bend = 0.03
+rise = [1.4, 1.8]
+open = 0.3
+square = 0.2
+
+# A gate: a gatehouse over the street between two towers, round or square; now and then one gate
+# tower astride the street instead.
+[[symbols.slot]]
+id = "town.gate"
+generator = "town.gate"
+
+[symbols.slot.params]
+placed = { name = "gate", size = [20480, 12288] }
+masonry = { thickness = [0.16, 0.24], height = [0.7, 1.0], merlon = 0.22 }
+passage = [0.3, 0.4]
+depth = [0.5, 0.7]
+radius = [0.28, 0.36]
+round = 0.75
+single = 0.3
+stub = [0.6, 0.9]
+street = [0.35, 0.5]
+
+# A stone quay along the water, its joint line dashed: now and then steps down into the water or a
+# jetty out over it, a few bollards.
+[[symbols.slot]]
+id = "town.quay"
+generator = "town.quay"
+
+[symbols.slot.params]
+placed = { name = "quay", size = [16384, 12288] }
+length = [2.2, 3.6]
+width = [0.25, 0.6]
+water = [0.35, 0.85]
+kink = 0.045
+steps = 0.35
+jetty = 0.3
+bollards = [1, 3]
+
+# A stone bridge over a river a little out of square, splayed at its ends and bent a little at its
+# middle, its piers' cutwaters up and down the stream; now and then a house on it.
+[[symbols.slot]]
+id = "town.bridge"
+generator = "town.bridge"
+
+[symbols.slot.params]
+placed = { name = "bridge", size = [16384, 16384] }
+span = [0.9, 1.6]
+width = [0.35, 0.5]
+bank = [0.3, 0.55]
+splay = [1.1, 1.6]
+skew = 0.05
+bend = 0.025
+piers = [1, 3]
+house = 0.25
+
+# A tree, or a clump of two or three.
+[[symbols.slot]]
+id = "town.tree"
+generator = "town.tree"
+
+[symbols.slot.params]
+placed = { name = "tree", size = [12288, 12288] }
+crowns = [1, 3]
+radius = [0.35, 0.5]
+spread = [0.7, 1.0]
+lobes = [7, 11]
+notch = [0.12, 0.22]
+height = [1.6, 2.4]
+
+# A hedge: now and then broken by a gateway, or with a tree standing in it.
+[[symbols.slot]]
+id = "town.hedge"
+generator = "town.hedge"
+
+[symbols.slot.params]
+placed = { name = "hedge", size = [20480, 12288] }
+length = [2.4, 3.2]
+width = [0.22, 0.3]
+height = [0.35, 0.5]
+gap = 0.35
+tree = 0.3
+
+# The special buildings a town is found by (R6 C9, D250): candidates, not yet in the pack. Draw them
+# apart from the pieces above (`gen market-town --slot town.cathedral,...` into a folder of their
+# own), since the whole theme is more than a sheet's 64 cells. Each stands out from the houses: larger,
+# roofed in sandstone with a heavy outline (but for the inn and the mill's shed), open ground round it.
+
+# A cathedral: nave between aisles, transepts and a crossing tower, a choir; its east end round or
+# square with a chapel beyond, one tower at the west front or two; now and then a spire.
+[[symbols.slot]]
+id = "town.cathedral"
+generator = "town.cathedral"
+
+[symbols.slot.params]
+placed = { name = "cathedral", size = [40960, 24576] }
+length = [2.2, 3.4]
+width = [0.75, 0.95]
+aisle = [0.35, 0.6]
+choir = [0.25, 0.5]
+arms = [0.4, 0.85]
+west = 0.6
+apse = 0.5
+spire = 0.35
+lean = 0.01
+
+# A town hall (a guildhall): a front range and wings round a paved court, a belfry on the front;
+# now and then the court closed behind, a lantern instead of the belfry, a porch.
+[[symbols.slot]]
+id = "town.guildhall"
+generator = "town.guildhall"
+
+[symbols.slot.params]
+placed = { name = "guildhall", size = [20480, 24576] }
+length = [2.2, 3.0]
+width = [0.7, 0.95]
+court = [0.4, 0.6]
+closed = 0.35
+lantern = 0.3
+porch = 0.4
+lean = 0.01
+
+# A round building under a ribbed cone and its lantern; now and then a lower ring round it, many
+# sided and buttressed (a chapter house), a porch.
+[[symbols.slot]]
+id = "town.rotunda"
+generator = "town.rotunda"
+
+[symbols.slot.params]
+placed = { name = "rotunda", size = [20480, 20480] }
+radius = [0.8, 1.1]
+ring = [0.25, 0.4]
+ringed = 0.4
+sided = 0.4
+porch = 0.5
+
+# A market cross: steps round a tall shaft and its head; now and then covered, an eight-sided roof
+# over the steps.
+[[symbols.slot]]
+id = "town.cross"
+generator = "town.cross"
+
+[symbols.slot.params]
+placed = { name = "market-cross", size = [12288, 12288] }
+steps = [2, 3]
+base = [0.7, 0.9]
+shaft = [1.2, 1.8]
+covered = 0.35
+
+# A windmill: a round tower or a square post mill, four sails across it; now and then a shed.
+[[symbols.slot]]
+id = "town.mill"
+generator = "town.mill"
+
+[symbols.slot.params]
+placed = { name = "mill", size = [24576, 24576] }
+radius = [0.5, 0.58]
+sails = [1.1, 1.3]
+post = 0.3
+shed = 0.5
+
+# A coaching inn: its front range broken by a carriage way into a cobbled yard, a range down one
+# side; now and then down both, stables across the back, a well.
+[[symbols.slot]]
+id = "town.inn"
+generator = "town.inn"
+
+[symbols.slot.params]
+placed = { name = "inn", size = [20480, 16384] }
+length = [2.5, 3.1]
+width = [0.6, 0.8]
+yard = [1.0, 1.5]
+both = 0.4
+stables = 0.4
+well = 0.5
+lean = 0.015
+
+# An abbey: its church along one side of a cloister, a green garth with paths and a walk round it,
+# three ranges round that; now and then a fountain, a chapter house, the tower at the crossing.
+[[symbols.slot]]
+id = "town.abbey"
+generator = "town.abbey"
+
+[symbols.slot.params]
+placed = { name = "abbey", size = [36864, 28672] }
+cloister = [1.8, 2.4]
+range = [0.6, 0.8]
+choir = [1.0, 1.6]
+fountain = 0.5
+chapter = 0.4
+crossing = 0.5
+lean = 0.01

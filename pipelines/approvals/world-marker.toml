@@ -1,0 +1,1582 @@
+# The approvals of pack `world-marker` (R4 plan §3.4): append-only receipts, written by `packtool accept`.
+
+[[receipt]]
+id = 1
+asset = "symbols/hill.1.toml"
+revision = 1
+output_sha256 = "f9a8f2e440e8ee980ed97503b9a86ebd2169a34f3fc1b8b7abb9bc4dbbebfda3"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "2452adf35d95e9c8e41d0991973115f6280b64623c6f0af326332a89bf679ed4", seed = 1, version = 1 }
+evidence = { cell = 1, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 2
+asset = "symbols/hill.2.toml"
+revision = 1
+output_sha256 = "eab268ba994494dfd1def548ad3aff54d139b8a44155174574c0ecd6e312bdd6"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "2452adf35d95e9c8e41d0991973115f6280b64623c6f0af326332a89bf679ed4", seed = 2, version = 1 }
+evidence = { cell = 2, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 3
+asset = "symbols/hill.3.toml"
+revision = 1
+output_sha256 = "9bc0fd3ab2eca6a44946753c8890d0d96a65801c21830db3a52fe92d3afdb7a8"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "2452adf35d95e9c8e41d0991973115f6280b64623c6f0af326332a89bf679ed4", seed = 3, version = 1 }
+evidence = { cell = 3, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 4
+asset = "symbols/hill.4.toml"
+revision = 1
+output_sha256 = "119acd266d69ab8f6cb4e97e90d96ee59728a0422012d8a3c71b61bd15194143"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "2452adf35d95e9c8e41d0991973115f6280b64623c6f0af326332a89bf679ed4", seed = 4, version = 1 }
+evidence = { cell = 4, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 5
+asset = "symbols/hill.5.toml"
+revision = 1
+output_sha256 = "0ecdfa06c3e4e44a6ea3ee43ee2c0598834e4bb40e9c0b5e75067f12cb4aaacd"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "2452adf35d95e9c8e41d0991973115f6280b64623c6f0af326332a89bf679ed4", seed = 5, version = 1 }
+evidence = { cell = 5, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 6
+asset = "symbols/hill.6.toml"
+revision = 1
+output_sha256 = "0eb3488090ed796cde0d34d715c396da1f5140b546750238ff77b3fe9726b2cd"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "2452adf35d95e9c8e41d0991973115f6280b64623c6f0af326332a89bf679ed4", seed = 6, version = 1 }
+evidence = { cell = 6, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 7
+asset = "symbols/marsh.1.toml"
+revision = 1
+output_sha256 = "cd44ae93825cfa59f58f64546917dcaa50d8f8f6e1d886cbac6abfc1e0330e43"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "d497903c0fde39a16000900e210f0f5d751a44576d7550ab1f383274456abac0", seed = 1, version = 1 }
+evidence = { cell = 7, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 8
+asset = "symbols/marsh.2.toml"
+revision = 1
+output_sha256 = "5cffe0fe281f8dbcddfedb9016ef5d6332b9d505b4e6f2f4b355283c9bc891f4"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "d497903c0fde39a16000900e210f0f5d751a44576d7550ab1f383274456abac0", seed = 2, version = 1 }
+evidence = { cell = 8, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 9
+asset = "symbols/marsh.3.toml"
+revision = 1
+output_sha256 = "f9c96c592f1e14075f5ade8d0ee5a439a89e1b9fa3ba2a65c09f359d60f4d364"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "d497903c0fde39a16000900e210f0f5d751a44576d7550ab1f383274456abac0", seed = 3, version = 1 }
+evidence = { cell = 9, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 10
+asset = "symbols/marsh.4.toml"
+revision = 1
+output_sha256 = "d9083a86b80afd9d0cf86cc9c356882f565927d91f537d36f2e48003f8e536dd"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "d497903c0fde39a16000900e210f0f5d751a44576d7550ab1f383274456abac0", seed = 4, version = 1 }
+evidence = { cell = 10, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 11
+asset = "symbols/marsh.5.toml"
+revision = 1
+output_sha256 = "09628437d0a2ad1bc7c3194e79bce0d4bbdf90f4fc5cf5b1a940a9acadf7ae4b"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "d497903c0fde39a16000900e210f0f5d751a44576d7550ab1f383274456abac0", seed = 5, version = 1 }
+evidence = { cell = 11, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 12
+asset = "symbols/marsh.6.toml"
+revision = 1
+output_sha256 = "f32c788227c900df072247b1113422bb103ed9610efd2574abe2be003cb01bb3"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "d497903c0fde39a16000900e210f0f5d751a44576d7550ab1f383274456abac0", seed = 6, version = 1 }
+evidence = { cell = 12, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 13
+asset = "symbols/mountain.1.toml"
+revision = 1
+output_sha256 = "d38141563a9c85ec6bd68e6a3e18d3c7769d59de159041da478f0a270d6e5f93"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "f36f5c1c7437017380d243b5014940138de684801571dd79867140076251f00a", seed = 1, version = 1 }
+evidence = { cell = 13, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 14
+asset = "symbols/mountain.2.toml"
+revision = 1
+output_sha256 = "dae33fa75e8a4d85f4f7181261d5c527ef75ee9955918b6ca30eadf621979ce6"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "f36f5c1c7437017380d243b5014940138de684801571dd79867140076251f00a", seed = 2, version = 1 }
+evidence = { cell = 14, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 15
+asset = "symbols/mountain.3.toml"
+revision = 1
+output_sha256 = "1d2af839535bd43de8d79b5c7bf13d53cb21322e9ecd9e216cc5986d04221c8e"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "f36f5c1c7437017380d243b5014940138de684801571dd79867140076251f00a", seed = 3, version = 1 }
+evidence = { cell = 15, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 16
+asset = "symbols/mountain.4.toml"
+revision = 1
+output_sha256 = "10cede61c3715f778509ccfa1271e57d4e37339246f3877cf8e97fb8bb1f7962"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "f36f5c1c7437017380d243b5014940138de684801571dd79867140076251f00a", seed = 4, version = 1 }
+evidence = { cell = 16, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 17
+asset = "symbols/mountain.5.toml"
+revision = 1
+output_sha256 = "290b8e7722b607667253b3fb46b1960692db84500b29bfe204631c7c6252034c"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "f36f5c1c7437017380d243b5014940138de684801571dd79867140076251f00a", seed = 5, version = 1 }
+evidence = { cell = 17, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 18
+asset = "symbols/mountain.6.toml"
+revision = 1
+output_sha256 = "2b1481b61600e969f42876548c84bafcaf15e10dd0b68d5fdcfa5e3f2a966371"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "f36f5c1c7437017380d243b5014940138de684801571dd79867140076251f00a", seed = 6, version = 1 }
+evidence = { cell = 18, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 19
+asset = "symbols/plain.1.toml"
+revision = 1
+output_sha256 = "189c6ab843f0a377914c4b4c80bd7418fba3fed0a0c818ae7a4712e9e2c117c8"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "7a51321bd61445c4aead4b6725c329a456b8ec793e81bc7927c2df4fdc508d6d", seed = 1, version = 1 }
+evidence = { cell = 19, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 20
+asset = "symbols/plain.2.toml"
+revision = 1
+output_sha256 = "a94228f84c865343ccecc8fd8f08138eac83df166fdf7aa533ea5eff900d3116"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "7a51321bd61445c4aead4b6725c329a456b8ec793e81bc7927c2df4fdc508d6d", seed = 2, version = 1 }
+evidence = { cell = 20, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 21
+asset = "symbols/plain.3.toml"
+revision = 1
+output_sha256 = "c9582016365454fc987d1eac05616b39643fb4b1c2ccd90f1c41b8f30548e654"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "7a51321bd61445c4aead4b6725c329a456b8ec793e81bc7927c2df4fdc508d6d", seed = 3, version = 1 }
+evidence = { cell = 21, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 22
+asset = "symbols/plain.4.toml"
+revision = 1
+output_sha256 = "40a7693c935ae29da9203869616052b96f688135036dbe5c8785126c49f0dfb5"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "7a51321bd61445c4aead4b6725c329a456b8ec793e81bc7927c2df4fdc508d6d", seed = 4, version = 1 }
+evidence = { cell = 22, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 23
+asset = "symbols/plain.5.toml"
+revision = 1
+output_sha256 = "70c31ff17b4d2f19e30dc353e3ab49bac00daa33b28df14afeda3b9a4eb090c7"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "7a51321bd61445c4aead4b6725c329a456b8ec793e81bc7927c2df4fdc508d6d", seed = 5, version = 1 }
+evidence = { cell = 23, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 24
+asset = "symbols/plain.6.toml"
+revision = 1
+output_sha256 = "bd7a97976f5ef004083ca296ea8a4214d531c12e1a40a21fc547d407df35d887"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "7a51321bd61445c4aead4b6725c329a456b8ec793e81bc7927c2df4fdc508d6d", seed = 6, version = 1 }
+evidence = { cell = 24, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 25
+asset = "symbols/range-left.1.toml"
+revision = 1
+output_sha256 = "e511ee6ecc1e4e3d412345ace60c95bdb4c421a91018869d43e4b023bc2b851f"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "428f8b54097f5e593286982d6bf2ab0764f7b41c06509775c434d990a64316e5", seed = 1, version = 1 }
+evidence = { cell = 25, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 26
+asset = "symbols/range-left.2.toml"
+revision = 1
+output_sha256 = "b5088dcd8f131be749b8a214053e00db201c11eb9f13e6065dab83c3c1aad5be"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "428f8b54097f5e593286982d6bf2ab0764f7b41c06509775c434d990a64316e5", seed = 2, version = 1 }
+evidence = { cell = 26, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 27
+asset = "symbols/range-left.3.toml"
+revision = 1
+output_sha256 = "24799995a41fa894d827fa8935437aef0622ac36d80af2651d926bb8f55414bb"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "428f8b54097f5e593286982d6bf2ab0764f7b41c06509775c434d990a64316e5", seed = 3, version = 1 }
+evidence = { cell = 27, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 28
+asset = "symbols/range-left.4.toml"
+revision = 1
+output_sha256 = "dcf80cba5c2fc3db364c740dd8e21b464e2ad2841a1caea299dddef07d15854d"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "428f8b54097f5e593286982d6bf2ab0764f7b41c06509775c434d990a64316e5", seed = 4, version = 1 }
+evidence = { cell = 28, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 29
+asset = "symbols/range-middle.1.toml"
+revision = 1
+output_sha256 = "5017a589b742e8752a41ff6e245f5f640336a48ab68c4d21f3c9279cad044c93"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "919ff1d1f4ce6f50d669684d0b5231c5267f41acb38a162c12e52683c1730d67", seed = 1, version = 1 }
+evidence = { cell = 29, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 30
+asset = "symbols/range-middle.2.toml"
+revision = 1
+output_sha256 = "9b212537713fb79b362129ead8f34676f6d295c44430723ae2aca92a1d31ba81"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "919ff1d1f4ce6f50d669684d0b5231c5267f41acb38a162c12e52683c1730d67", seed = 2, version = 1 }
+evidence = { cell = 30, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 31
+asset = "symbols/range-middle.3.toml"
+revision = 1
+output_sha256 = "71a16b94bf74ec5138eb41825dcc2a68914a413001d316993ca163605349d239"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "919ff1d1f4ce6f50d669684d0b5231c5267f41acb38a162c12e52683c1730d67", seed = 3, version = 1 }
+evidence = { cell = 31, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 32
+asset = "symbols/range-middle.4.toml"
+revision = 1
+output_sha256 = "ed1fc7dba41e2c3f621a6559cd9689cfd512620b6f7bb8cec9cc619d93058039"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "919ff1d1f4ce6f50d669684d0b5231c5267f41acb38a162c12e52683c1730d67", seed = 4, version = 1 }
+evidence = { cell = 32, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 33
+asset = "symbols/range-right.1.toml"
+revision = 1
+output_sha256 = "c9ff09ea8bb842d7f5a70b589fadaa129d2ac0b9323bd5e6681a01b687db69ff"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "c874a35ae89d09729fea237209b304f7fd8a986ce67a4a67e8e965abb96ba55c", seed = 1, version = 1 }
+evidence = { cell = 33, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 34
+asset = "symbols/range-right.2.toml"
+revision = 1
+output_sha256 = "22181e1e5ca79b0d775bff3a9e41dac91a350a7d119dae328d0d4f894154fa37"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "c874a35ae89d09729fea237209b304f7fd8a986ce67a4a67e8e965abb96ba55c", seed = 2, version = 1 }
+evidence = { cell = 34, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 35
+asset = "symbols/range-right.3.toml"
+revision = 1
+output_sha256 = "4ca7bafc513f13378e32b19a49162bb0c3811346d43d72320f9ab6375a404626"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "c874a35ae89d09729fea237209b304f7fd8a986ce67a4a67e8e965abb96ba55c", seed = 3, version = 1 }
+evidence = { cell = 35, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 36
+asset = "symbols/range-right.4.toml"
+revision = 1
+output_sha256 = "750a6d7a760582e7ee3902e7900eab17154ab93b4eb79bc895edcf4686b50f75"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "c874a35ae89d09729fea237209b304f7fd8a986ce67a4a67e8e965abb96ba55c", seed = 4, version = 1 }
+evidence = { cell = 36, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 37
+asset = "symbols/broadleaf.1.toml"
+revision = 1
+output_sha256 = "de010eeb5c4d40e3cd7213782b21b503e70fe9723ca631ac83c8f6f277dfd333"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "17f33ad87af33066cdcc0d8ee7bd7467c62611f1af93b30e02bbc782fdf0c1d7", seed = 1, version = 1 }
+evidence = { cell = 37, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 38
+asset = "symbols/broadleaf.2.toml"
+revision = 1
+output_sha256 = "2e73c6430e8fee03a12b6585697f0477e9ed70c78085f08abfcd927220c1b4b9"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "17f33ad87af33066cdcc0d8ee7bd7467c62611f1af93b30e02bbc782fdf0c1d7", seed = 2, version = 1 }
+evidence = { cell = 38, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 39
+asset = "symbols/broadleaf.3.toml"
+revision = 1
+output_sha256 = "d45815334bc23839cc476905c29b915c659d719b266c1b9f2f9062a0ecacfec3"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "17f33ad87af33066cdcc0d8ee7bd7467c62611f1af93b30e02bbc782fdf0c1d7", seed = 3, version = 1 }
+evidence = { cell = 39, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 40
+asset = "symbols/broadleaf.4.toml"
+revision = 1
+output_sha256 = "61b5a4d3fcb3467fe981fb8cbb333034798c18fdf7126cc84429ef09f67b06a1"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "17f33ad87af33066cdcc0d8ee7bd7467c62611f1af93b30e02bbc782fdf0c1d7", seed = 4, version = 1 }
+evidence = { cell = 40, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 41
+asset = "symbols/broadleaf.5.toml"
+revision = 1
+output_sha256 = "d8f67a05e3f73c6ab41b8e755ae8a511cc40057d7ffe04965dd8ba6779cda66a"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "17f33ad87af33066cdcc0d8ee7bd7467c62611f1af93b30e02bbc782fdf0c1d7", seed = 5, version = 1 }
+evidence = { cell = 41, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 42
+asset = "symbols/broadleaf.6.toml"
+revision = 1
+output_sha256 = "b1faad2175076bbef491681fc4c7e16bd1dbd51376929af3ccc83d43b89bc41d"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "17f33ad87af33066cdcc0d8ee7bd7467c62611f1af93b30e02bbc782fdf0c1d7", seed = 6, version = 1 }
+evidence = { cell = 42, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 43
+asset = "symbols/conifer.1.toml"
+revision = 1
+output_sha256 = "2b92ca6c2562ada9e25052350d592408405633ccd39193632aab4bb3e96cbad7"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "a6f6b7f2a9df0de505b19b1bcab40aa1b033748930e64bf5cdd0dbead3f0cf74", seed = 1, version = 1 }
+evidence = { cell = 43, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 44
+asset = "symbols/conifer.2.toml"
+revision = 1
+output_sha256 = "ea9f51c94302e65f979631e81c89eea43b1abfe16fafe11d4bcf51511d559ec2"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "a6f6b7f2a9df0de505b19b1bcab40aa1b033748930e64bf5cdd0dbead3f0cf74", seed = 2, version = 1 }
+evidence = { cell = 44, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 45
+asset = "symbols/conifer.3.toml"
+revision = 1
+output_sha256 = "7d87d2550f3e49e6df99a863a9f251e8c769d6620179518c3af4d36da9641d12"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "a6f6b7f2a9df0de505b19b1bcab40aa1b033748930e64bf5cdd0dbead3f0cf74", seed = 3, version = 1 }
+evidence = { cell = 45, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 46
+asset = "symbols/conifer.4.toml"
+revision = 1
+output_sha256 = "e374d66300b79188e8830f45e74db81491897bdb1901107e8e09dd1162118d82"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "a6f6b7f2a9df0de505b19b1bcab40aa1b033748930e64bf5cdd0dbead3f0cf74", seed = 4, version = 1 }
+evidence = { cell = 46, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 47
+asset = "symbols/conifer.5.toml"
+revision = 1
+output_sha256 = "ad37e26b06d098d1803233b1b7a17538860ce76c1238f8004332a5460a8acda0"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "a6f6b7f2a9df0de505b19b1bcab40aa1b033748930e64bf5cdd0dbead3f0cf74", seed = 5, version = 1 }
+evidence = { cell = 47, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 48
+asset = "symbols/conifer.6.toml"
+revision = 1
+output_sha256 = "4d06ea93bca565c3ddea4aca2f0e3d87b3da4bc3c04e66a90c6a99fbaf8764a0"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "a6f6b7f2a9df0de505b19b1bcab40aa1b033748930e64bf5cdd0dbead3f0cf74", seed = 6, version = 1 }
+evidence = { cell = 48, sheet_sha256 = "e10b01ace5fb800352f99238ef5cbde8c47ba033ee0afca9f65708d7adf8bd3d" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 49
+asset = "symbols/compass.1.toml"
+revision = 1
+output_sha256 = "e7aad1ea46769fadbe26ed29e31159f867421a11eee9f35a86ccc9e5dc901162"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "634140092be9ac43507cb39da08fd0758c6fec613cf85f5395787a78ad253f4e", seed = 1, version = 1 }
+evidence = { cell = 1, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 50
+asset = "symbols/compass.2.toml"
+revision = 1
+output_sha256 = "a258fcebfeaa632064f0e9a41f05a3a1b9126f7cde5578133b20f9a36de91a5b"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "634140092be9ac43507cb39da08fd0758c6fec613cf85f5395787a78ad253f4e", seed = 2, version = 1 }
+evidence = { cell = 2, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 51
+asset = "symbols/compass.3.toml"
+revision = 1
+output_sha256 = "d110a0f7ad3b412212da941e645e73a141c46a061b3bc96c8233b0cb42762d82"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "634140092be9ac43507cb39da08fd0758c6fec613cf85f5395787a78ad253f4e", seed = 3, version = 1 }
+evidence = { cell = 3, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 52
+asset = "symbols/compass.4.toml"
+revision = 1
+output_sha256 = "722122318bab9c360fd4c2da111a318b15b737ff8d1e90794324c0aaf33c3ab5"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "634140092be9ac43507cb39da08fd0758c6fec613cf85f5395787a78ad253f4e", seed = 4, version = 1 }
+evidence = { cell = 4, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 53
+asset = "symbols/bridge.1.toml"
+revision = 1
+output_sha256 = "78a86b99b3a25d7b57c2fe853a7f810ac17b51097bf48d812432e4701c5ded19"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "9b373a7df6926098f537462c270e771c62d677c062881b1e8c96b5f451700659", seed = 1, version = 1 }
+evidence = { cell = 5, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 54
+asset = "symbols/bridge.2.toml"
+revision = 1
+output_sha256 = "260d8f06f91b036fdc81dafaafd59746ce7c7bbf3e422a553844a75ec2483287"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "9b373a7df6926098f537462c270e771c62d677c062881b1e8c96b5f451700659", seed = 2, version = 1 }
+evidence = { cell = 6, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 55
+asset = "symbols/bridge.3.toml"
+revision = 1
+output_sha256 = "f87f0dba7593d0089c912fd3d7cd10c61e96464064380b5f5d5ea8a29814a91f"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "9b373a7df6926098f537462c270e771c62d677c062881b1e8c96b5f451700659", seed = 3, version = 1 }
+evidence = { cell = 7, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 56
+asset = "symbols/bridge.4.toml"
+revision = 1
+output_sha256 = "0469590d41a76d80a9bf84c556fe6cfb711a08a808a17e5bec4c7b121587a4c2"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "9b373a7df6926098f537462c270e771c62d677c062881b1e8c96b5f451700659", seed = 4, version = 1 }
+evidence = { cell = 8, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 57
+asset = "symbols/castle.1.toml"
+revision = 1
+output_sha256 = "889c29628c05c9e1ed7a78b0278507dc2e635fe93900dd09559ed32bf76d0aed"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "7c9f30fb8b5e64f5472329394eeafb572efbba35b8310a93263e190d2881aab0", seed = 1, version = 1 }
+evidence = { cell = 9, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 58
+asset = "symbols/castle.2.toml"
+revision = 1
+output_sha256 = "b5b4b8c874ac2954cce6682b68c67755c8031568abe3c48c3c760acf9df42770"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "7c9f30fb8b5e64f5472329394eeafb572efbba35b8310a93263e190d2881aab0", seed = 2, version = 1 }
+evidence = { cell = 10, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 59
+asset = "symbols/castle.3.toml"
+revision = 1
+output_sha256 = "addab55df128171b2d3fb13cd5ac1d3d45bc7ad38f17e93ffa0e47b93202c46b"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "7c9f30fb8b5e64f5472329394eeafb572efbba35b8310a93263e190d2881aab0", seed = 3, version = 1 }
+evidence = { cell = 11, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 60
+asset = "symbols/castle.4.toml"
+revision = 1
+output_sha256 = "e4cd0ef2e375d2f8c9bab571f2a5a499b73aab3f71a39b6d6a40442ef2648be8"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "7c9f30fb8b5e64f5472329394eeafb572efbba35b8310a93263e190d2881aab0", seed = 4, version = 1 }
+evidence = { cell = 12, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 61
+asset = "symbols/cave.2.toml"
+revision = 1
+output_sha256 = "a96918154b6246e05342cd24ad28e95b815284a7810fbb26194f00218a44d72b"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "7025050bfc06c7a4313cc4598f65e84d8c3eb6f1c2802b39fbb873a47f3e43cd", seed = 2, version = 1 }
+evidence = { cell = 13, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 62
+asset = "symbols/cave.3.toml"
+revision = 1
+output_sha256 = "42acbb1c43295cf6accd2ba6b02e099acef0d4751312fd72b6f13646a622cb4b"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "7025050bfc06c7a4313cc4598f65e84d8c3eb6f1c2802b39fbb873a47f3e43cd", seed = 3, version = 1 }
+evidence = { cell = 14, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 63
+asset = "symbols/cave.4.toml"
+revision = 1
+output_sha256 = "14494583c04d985db46629780c64f5f8256199f0a066a70e330734f519e65282"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "7025050bfc06c7a4313cc4598f65e84d8c3eb6f1c2802b39fbb873a47f3e43cd", seed = 4, version = 1 }
+evidence = { cell = 15, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 64
+asset = "symbols/cave.5.toml"
+revision = 1
+output_sha256 = "d1d44b0fdb2175bdff5aa6f042bae2b0263ac560e4dbc0052d9009585373c6b5"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "7025050bfc06c7a4313cc4598f65e84d8c3eb6f1c2802b39fbb873a47f3e43cd", seed = 5, version = 1 }
+evidence = { cell = 16, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 65
+asset = "symbols/port.1.toml"
+revision = 1
+output_sha256 = "3909e4057e671b6d93673046cfa8ab147f9f92598b046ffcf9b38fffd38a857e"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "80d89cf3eaf6344057cccb82b9166e4e456064944ac9bd2084bcc03920feeae6", seed = 1, version = 1 }
+evidence = { cell = 17, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 66
+asset = "symbols/port.2.toml"
+revision = 1
+output_sha256 = "19936b01492319e5fe7a21d6e1445438fb2c3f9c73067e605edf13bf31c2b65c"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "80d89cf3eaf6344057cccb82b9166e4e456064944ac9bd2084bcc03920feeae6", seed = 2, version = 1 }
+evidence = { cell = 18, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 67
+asset = "symbols/port.3.toml"
+revision = 1
+output_sha256 = "8f3e0e35156cb0737fb079be54ab05046c3a83d3275bc7890cdceda5d5e5c437"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "80d89cf3eaf6344057cccb82b9166e4e456064944ac9bd2084bcc03920feeae6", seed = 3, version = 1 }
+evidence = { cell = 19, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 68
+asset = "symbols/port.4.toml"
+revision = 1
+output_sha256 = "4eea469f09ee5a39725d354c20393f7505ce9f6e65f0f10c516b9c11b2c0c617"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "80d89cf3eaf6344057cccb82b9166e4e456064944ac9bd2084bcc03920feeae6", seed = 4, version = 1 }
+evidence = { cell = 20, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 69
+asset = "symbols/ruin.2.toml"
+revision = 1
+output_sha256 = "5cf77582e2e25efc4801f21d01ae142f8a3397ebd62276581a03670e894d3ccd"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "346dbffe5bdf9379d707db3175254471e52add94edf6febb6397a7f470eb345c", seed = 2, version = 1 }
+evidence = { cell = 21, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 70
+asset = "symbols/ruin.3.toml"
+revision = 1
+output_sha256 = "380dcc072e740014aaa309ffdf78e2ad27bdb8e992f00c3f2a86f7834bee7050"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "346dbffe5bdf9379d707db3175254471e52add94edf6febb6397a7f470eb345c", seed = 3, version = 1 }
+evidence = { cell = 22, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 71
+asset = "symbols/ruin.4.toml"
+revision = 1
+output_sha256 = "9ce85999a540ffb4a90c50c4c4929ac70a4db5def0249006a37055a5c15f0186"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "346dbffe5bdf9379d707db3175254471e52add94edf6febb6397a7f470eb345c", seed = 4, version = 1 }
+evidence = { cell = 23, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 72
+asset = "symbols/ruin.5.toml"
+revision = 1
+output_sha256 = "dd8c3caf6142b47df60c052d9864a9b530dc0e4b44385e0e8c5d1916978bab8e"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "346dbffe5bdf9379d707db3175254471e52add94edf6febb6397a7f470eb345c", seed = 5, version = 1 }
+evidence = { cell = 24, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 73
+asset = "symbols/stones.1.toml"
+revision = 1
+output_sha256 = "b32fe77d1edee7c16eec6f9a40deefee9290b4221a7c3c0a6ebb08e80417ca98"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "f9647261405b9ca4c4344435cf4753e9bcbe471986545a1e6fe4bea32014f833", seed = 1, version = 1 }
+evidence = { cell = 25, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 74
+asset = "symbols/stones.2.toml"
+revision = 1
+output_sha256 = "eb63e911af66c0aa312369c32cbe7b89610dfeb464791bdb6c1c4d75c5e2b4d9"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "f9647261405b9ca4c4344435cf4753e9bcbe471986545a1e6fe4bea32014f833", seed = 2, version = 1 }
+evidence = { cell = 26, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 75
+asset = "symbols/stones.3.toml"
+revision = 1
+output_sha256 = "b9eb65053ed6c6beb128d1b501ff64250a03a0b2479f7cc8a2a4d167e461074d"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "f9647261405b9ca4c4344435cf4753e9bcbe471986545a1e6fe4bea32014f833", seed = 3, version = 1 }
+evidence = { cell = 27, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 76
+asset = "symbols/stones.4.toml"
+revision = 1
+output_sha256 = "932a9987da7c7aad33f0bf3de184e728ea99036e28848968c49a2e3638f0e138"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "f9647261405b9ca4c4344435cf4753e9bcbe471986545a1e6fe4bea32014f833", seed = 4, version = 1 }
+evidence = { cell = 28, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 77
+asset = "symbols/temple.1.toml"
+revision = 1
+output_sha256 = "5e325192d1fca8e0363ec65805242a2776dd3f40d100b959db6129836a24f046"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "9d4834d0e7882f27268108f1e02a9d265b65b633de6915537effd8b15ed74ddd", seed = 1, version = 1 }
+evidence = { cell = 29, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 78
+asset = "symbols/temple.2.toml"
+revision = 1
+output_sha256 = "368ce990f15ddfa7ce0efd00ace30e42a8225c9cd6a2383d8543863506f2b525"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "9d4834d0e7882f27268108f1e02a9d265b65b633de6915537effd8b15ed74ddd", seed = 2, version = 1 }
+evidence = { cell = 30, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 79
+asset = "symbols/temple.3.toml"
+revision = 1
+output_sha256 = "f163f0d6448c17b24e40fbf7cc70c1704a1a3e070f4a7eddf620fd94a08b2d3a"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "9d4834d0e7882f27268108f1e02a9d265b65b633de6915537effd8b15ed74ddd", seed = 3, version = 1 }
+evidence = { cell = 31, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 80
+asset = "symbols/temple.4.toml"
+revision = 1
+output_sha256 = "826578509c62f62b8080622a7eb261e0649ae5e6439e79d3907c900af27cdb76"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "9d4834d0e7882f27268108f1e02a9d265b65b633de6915537effd8b15ed74ddd", seed = 4, version = 1 }
+evidence = { cell = 32, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 81
+asset = "symbols/tower.1.toml"
+revision = 1
+output_sha256 = "3e802d726b98a13d320d7dbf053cfb0b1118dd2b130588223753da47313f0ab2"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "fed2fedab567f08b1c4d5cd84ea2bafa64557c1dcafb32449c710cfbfede414f", seed = 1, version = 1 }
+evidence = { cell = 33, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 82
+asset = "symbols/tower.2.toml"
+revision = 1
+output_sha256 = "0593a71a3f0eccbc790cbe51a0c113e96e4b7d55c0c51c366358909af0024488"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "fed2fedab567f08b1c4d5cd84ea2bafa64557c1dcafb32449c710cfbfede414f", seed = 2, version = 1 }
+evidence = { cell = 34, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 83
+asset = "symbols/tower.3.toml"
+revision = 1
+output_sha256 = "4f9989e43f76f144cfb298e0f46f08fd5ac79e760ac7d9ed90b25f0f561e7c3f"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "fed2fedab567f08b1c4d5cd84ea2bafa64557c1dcafb32449c710cfbfede414f", seed = 3, version = 1 }
+evidence = { cell = 35, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 84
+asset = "symbols/tower.4.toml"
+revision = 1
+output_sha256 = "53be3947e5f30043d55ab5b629a9b66c02e55a950cc5a6aa5178f3d94a9f9e60"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "fed2fedab567f08b1c4d5cd84ea2bafa64557c1dcafb32449c710cfbfede414f", seed = 4, version = 1 }
+evidence = { cell = 36, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 85
+asset = "symbols/windmill.1.toml"
+revision = 1
+output_sha256 = "478a3c3dd3f659dc74f0e6d6523dcc331417e2f32ee54b452a53ef5e1dc05f01"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "5b239764d65cd7d5de26344eba1d038018dfb674aa3954135bde073be4af2b6d", seed = 1, version = 1 }
+evidence = { cell = 37, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 86
+asset = "symbols/windmill.2.toml"
+revision = 1
+output_sha256 = "1b1006147a94e69cb12cb79cc3d23840641aa216dad45844bd5297092d1ec062"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "5b239764d65cd7d5de26344eba1d038018dfb674aa3954135bde073be4af2b6d", seed = 2, version = 1 }
+evidence = { cell = 38, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 87
+asset = "symbols/windmill.3.toml"
+revision = 1
+output_sha256 = "0bd3c691008831693fd08f5c06a42fdbd43d37d6c3a637c4242fa66287986631"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "5b239764d65cd7d5de26344eba1d038018dfb674aa3954135bde073be4af2b6d", seed = 3, version = 1 }
+evidence = { cell = 39, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 88
+asset = "symbols/windmill.4.toml"
+revision = 1
+output_sha256 = "1eae6ce962420d24d9c8da84157785990ed56e25a24193316fd0e5146bb4ab4b"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "5b239764d65cd7d5de26344eba1d038018dfb674aa3954135bde073be4af2b6d", seed = 4, version = 1 }
+evidence = { cell = 40, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 89
+asset = "symbols/arrow.1.toml"
+revision = 1
+output_sha256 = "ca7049292cbbc1ade5995fca7c195ba1b4e1a4d7356f02991a86d21515dd44fe"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "d2692312b7245beb4efb4714e3389a4ecdf0e78c250d9664d3c3bfe276e8a142", seed = 1, version = 1 }
+evidence = { cell = 41, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 90
+asset = "symbols/arrow.2.toml"
+revision = 1
+output_sha256 = "231f9f9f64490054101ff58f1b8d4487b4afc8d30f6c9c2df48cf37b894ac472"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "d2692312b7245beb4efb4714e3389a4ecdf0e78c250d9664d3c3bfe276e8a142", seed = 2, version = 1 }
+evidence = { cell = 42, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 91
+asset = "symbols/arrow.3.toml"
+revision = 1
+output_sha256 = "769ec3e116edb1721e686d81c51146581f95f2c4351115cb6ac9f8526270736a"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "d2692312b7245beb4efb4714e3389a4ecdf0e78c250d9664d3c3bfe276e8a142", seed = 3, version = 1 }
+evidence = { cell = 43, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 92
+asset = "symbols/arrow.4.toml"
+revision = 1
+output_sha256 = "f25307f1686d77581b7f5c142c815bf4c792a7404727ba74926b58ad56540325"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "d2692312b7245beb4efb4714e3389a4ecdf0e78c250d9664d3c3bfe276e8a142", seed = 4, version = 1 }
+evidence = { cell = 44, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 93
+asset = "symbols/city.1.toml"
+revision = 1
+output_sha256 = "4cc5ad024db02b520efc66a4765ad636923df39d22ecd5c970b9b20ab262b065"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "d330546535360497c0c03b9dc4f105fab9e3037eb8e6ddbfa27e93ea9e060536", seed = 1, version = 1 }
+evidence = { cell = 45, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 94
+asset = "symbols/city.2.toml"
+revision = 1
+output_sha256 = "8bf631b1e1f215dee81bb1fa07e57b8adb292ab049153e894163bf317f7e3eae"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "d330546535360497c0c03b9dc4f105fab9e3037eb8e6ddbfa27e93ea9e060536", seed = 2, version = 1 }
+evidence = { cell = 46, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 95
+asset = "symbols/city.3.toml"
+revision = 1
+output_sha256 = "90ccca271e251964192e9db13ed6ec40366daebf3e36f2d1639d10b28dc5435b"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "d330546535360497c0c03b9dc4f105fab9e3037eb8e6ddbfa27e93ea9e060536", seed = 3, version = 1 }
+evidence = { cell = 47, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 96
+asset = "symbols/city.4.toml"
+revision = 1
+output_sha256 = "fd1d030753234aef10d7df8ee00554195582e480eb055b361d435c8693830a35"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "d330546535360497c0c03b9dc4f105fab9e3037eb8e6ddbfa27e93ea9e060536", seed = 4, version = 1 }
+evidence = { cell = 48, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 97
+asset = "symbols/hamlet.1.toml"
+revision = 1
+output_sha256 = "e8925b0f8c4184225cc98c2080447ff0211046e19354e724348e60c37a296a69"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "450c569510887aa5659afbcba459ac0d73ad30b78344ba115ac169bbc7760e4b", seed = 1, version = 1 }
+evidence = { cell = 49, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 98
+asset = "symbols/hamlet.2.toml"
+revision = 1
+output_sha256 = "6e3d504371237250ef27ce723b098a4c16e39e5611f8a5320cd50e12084ea582"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "450c569510887aa5659afbcba459ac0d73ad30b78344ba115ac169bbc7760e4b", seed = 2, version = 1 }
+evidence = { cell = 50, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 99
+asset = "symbols/hamlet.3.toml"
+revision = 1
+output_sha256 = "80de95cde3186c9025cbe466f7194061eb83b6b75faccd3d9e9f31d09b448550"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "450c569510887aa5659afbcba459ac0d73ad30b78344ba115ac169bbc7760e4b", seed = 3, version = 1 }
+evidence = { cell = 51, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 100
+asset = "symbols/hamlet.4.toml"
+revision = 1
+output_sha256 = "553d3133508c105ab331bf892ddc909cb02e7c0ba2ae652c8406a08ed864b8ef"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "450c569510887aa5659afbcba459ac0d73ad30b78344ba115ac169bbc7760e4b", seed = 4, version = 1 }
+evidence = { cell = 52, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 101
+asset = "symbols/town.1.toml"
+revision = 1
+output_sha256 = "e9d8a1eeb6ac112456df119dd07e048b1eadcd5e008a8dc80fc4bfe5d520b4af"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "e1a07149548dad243ccfab6d852890bd0277756a6c4ecf89ddcee70847416d33", seed = 1, version = 1 }
+evidence = { cell = 53, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 102
+asset = "symbols/town.2.toml"
+revision = 1
+output_sha256 = "365c46d4b869e79f2d5b1a340d1e67c4ad8dd388c94c332e133e1a6dc9a2130c"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "e1a07149548dad243ccfab6d852890bd0277756a6c4ecf89ddcee70847416d33", seed = 2, version = 1 }
+evidence = { cell = 54, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 103
+asset = "symbols/town.3.toml"
+revision = 1
+output_sha256 = "7dc01a116a04fb6660a7e45c1a45632034db2c7bab10655cad15498f401a770b"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "e1a07149548dad243ccfab6d852890bd0277756a6c4ecf89ddcee70847416d33", seed = 3, version = 1 }
+evidence = { cell = 55, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 104
+asset = "symbols/town.4.toml"
+revision = 1
+output_sha256 = "fa5504c5381856afb12518a2c4674537ca341d3fc9c46a193f09b482ceeb14d5"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "e1a07149548dad243ccfab6d852890bd0277756a6c4ecf89ddcee70847416d33", seed = 4, version = 1 }
+evidence = { cell = 56, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 105
+asset = "symbols/village.2.toml"
+revision = 1
+output_sha256 = "24dee2f52359de16f79423dab07bc4b6eeac1dcd2161533715f567bd661039b6"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "bc35533aeea9cc30fd543f08258a0cd748ad3d1d6c6ae9a5bc405743b6992b89", seed = 2, version = 1 }
+evidence = { cell = 57, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 106
+asset = "symbols/village.3.toml"
+revision = 1
+output_sha256 = "a3aeca0452d435c61e880fa2d7a7d3713611e0e7fe5a9603f43db0b137419695"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "bc35533aeea9cc30fd543f08258a0cd748ad3d1d6c6ae9a5bc405743b6992b89", seed = 3, version = 1 }
+evidence = { cell = 58, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 107
+asset = "symbols/village.4.toml"
+revision = 1
+output_sha256 = "9acb2ba8fe9da4ad4e5db5f95b55fa4b42fed2bdf325e7587235d25f07041342"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "bc35533aeea9cc30fd543f08258a0cd748ad3d1d6c6ae9a5bc405743b6992b89", seed = 4, version = 1 }
+evidence = { cell = 59, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 108
+asset = "symbols/village.5.toml"
+revision = 1
+output_sha256 = "ad21de45bd400b50f4c30c6ca8859a6fa83021a58a5c9fbca0367218292ba26e"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "bc35533aeea9cc30fd543f08258a0cd748ad3d1d6c6ae9a5bc405743b6992b89", seed = 5, version = 1 }
+evidence = { cell = 60, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 109
+asset = "symbols/walled.1.toml"
+revision = 1
+output_sha256 = "09da1abb3247056048f2016c7b99120a2b0030a0d214e798bb67f67cbf2a6eb7"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "229753f0fd6ab2c850063e07a3b08637d8974a4a127018ff2f65f47b937454ae", seed = 1, version = 1 }
+evidence = { cell = 61, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 110
+asset = "symbols/walled.2.toml"
+revision = 1
+output_sha256 = "a47b8bc22310c0eec250f7afbce7687bb8f545a163c9d4aadc2f4df96d3c1ea1"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "229753f0fd6ab2c850063e07a3b08637d8974a4a127018ff2f65f47b937454ae", seed = 2, version = 1 }
+evidence = { cell = 62, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 111
+asset = "symbols/walled.3.toml"
+revision = 1
+output_sha256 = "b068a83f295443282772772fce59158dd10e12066df47b94c7b8cdd18546fe10"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "229753f0fd6ab2c850063e07a3b08637d8974a4a127018ff2f65f47b937454ae", seed = 3, version = 1 }
+evidence = { cell = 63, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 112
+asset = "symbols/walled.4.toml"
+revision = 1
+output_sha256 = "bd0c92058ab621d0d12de16f810023e21f84da63e75d4487d5cd1304b86e20ea"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "229753f0fd6ab2c850063e07a3b08637d8974a4a127018ff2f65f47b937454ae", seed = 4, version = 1 }
+evidence = { cell = 64, sheet_sha256 = "539e269fdc4c9363a349a5160e16f5777e07705ff0ce460d36f51ebef4dc7544" }
+source = { commit = "c16a7b4963eeef4276fa1dcc773e597082a243cc", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "owner"
+on = "2026-12-21"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 113
+asset = "palettes/marker-black.toml"
+revision = 1
+output_sha256 = "2fa9f5877dcfe8ad6f3d4b26f0129fa8e1fe8887bc6302852f4f0ce77cc61338"
+identity = { inputs = [{ pipeline = "pipelines/snapshots/16c33642e16a5778244ea023387351692b95454a72f55afe7304293d9a95d235.toml", sha256 = "16c33642e16a5778244ea023387351692b95454a72f55afe7304293d9a95d235" }], kind = "derived", transform = "palette.srgb", version = 1 }
+evidence = { pr = 991 }
+source = { commit = "a48eb3223fa6ed8961caed0484725c472f2e911c", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "coordinator"
+on = "2026-12-22"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 114
+asset = "pack.toml"
+revision = 1
+output_sha256 = "ba12f6df87655df10588259ca897c20c09e8b24f1d8a4b37449dde44271e6be4"
+identity = { kind = "authored" }
+evidence = { pr = 991 }
+source = { commit = "184286c2c9e3eab4f73d2c6c1938a3d21f12c388", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "coordinator"
+on = "2026-12-22"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+method = "Written by hand: Marker, a black and white look for World maps (D279), its name approved (D280)"
+
+[[receipt]]
+id = 115
+asset = "looks/black.toml"
+revision = 1
+output_sha256 = "bf07567a035c0d374eb86bf75f1d3f02db0561a242cca5c908ef45b29d9b89e4"
+identity = { kind = "authored" }
+evidence = { pr = 991 }
+source = { commit = "184286c2c9e3eab4f73d2c6c1938a3d21f12c388", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "coordinator"
+on = "2026-12-22"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+method = "Written by hand: after the owner's own hand-drawn map, given for use: a white land, one heavy line along the shore and the rivers in the same pen"
+
+[[receipt]]
+id = 116
+asset = "themes/marker.toml"
+revision = 1
+output_sha256 = "421c33cb373a388600981b16b77e7a8c5160185b2049309696afd9069a75d708"
+identity = { kind = "authored" }
+evidence = { pr = 991 }
+source = { commit = "184286c2c9e3eab4f73d2c6c1938a3d21f12c388", digest = "79026fb1101cac8b3e0937a4f730a6b1936d66f9c512999ddd62f500d1220434" }
+by = "coordinator"
+on = "2026-12-22"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+method = "Written by hand: the slots its places fill, and names in Lex Gwyndor first (D257), then the hosts' faces in order"
+
+[[receipt]]
+id = 117
+asset = "themes/marker.toml"
+revision = 2
+output_sha256 = "274cb9ec8be0a3de9900045ddef97992c62a87c1f581bb4d9c98eab360e159e8"
+identity = { kind = "authored" }
+evidence = { pr = 1015 }
+source = { commit = "06b6bec700736b86c7a53b7b50b6a0bb32c4c22d", digest = "5252ebe1a278feb993b0cb82c09a3067dd53a28a7d9ee8361b205cc6638f8bb1" }
+by = "coordinator"
+on = "2026-12-22"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+method = "Written by hand: the outline round water names is a third as wide, halo_width 4.0 to 1.3 (D301)"
+
+[[receipt]]
+id = 118
+asset = "pack.toml"
+revision = 2
+output_sha256 = "4959ff09853a73eec297c20d59f862d89115148be0ca03f95f12f2d8a9a89d58"
+identity = { kind = "authored" }
+evidence = { pr = 1015 }
+source = { commit = "4421cbf6923977481c8dc395c3ed26b3566e890d", digest = "66dae887132fbeebb05816570f18cbc8384e4f0cd38581f8a469201a4806f0ce" }
+by = "coordinator"
+on = "2026-12-22"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+method = "Written by hand: version 2, with the lighter outline round water names (D301)"
+
+[[receipt]]
+id = 119
+asset = "symbols/walled.1.toml"
+revision = 2
+output_sha256 = "36a05981ea1d8923e809190926487efa48949f8e33b439ca8ba2ef4193238ec2"
+identity = { generator = "marker.draw", kind = "generated", params_sha256 = "45c9a0c7d4485944616d056f9fe8a9212ebedbec041911a9158384583583c776", seed = 1, version = 1 }
+evidence = { cell = 5, sheet_sha256 = "1c734d0b5aa8b6f002bc1171699e862297cd60a33c738370772eb7f2f3c0a4ae" }
+source = { commit = "602a837f15e5a4dd77743ee2290e9e1516b1f2c1", digest = "035f6c42d5d56fdde195893648b329ba2064c77fb43461ddcddf70aacfa9cc0a" }
+by = "owner"
+on = "2026-12-29"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+
+[[receipt]]
+id = 120
+asset = "themes/marker.toml"
+revision = 3
+output_sha256 = "f0bbc75b69c2790cee17e4e50fbe104396ac71d38b80c051b97908c0a5c136f8"
+identity = { kind = "authored" }
+evidence = { pr = 1089 }
+source = { commit = "602a837f15e5a4dd77743ee2290e9e1516b1f2c1", digest = "035f6c42d5d56fdde195893648b329ba2064c77fb43461ddcddf70aacfa9cc0a" }
+by = "coordinator"
+on = "2026-12-29"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+method = "Written by hand: one drawing, walled.1, for walled towns and cities alike (D381)"
+
+[[receipt]]
+id = 121
+asset = "pack.toml"
+revision = 3
+output_sha256 = "6a2fc1f9e469d50fc120b279644823162d8ce0203b17f062bec136aa6c4e4ca4"
+identity = { kind = "authored" }
+evidence = { pr = 1089 }
+source = { commit = "602a837f15e5a4dd77743ee2290e9e1516b1f2c1", digest = "035f6c42d5d56fdde195893648b329ba2064c77fb43461ddcddf70aacfa9cc0a" }
+by = "coordinator"
+on = "2026-12-29"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+method = "Written by hand: version 3, with one walled city on filled ground; the four drawn before are kept for maps that have them (D381)"
+

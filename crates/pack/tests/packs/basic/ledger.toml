@@ -1,0 +1,92 @@
+# The provenance record of the basic test pack (R4 plan §3.3): every file but this one, sorted by
+# path. Written by hand for `pack`'s tests; the receipts it names are fixture ids, not approvals.
+
+[[entry]]
+path = "brushes/land.fill.toml"
+sha256 = "f5c837990b430ba2e3e878fe338cfb678ae58efca73448c39dc60560ef8ea132"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "authored"
+revision = 1
+receipt = { id = 1, on = "2026-11-25" }
+method = "Written by hand for the pack crate's tests"
+
+[[entry]]
+path = "looks/parchment-print.toml"
+sha256 = "0bd4a29cb6238e535fe1251b88fa03c0a4d1ebce348ee7c9c30644705db124e4"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "authored"
+revision = 1
+receipt = { id = 2, on = "2026-11-25" }
+method = "Written by hand for the pack crate's tests"
+
+[[entry]]
+path = "looks/parchment.toml"
+sha256 = "187ef19c702579166f803321de9c4ebc4c497c7c542534f9f73ec5397c482b78"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "authored"
+revision = 1
+receipt = { id = 3, on = "2026-11-25" }
+method = "Written by hand for the pack crate's tests"
+
+[[entry]]
+path = "pack.toml"
+sha256 = "b7479de786bed6bc1dae6b2c37ad26a5ec27a4196e88945cb543dbfb944eef09"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "authored"
+revision = 1
+receipt = { id = 4, on = "2026-11-25" }
+method = "Written by hand for the pack crate's tests"
+
+[[entry]]
+path = "palettes/parchment-print.toml"
+sha256 = "ea8135e6c368a71f02520502979e78e7655d8709dbde0e24e9058369e6f08d88"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "authored"
+revision = 1
+receipt = { id = 5, on = "2026-11-25" }
+method = "Written by hand for the pack crate's tests"
+
+[[entry]]
+path = "palettes/parchment.toml"
+sha256 = "130548554417d0f4dc5dcd299059d00887c056e5ecb67e84391fb28f0d38b76f"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "authored"
+revision = 1
+receipt = { id = 6, on = "2026-11-25" }
+method = "Written by hand for the pack crate's tests"
+
+[[entry]]
+path = "papers/parchment.toml"
+sha256 = "3a79732f1192c10084c673aa18d835f95e17a5718e650c58fe06278692aaf40b"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "authored"
+revision = 1
+receipt = { id = 7, on = "2026-11-25" }
+method = "Written by hand for the pack crate's tests"
+
+[[entry]]
+path = "symbols/hill.toml"
+sha256 = "af2deaf050bda0a6a4ab4bbdcc2258db276d6e522a4499f7cf585c4deca72ef5"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "authored"
+revision = 1
+receipt = { id = 8, on = "2026-11-25" }
+method = "Written by hand for the pack crate's tests"
+
+[[entry]]
+path = "themes/parchment.toml"
+sha256 = "6de144b9d7ce1e6e6432367306e0dc31f4dc014b9190273a325eee4035f50e96"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "authored"
+revision = 1
+receipt = { id = 9, on = "2026-11-25" }
+method = "Written by hand for the pack crate's tests"

@@ -1,0 +1,20 @@
+[package]
+name = "fantasymapcraft-base"
+description = "FantasyMapCraft layer 0: ids, seeds, units, limits, messages, canonical arithmetic, I/O capabilities, clock and parallelism traits"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+schemars.workspace = true
+serde.workspace = true
+
+[dev-dependencies]
+# Hostile-input sweeps (`hostile::hammer`) and the serialized forms they feed.
+craft-testkit.workspace = true
+serde_json.workspace = true

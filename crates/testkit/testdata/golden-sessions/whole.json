@@ -1,0 +1,28 @@
+{
+  "said": {
+    "battle-more": [{"set": "/map_look/filled_from", "to": []}],
+    "city-more": [{"set": "/content/payload/decoration/place_key/order", "of": "$key/ids/object", "to": []}],
+    "world-more": [
+      {"why": "No bank and no bridge at all, and a grid moved one way only.", "set": "/content/payload/line/shape/river/preset/bank_mu", "of": "$river/ids/object", "to": 0},
+      {"set": "/content/payload/fill_area/bank_mu", "of": "$wood/ids/object", "to": 0},
+      {"set": "/content/payload/line/bridges", "of": "$road/ids/object", "to": {"size": 0}},
+      {"set": "/settings/travel_grid/offset_mu", "to": [0, 30]},
+      {"set": "/content/payload/fill_area/sources", "of": "$hidden/ids/object", "to": []},
+      {"set": "/content/style", "of": "$rose/ids/object", "to": {"colours": []}}
+    ]
+  },
+  "least": {
+    "battle-more": [{"set": "/meta/limits/max_extent_mu", "to": 1048575}],
+    "city-more": [{"set": "/meta/limits/max_extent_mu", "to": 1048575}],
+    "world-more": [
+      {"set": "/meta/limits/max_extent_mu", "to": 1048575},
+      {"why": "A pack made by others in the list, for its name to be as short as one may be.", "set": "/packs/-", "to": {"id": "zoe.reeds", "version": 1, "content_hash": [7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7], "name": "Reeds"}},
+      {"why": "A cell can only be as small as it may be in a grid that was not moved.", "set": "/settings/travel_grid/offset_mu"}
+    ]
+  },
+  "greatest": {
+    "battle-more": [{"set": "/meta/limits/max_extent_mu", "to": 1048575}],
+    "city-more": [{"set": "/meta/limits/max_extent_mu", "to": 1048575}],
+    "world-more": [{"set": "/meta/limits/max_extent_mu", "to": 1048575}]
+  }
+}

@@ -1,0 +1,28 @@
+generator = "town.hedge"
+version = 1
+
+[params]
+gap = 0.35
+height = [0.35, 0.5]
+length = [2.4, 3.2]
+slot = "town.hedge"
+tree = 0.3
+width = [0.22, 0.3]
+
+[params.hand]
+hatch_angle = 0.0
+hatch_spacing = 150.0
+light = [-1.0, -1.0]
+step = 96.0
+stipple = 200.0
+taper = 0.03
+tolerance = 0.01
+variation = 0.15
+view = "top_down"
+wavelength = 2400.0
+weight = 110.0
+wobble = 8.0
+
+[params.placed]
+name = "hedge"
+size = [20480, 12288]

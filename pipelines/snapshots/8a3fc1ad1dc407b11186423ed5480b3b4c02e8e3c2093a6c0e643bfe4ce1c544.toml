@@ -1,0 +1,30 @@
+generator = "opening.door"
+version = 1
+
+[params]
+ajar = 0.5
+gap = [0.75, 0.95]
+jamb = [0.1, 0.16]
+leaf = [0.3, 0.42]
+leaves = 1
+slot = "opening.door"
+swing = [0.05, 0.16]
+wall = 0.28
+
+[params.hand]
+hatch_angle = 0.02
+hatch_spacing = 115.0
+light = [-1.0, -1.0]
+step = 48.0
+stipple = 200.0
+taper = 0.04
+tolerance = 0.01
+variation = 0.2
+view = "top_down"
+wavelength = 1600.0
+weight = 130.0
+wobble = 14.0
+
+[params.placed]
+name = "door"
+size = [8192, 8192]

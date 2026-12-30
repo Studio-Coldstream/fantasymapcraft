@@ -1,0 +1,42 @@
+generator = "town.tower"
+version = 1
+
+[params]
+bend = 0.03
+open = 0.3
+radius = [0.32, 0.45]
+rise = [1.4, 1.8]
+slot = "town.tower"
+square = 0.2
+stub = [0.7, 1.0]
+
+[params.hand]
+hatch_angle = 0.0
+hatch_spacing = 150.0
+light = [-1.0, -1.0]
+step = 96.0
+stipple = 200.0
+taper = 0.03
+tolerance = 0.01
+variation = 0.15
+view = "top_down"
+wavelength = 2400.0
+weight = 110.0
+wobble = 8.0
+
+[params.masonry]
+height = [0.7, 1.0]
+merlon = 0.22
+thickness = [0.16, 0.24]
+
+[params.placed]
+name = "tower"
+size = [16384, 12288]
+
+[params.roof]
+eaves = 0.5
+hip = [0.5, 1.0]
+hipped = 0.6
+pitch = 0.9
+ridge = 0.7
+slate = 0.3

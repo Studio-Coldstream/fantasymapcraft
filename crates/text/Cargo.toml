@@ -1,0 +1,30 @@
+[package]
+name = "fantasymapcraft-text"
+description = "FantasyMapCraft layer 4: fonts from bytes, shaping, bidi and fallback, glyph outlines on the grid, labels at a point or along a curve, halos and footprints"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+craft-text.workspace = true
+fantasymapcraft-base.workspace = true
+fantasymapcraft-geom.workspace = true
+harfrust.workspace = true
+kurbo.workspace = true
+skrifa.workspace = true
+unicode-segmentation.workspace = true
+
+[dev-dependencies]
+# Hostile-input sweeps (`hostile::hammer`).
+craft-testkit.workspace = true
+# Stand-in faces (Latin, Hebrew, Arabic, Devanagari) until R4-FN1.
+craft-fonts.workspace = true
+
+[[test]]
+name = "it"
+path = "tests/it/main.rs"

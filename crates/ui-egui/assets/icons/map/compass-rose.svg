@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <!-- FantasyMapCraft map icon "compass-rose": our own drawing on a 24-unit grid; MIT OR Apache-2.0 -->
+  <path d="M12 2.5l2.4 7.1 7.1 2.4-7.1 2.4-2.4 7.1-2.4-7.1L2.5 12l7.1-2.4z"/>
+  <path d="M17.87 10.77A6 6 0 0 0 13.23 6.13M10.77 6.13A6 6 0 0 0 6.13 10.77M6.13 13.23A6 6 0 0 0 10.77 17.87M13.23 17.87A6 6 0 0 0 17.87 13.23"/>
+</svg>

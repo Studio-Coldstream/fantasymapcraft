@@ -1,0 +1,13 @@
+# LF everywhere: files are embedded with include_str! and must not change with the checkout platform.
+* text=auto eol=lf
+*.png binary
+*.fmpack binary
+*.jpg binary
+*.webp binary
+*.ico binary
+*.icns binary
+*.ttf binary
+*.sig binary
+# Kept to the byte: map files and recovery folders that a released version wrote, and what they read as.
+crates/testkit/testdata/golden/** -text
+crates/testkit/testdata/draft/** -text

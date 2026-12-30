@@ -1,0 +1,4354 @@
+{
+  "$defs": {
+    "Align": {
+      "description": "How a label's lines line up with its anchor: at its start, centred on it, or at its end (along a curve, where on the curve the text sits).",
+      "enum": [
+        "start",
+        "centre",
+        "end"
+      ],
+      "type": "string"
+    },
+    "BackBuildings": {
+      "additionalProperties": false,
+      "description": "The buildings in the yards behind a quarter's houses (`BackStyle`).",
+      "properties": {
+        "full": {
+          "description": "How full the insides of the blocks are, 0 to 1.",
+          "format": "double",
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "mix": {
+          "description": "Their kinds and how often each stands; none without any.",
+          "items": {
+            "$ref": "#/$defs/MixItem"
+          },
+          "maxItems": 64,
+          "type": "array"
+        },
+        "yard_mu": {
+          "description": "The least and the greatest depth of the yard before one, in map units, 0 to 4096.",
+          "items": {
+            "format": "double",
+            "maximum": 4096.0,
+            "minimum": 0.0,
+            "type": "number"
+          },
+          "maxItems": 2,
+          "minItems": 2,
+          "type": "array"
+        }
+      },
+      "required": [
+        "mix",
+        "yard_mu",
+        "full"
+      ],
+      "type": "object"
+    },
+    "Base": {
+      "additionalProperties": false,
+      "description": "A settled base: its region, owned only by its runs, and the runs.",
+      "properties": {
+        "outline": {
+          "$ref": "#/$defs/Outline"
+        },
+        "runs": {
+          "items": {
+            "$ref": "#/$defs/BaseRun"
+          },
+          "maxItems": 65536,
+          "type": "array"
+        }
+      },
+      "required": [
+        "outline",
+        "runs"
+      ],
+      "type": "object"
+    },
+    "BaseRun": {
+      "additionalProperties": false,
+      "description": "What a run of a settled base holds: the brush, seed and edits of the entry that owned it, and its sampled channels, so the look survives settling.",
+      "properties": {
+        "brush": {
+          "$ref": "#/$defs/BrushRef"
+        },
+        "channels": {
+          "description": "At most one channel per output, in output order.",
+          "items": {
+            "$ref": "#/$defs/Channel"
+          },
+          "maxItems": 1,
+          "type": "array"
+        },
+        "id": {
+          "$ref": "#/$defs/ObjectId"
+        },
+        "overrides": {
+          "$ref": "#/$defs/Overrides",
+          "default": {}
+        },
+        "seed": {
+          "$ref": "#/$defs/Seed"
+        },
+        "settled": {
+          "$ref": "#/$defs/SettledRun",
+          "description": "Set when settling made the run from the entry of the same id; absent on a run made otherwise."
+        }
+      },
+      "required": [
+        "id",
+        "brush",
+        "seed"
+      ],
+      "type": "object"
+    },
+    "Biome": {
+      "additionalProperties": false,
+      "description": "A soft-edged area of ground colour.",
+      "properties": {
+        "area": {
+          "$ref": "#/$defs/Region",
+          "description": "Where the colour is full, which may reach over water: canonical, not empty, at most 65536 vertices.",
+          "minItems": 1
+        },
+        "colour": {
+          "$ref": "#/$defs/RefId",
+          "description": "The colour role it is drawn in, in the look's palette."
+        },
+        "softness": {
+          "description": "How far past the area the colour fades out, in quanta: 0 (a hard edge) to 65536.",
+          "format": "uint32",
+          "maximum": 65536,
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "colour",
+        "softness",
+        "area"
+      ],
+      "type": "object"
+    },
+    "BrushId": {
+      "description": "A brush id as packs name it: 1 to 64 bytes of `a-z`, `0-9`, `.`, `_` and `-`.",
+      "pattern": "^[a-z0-9._-]{1,64}$",
+      "type": "string"
+    },
+    "BrushRef": {
+      "additionalProperties": false,
+      "description": "The brush a stroke was painted with: a recipe and its version.",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/BrushId"
+        },
+        "version": {
+          "format": "uint32",
+          "maximum": 4294967295,
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "version"
+      ],
+      "type": "object"
+    },
+    "CellGrid": {
+      "additionalProperties": false,
+      "description": "The square cells of a map, and how long a cell's side is in the world.",
+      "properties": {
+        "log2": {
+          "description": "A cell is two to this power quanta wide.",
+          "format": "uint32",
+          "maximum": 62,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "units": {
+          "$ref": "#/$defs/GridUnits",
+          "description": "How long a cell's side is; not said when left out."
+        }
+      },
+      "required": [
+        "log2"
+      ],
+      "type": "object"
+    },
+    "Channel": {
+      "additionalProperties": false,
+      "description": "One channel sampled along a base run: an edge-program input that the settled ribbon's dynamics produced, as a polyline over the run parameter.",
+      "properties": {
+        "output": {
+          "$ref": "#/$defs/RunOutput"
+        },
+        "samples": {
+          "description": "1 to 4096 samples `[s, value]`: `s` the run parameter, strictly increasing from 0 to 1; `value`, a roughness, 0 to 4.",
+          "items": {
+            "items": {
+              "format": "double",
+              "maximum": 4.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            "maxItems": 2,
+            "minItems": 2,
+            "type": "array"
+          },
+          "maxItems": 4096,
+          "minItems": 1,
+          "type": "array"
+        }
+      },
+      "required": [
+        "output",
+        "samples"
+      ],
+      "type": "object"
+    },
+    "CoreLayer": {
+      "additionalProperties": false,
+      "description": "A core layer as written: its user layers and groups without their objects.",
+      "properties": {
+        "insert_into": {
+          "$ref": "#/$defs/LayerId"
+        },
+        "kind": {
+          "$ref": "#/$defs/CoreLayerName"
+        },
+        "locked": {
+          "type": "boolean"
+        },
+        "nodes": {
+          "items": {
+            "$ref": "#/$defs/Layer"
+          },
+          "maxItems": 1024,
+          "minItems": 1,
+          "type": "array"
+        },
+        "visible": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "kind",
+        "visible",
+        "locked",
+        "nodes",
+        "insert_into"
+      ],
+      "type": "object"
+    },
+    "CoreLayerName": {
+      "description": "A core layer of a map, by its name.",
+      "enum": [
+        "world.paper",
+        "world.land",
+        "world.water",
+        "world.terrain",
+        "world.places",
+        "world.realms",
+        "world.names",
+        "world.finish",
+        "city.paper",
+        "city.ground",
+        "city.water",
+        "city.streets",
+        "city.walls",
+        "city.buildings",
+        "city.names",
+        "city.finish",
+        "battle.ground",
+        "battle.water",
+        "battle.terrain",
+        "battle.floors",
+        "battle.walls",
+        "battle.openings",
+        "battle.props",
+        "battle.trees",
+        "battle.notes",
+        "battle.grid"
+      ],
+      "type": "string"
+    },
+    "Curve": {
+      "additionalProperties": false,
+      "description": "A monotone piecewise cubic through 2 to 8 points `[x, y]` in the unit square, `x` strictly increasing and `y` monotone (never falling, or never rising).",
+      "properties": {
+        "points": {
+          "items": {
+            "items": {
+              "format": "double",
+              "maximum": 1.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            "maxItems": 2,
+            "minItems": 2,
+            "type": "array"
+          },
+          "maxItems": 8,
+          "minItems": 2,
+          "type": "array"
+        }
+      },
+      "required": [
+        "points"
+      ],
+      "type": "object"
+    },
+    "DashPattern": {
+      "additionalProperties": false,
+      "description": "Dashes `on` long, `width` wide, `off` apart, in map units.",
+      "properties": {
+        "off_mu": {
+          "format": "double",
+          "maximum": 100000.0,
+          "minimum": 0.05,
+          "type": "number"
+        },
+        "on_mu": {
+          "description": "0.05 to 100000, as is `off_mu`.",
+          "format": "double",
+          "maximum": 100000.0,
+          "minimum": 0.05,
+          "type": "number"
+        },
+        "width_mu": {
+          "description": "0.01 to 1000.",
+          "format": "double",
+          "maximum": 1000.0,
+          "minimum": 0.01,
+          "type": "number"
+        }
+      },
+      "required": [
+        "width_mu",
+        "on_mu",
+        "off_mu"
+      ],
+      "type": "object"
+    },
+    "Decoration": {
+      "description": "A decoration of the map's finish.",
+      "oneOf": [
+        {
+          "additionalProperties": false,
+          "properties": {
+            "scale_bar": {
+              "$ref": "#/$defs/ScaleBar"
+            }
+          },
+          "required": [
+            "scale_bar"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "frame": {
+              "$ref": "#/$defs/Frame"
+            }
+          },
+          "required": [
+            "frame"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "description": "A key of places.",
+          "properties": {
+            "place_key": {
+              "$ref": "#/$defs/PlaceKey"
+            }
+          },
+          "required": [
+            "place_key"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "description": "The map's title on a panel.",
+          "properties": {
+            "title": {
+              "$ref": "#/$defs/TitleBox"
+            }
+          },
+          "required": [
+            "title"
+          ],
+          "type": "object"
+        }
+      ]
+    },
+    "Device": {
+      "description": "What drew a stroke. `Synthetic` strokes come from a path and a seeded hand model.",
+      "enum": [
+        "pen",
+        "mouse",
+        "touch",
+        "synthetic"
+      ],
+      "type": "string"
+    },
+    "Document": {
+      "additionalProperties": false,
+      "properties": {
+        "layers": {
+          "items": {
+            "$ref": "#/$defs/CoreLayer"
+          },
+          "maxItems": 16,
+          "minItems": 7,
+          "type": "array"
+        },
+        "look": {
+          "$ref": "#/$defs/PackItemRef"
+        },
+        "map_look": {
+          "$ref": "#/$defs/MapLook"
+        },
+        "meta": {
+          "$ref": "#/$defs/MapMeta"
+        },
+        "objects": {
+          "items": {
+            "$ref": "#/$defs/Object"
+          },
+          "maxItems": 1048576,
+          "type": "array"
+        },
+        "packs": {
+          "items": {
+            "$ref": "#/$defs/PackRef"
+          },
+          "maxItems": 256,
+          "type": "array"
+        },
+        "paper": {
+          "$ref": "#/$defs/PaperSheet"
+        },
+        "records": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/GenerationRecord"
+          },
+          "maxItems": 1024,
+          "type": "array"
+        },
+        "reference": {
+          "$ref": "#/$defs/ReferencePicture"
+        },
+        "settings": {
+          "$ref": "#/$defs/MapSettings"
+        }
+      },
+      "required": [
+        "meta",
+        "packs",
+        "layers",
+        "objects",
+        "settings"
+      ],
+      "type": "object"
+    },
+    "Entry": {
+      "description": "What one entry of a stack holds: a stroke, or a polygon fill (a lasso or polygon tool, an import), which enters the stack with a polygon for a body.",
+      "oneOf": [
+        {
+          "additionalProperties": false,
+          "properties": {
+            "ribbon": {
+              "$ref": "#/$defs/Ribbon"
+            }
+          },
+          "required": [
+            "ribbon"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "polygon": {
+              "$ref": "#/$defs/PolygonEntry"
+            }
+          },
+          "required": [
+            "polygon"
+          ],
+          "type": "object"
+        }
+      ]
+    },
+    "FillArea": {
+      "additionalProperties": false,
+      "description": "An area filled with symbols: its shape and parameters, the intent its instances were placed from. The instances are objects of their own that name it.",
+      "properties": {
+        "adapts": {
+          "description": "Whether the fill re-arranges itself when what it reads changes: its sources, the land it keeps to and its area object. Off, it is frozen: nothing moves until it is switched on again or derived by hand.",
+          "type": "boolean"
+        },
+        "bank_mu": {
+          "anyOf": [
+            {
+              "maximum": 0.0,
+              "minimum": 0.0
+            },
+            {
+              "maximum": 1000.0,
+              "minimum": 0.01
+            }
+          ],
+          "description": "How wide, in map units, it takes the line of a bank to be that keeps whole symbols off, where the river gives its banks no width of its own, and of a lake: as the look drew them when the fill was made, 0 (none), or 0.01 to 1,000. Left out for 0.15, as in fills stored before it, so another look moves no symbol. One given as 0.15 is read as left out.",
+          "format": "double",
+          "type": "number"
+        },
+        "density": {
+          "description": "The share of cells that hold a symbol, 0 to 1.",
+          "format": "double",
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "edge_falloff": {
+          "description": "How much symbols thin and shrink toward the area's edge, 0 (not at all) to 1.",
+          "format": "double",
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "flip": {
+          "description": "Whether symbols are mirrored at random.",
+          "type": "boolean"
+        },
+        "hidden": {
+          "description": "Hide the fill's placed symbols without changing their placement. Absent in older maps.",
+          "type": "boolean"
+        },
+        "keep_on_land": {
+          "description": "Whether no symbol is placed on water.",
+          "type": "boolean"
+        },
+        "mix": {
+          "description": "1 to 64 symbols.",
+          "items": {
+            "$ref": "#/$defs/MixItem"
+          },
+          "maxItems": 64,
+          "minItems": 1,
+          "type": "array"
+        },
+        "off_places": {
+          "description": "Whether its symbols stand clear of the settlements, landmarks and other single things placed on its world map, and of the map's names, whatever layer they are in: no part of a symbol reaches one. Left out when not, as in fills stored before it, which keep off what stands in the layers of its sources by their footprints, and off no name.",
+          "type": "boolean"
+        },
+        "recipe_version": {
+          "description": "The version of the placement recipe, 1 or 2; old versions stay evaluable. They choose the same places and differ in what keeps a symbol from one: in 1 the circle about its anchor that holds its footprint, and the box about its drawing where whole symbols keep off; in 2 the outline of its footprint, or of its drawing itself.",
+          "format": "uint32",
+          "maximum": 2,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "roads": {
+          "$ref": "#/$defs/RoadRoom",
+          "description": "How much room it leaves the roads it keeps off. Left out in fills stored before it, which keep whole symbols off a road with a band, and nothing off one of dashes alone."
+        },
+        "rotation": {
+          "description": "The rotations symbols take, from the first to the second clockwise (wrapping through 0), in 65536 per turn.",
+          "items": {
+            "format": "uint16",
+            "maximum": 65535,
+            "minimum": 0,
+            "type": "integer"
+          },
+          "maxItems": 2,
+          "minItems": 2,
+          "type": "array"
+        },
+        "seed": {
+          "$ref": "#/$defs/Seed"
+        },
+        "settled": {
+          "description": "That the fill is *settled*: what deriving it whole gives, against the pack footprints whose digest this is. Set by every whole derivation of an adapting fill and kept by a windowed one; cleared by what may leave it otherwise (an unlock of it or of what holds its instances). Absent, as in fills stored before it, the fill's next adapting edit derives it whole.",
+          "format": "uint64",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "shape": {
+          "$ref": "#/$defs/Region",
+          "description": "Canonical, not empty, at most 65536 vertices: read against that budget, so a larger shape is refused before any of its geometry is built.",
+          "minItems": 1
+        },
+        "size": {
+          "description": "The scales symbols take, `[least, most]`, each 1024 to 4194304.",
+          "items": {
+            "format": "uint32",
+            "maximum": 4194304,
+            "minimum": 1024,
+            "type": "integer"
+          },
+          "maxItems": 2,
+          "minItems": 2,
+          "type": "array"
+        },
+        "sources": {
+          "description": "What the area was made from and what it keeps to or off, by reference; at most 64.",
+          "items": {
+            "$ref": "#/$defs/FillSource"
+          },
+          "maxItems": 64,
+          "type": "array"
+        },
+        "spacing_mu": {
+          "description": "The lattice's cell side, in map units: more than 0, at most 1048576.",
+          "exclusiveMinimum": 0,
+          "format": "double",
+          "maximum": 1048576.0,
+          "type": "number"
+        },
+        "water": {
+          "$ref": "#/$defs/RoadRoom",
+          "description": "How much room it leaves the rivers and lakes it keeps off. Left out in fills stored before it, whose symbols stand off them by their feet alone."
+        }
+      },
+      "required": [
+        "shape",
+        "mix",
+        "spacing_mu",
+        "density",
+        "size",
+        "rotation",
+        "flip",
+        "edge_falloff",
+        "keep_on_land",
+        "seed",
+        "recipe_version"
+      ],
+      "type": "object"
+    },
+    "FillSource": {
+      "additionalProperties": false,
+      "description": "One source of a fill area and how it is read. A fill area's sources are sorted and unique; at most one is its area, and that one is an object.",
+      "properties": {
+        "of": {
+          "$ref": "#/$defs/SourceRef"
+        },
+        "role": {
+          "$ref": "#/$defs/SourceRole"
+        }
+      },
+      "required": [
+        "role",
+        "of"
+      ],
+      "type": "object"
+    },
+    "FloorKind": {
+      "description": "What a room's floor is.",
+      "enum": [
+        "flagstone",
+        "planks",
+        "dirt",
+        "grass"
+      ],
+      "type": "string"
+    },
+    "Folds": {
+      "additionalProperties": false,
+      "description": "Fold lines: `cols` across and `rows` down, each at most 16.",
+      "properties": {
+        "cols": {
+          "format": "uint8",
+          "maximum": 16,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "rows": {
+          "format": "uint8",
+          "maximum": 16,
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "cols",
+        "rows"
+      ],
+      "type": "object"
+    },
+    "Frame": {
+      "additionalProperties": false,
+      "description": "A frame round the map, fitted to the page and the paper when it is drawn.",
+      "properties": {
+        "corners": {
+          "$ref": "#/$defs/FrameCorners",
+          "description": "The ornament at its four corners; plain corners when left out."
+        },
+        "frame": {
+          "$ref": "#/$defs/PackItemRef",
+          "description": "The frame a pack defines."
+        },
+        "inset_mu": {
+          "description": "How far inside the page's edge it is drawn, 0 to 10000 map units.",
+          "format": "double",
+          "maximum": 10000.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "outside": {
+          "$ref": "#/$defs/FrameOutside",
+          "description": "What is seen outside it; the map goes on there when left out."
+        },
+        "thickness": {
+          "description": "How many times as thick as its style is made, 0.25 to 8; left out is 1, and the only way to say so, so one frame has one hash.",
+          "format": "double",
+          "maximum": 8.0,
+          "minimum": 0.25,
+          "type": "number"
+        }
+      },
+      "required": [
+        "frame",
+        "inset_mu"
+      ],
+      "type": "object"
+    },
+    "FrameCorners": {
+      "additionalProperties": false,
+      "description": "The ornament at a frame's corners: one drawing of a kind of symbol, chosen as a placed symbol's is, for the lower left corner and turned for the others. How large it is follows the frame.",
+      "properties": {
+        "size": {
+          "description": "How many times as large as the frame asks, 0.5 to 2; left out is 1, and the only way to say so, so one frame has one hash.",
+          "format": "double",
+          "maximum": 2.0,
+          "minimum": 0.5,
+          "type": "number"
+        },
+        "slot": {
+          "$ref": "#/$defs/RefId"
+        },
+        "variant_seed": {
+          "$ref": "#/$defs/Seed"
+        }
+      },
+      "required": [
+        "slot",
+        "variant_seed"
+      ],
+      "type": "object"
+    },
+    "FrameOutside": {
+      "description": "What is seen outside a frame that ends the map.",
+      "oneOf": [
+        {
+          "const": "paper",
+          "description": "The paper alone: the map is cut at the frame's outer line.",
+          "type": "string"
+        }
+      ]
+    },
+    "GenerationRecord": {
+      "additionalProperties": false,
+      "description": "What a generator made, and how: the recipe and its version, the seed, the parameters and the packs it ran with, and the objects it made. Opening a map never runs it again; generating again reads it. The objects it names may since have been deleted.",
+      "properties": {
+        "outputs": {
+          "description": "The objects it made, at most 1048576, in increasing order.",
+          "items": {
+            "$ref": "#/$defs/ObjectId"
+          },
+          "maxItems": 1048576,
+          "type": "array"
+        },
+        "packs": {
+          "description": "The packs it used, exactly: at most 256, by id, ids unique.",
+          "items": {
+            "$ref": "#/$defs/PackRef"
+          },
+          "maxItems": 256,
+          "type": "array"
+        },
+        "params": {
+          "description": "At most 256, by name, names unique.",
+          "items": {
+            "$ref": "#/$defs/RecipeParam"
+          },
+          "maxItems": 256,
+          "type": "array"
+        },
+        "recipe": {
+          "$ref": "#/$defs/RefId"
+        },
+        "recipe_version": {
+          "format": "uint32",
+          "maximum": 4294967295,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "seed": {
+          "$ref": "#/$defs/Seed"
+        }
+      },
+      "required": [
+        "recipe",
+        "recipe_version",
+        "seed"
+      ],
+      "type": "object"
+    },
+    "GridShape": {
+      "description": "The shape of a travel grid's cells.",
+      "oneOf": [
+        {
+          "enum": [
+            "square"
+          ],
+          "type": "string"
+        },
+        {
+          "const": "hex_pointed",
+          "description": "Hexes standing on a point: rows are straight, every other one half a cell to the right.",
+          "type": "string"
+        },
+        {
+          "const": "hex_flat",
+          "description": "Hexes lying on a side: columns are straight, every other one half a cell down.",
+          "type": "string"
+        }
+      ]
+    },
+    "GridUnits": {
+      "additionalProperties": false,
+      "description": "How long a cell's side is in the world: `amount` (more than 0, at most 1000) of `unit`.",
+      "properties": {
+        "amount": {
+          "exclusiveMinimum": 0,
+          "format": "double",
+          "maximum": 1000.0,
+          "type": "number"
+        },
+        "unit": {
+          "$ref": "#/$defs/LengthUnit"
+        }
+      },
+      "required": [
+        "amount",
+        "unit"
+      ],
+      "type": "object"
+    },
+    "GroundCover": {
+      "description": "What covers a map's open ground: a town's grass, or the stone round a Battle map's rooms.",
+      "oneOf": [
+        {
+          "enum": [
+            "grass"
+          ],
+          "type": "string"
+        },
+        {
+          "const": "stone",
+          "description": "The look's stone, under a Battle map's floors: the rock its rooms are cut from.",
+          "type": "string"
+        }
+      ]
+    },
+    "HouseRow": {
+      "additionalProperties": false,
+      "description": "A row: one side of the street, whole or from one of its steps to another.",
+      "properties": {
+        "between": {
+          "description": "The keys of its first and last step, in the order of the steps; the whole street without.",
+          "items": {
+            "format": "uint32",
+            "maximum": 4294967295,
+            "minimum": 0,
+            "type": "integer"
+          },
+          "maxItems": 2,
+          "minItems": 2,
+          "type": "array"
+        },
+        "side": {
+          "$ref": "#/$defs/StreetSide"
+        },
+        "style": {
+          "$ref": "#/$defs/HouseStyle"
+        }
+      },
+      "required": [
+        "side",
+        "style"
+      ],
+      "type": "object"
+    },
+    "HouseStyle": {
+      "additionalProperties": false,
+      "description": "How a row's houses stand (`RowStyle`).",
+      "properties": {
+        "density": {
+          "description": "The share of places that hold a house, 0 to 1.",
+          "format": "double",
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "gap_mu": {
+          "description": "The least and the greatest gap between neighbours.",
+          "items": {
+            "format": "double",
+            "maximum": 4096.0,
+            "minimum": 0.0,
+            "type": "number"
+          },
+          "maxItems": 2,
+          "minItems": 2,
+          "type": "array"
+        },
+        "mix": {
+          "description": "The kinds of house and how often each stands: 1 to 64.",
+          "items": {
+            "$ref": "#/$defs/MixItem"
+          },
+          "maxItems": 64,
+          "minItems": 1,
+          "type": "array"
+        },
+        "seed": {
+          "$ref": "#/$defs/Seed"
+        },
+        "set_back_mu": {
+          "description": "From the street's edge to the fronts, in map units, 0 to 4096, as are the lengths below.",
+          "format": "double",
+          "maximum": 4096.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "stagger_mu": {
+          "description": "Fronts stand back by up to this much more.",
+          "format": "double",
+          "maximum": 4096.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "terraced": {
+          "description": "Whether the houses stand wall to wall, as a terrace: each takes ground as wide as its walls, its drawing's shadow falling on its neighbour, and the fronts stand on one line (no stagger).",
+          "type": "boolean"
+        },
+        "variety": {
+          "description": "How much neighbours differ in kind and size, 0 to 1.",
+          "format": "double",
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "yard_mu": {
+          "items": {
+            "format": "double",
+            "maximum": 4096.0,
+            "minimum": 0.0,
+            "type": "number"
+          },
+          "maxItems": 2,
+          "minItems": 2,
+          "type": "array"
+        },
+        "yards": {
+          "description": "The share of houses that stand back behind a front yard, 0 to 1, and how deep one is at the least and at the most.",
+          "format": "double",
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "type": "number"
+        }
+      },
+      "required": [
+        "mix",
+        "set_back_mu",
+        "stagger_mu",
+        "gap_mu",
+        "yards",
+        "yard_mu",
+        "density",
+        "variety",
+        "seed"
+      ],
+      "type": "object"
+    },
+    "Junction": {
+      "additionalProperties": false,
+      "description": "A road junction: the point the steps that name it lie on.",
+      "properties": {
+        "at": {
+          "$ref": "#/$defs/Position",
+          "description": "In quanta, inside the map's limits (checked by the payload)."
+        }
+      },
+      "required": [
+        "at"
+      ],
+      "type": "object"
+    },
+    "Knot": {
+      "additionalProperties": false,
+      "description": "One knot: the conditioned input at a point of the spine, quantised. Knots store inputs, not outputs: width, load and nib angle are computed from them by the brush.",
+      "properties": {
+        "dt_ms": {
+          "description": "Milliseconds since the previous knot.",
+          "format": "uint32",
+          "maximum": 4294967295,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "pressure": {
+          "description": "0 to 65,535 for pressure 0 to 1.",
+          "format": "uint16",
+          "maximum": 65535,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "speed": {
+          "description": "Pointer speed in quanta per second.",
+          "format": "uint32",
+          "maximum": 4294967295,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "tilt_x": {
+          "description": "Tilt from vertical in 1/65,536 turn, ±16384.",
+          "format": "int16",
+          "maximum": 16384,
+          "minimum": -16384,
+          "type": "integer"
+        },
+        "tilt_y": {
+          "format": "int16",
+          "maximum": 16384,
+          "minimum": -16384,
+          "type": "integer"
+        },
+        "twist": {
+          "description": "Rotation about the pen's axis in 1/65,536 turn.",
+          "format": "uint16",
+          "maximum": 65535,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "u": {
+          "description": "The material coordinate: arc length at drawing time in quanta, never recomputed; non-negative and never decreasing along the ribbon.",
+          "format": "int64",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "x": {
+          "description": "Position on the map grid, in quanta.",
+          "format": "int64",
+          "maximum": 1073740800,
+          "minimum": -1073740800,
+          "type": "integer"
+        },
+        "y": {
+          "format": "int64",
+          "maximum": 1073740800,
+          "minimum": -1073740800,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "x",
+        "y",
+        "u",
+        "dt_ms",
+        "pressure",
+        "tilt_x",
+        "tilt_y",
+        "twist",
+        "speed"
+      ],
+      "type": "object"
+    },
+    "Label": {
+      "additionalProperties": false,
+      "description": "A label.",
+      "properties": {
+        "align": {
+          "$ref": "#/$defs/Align",
+          "default": "centre"
+        },
+        "anchor": {
+          "$ref": "#/$defs/LabelAnchor"
+        },
+        "leader": {
+          "$ref": "#/$defs/ObjectId",
+          "description": "The object it names, when a pointer line runs from it to that object: drawn where the label stands away from it. A reference the map does not check; one to an object the map no longer has draws no line."
+        },
+        "overrides": {
+          "$ref": "#/$defs/LabelOverrides",
+          "default": {
+            "flip": false,
+            "offset_mu": 0.0
+          }
+        },
+        "style": {
+          "$ref": "#/$defs/RefId",
+          "description": "The text style, in the look."
+        },
+        "text": {
+          "description": "1 to 1024 bytes of any script; line breaks (`\\n`) are its only control characters.",
+          "maxLength": 1024,
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "required": [
+        "text",
+        "style",
+        "anchor"
+      ],
+      "type": "object"
+    },
+    "LabelAnchor": {
+      "description": "Where a label sits.",
+      "oneOf": [
+        {
+          "additionalProperties": false,
+          "description": "At a point, turned by `rotation`.",
+          "properties": {
+            "point": {
+              "$ref": "#/$defs/Position"
+            }
+          },
+          "required": [
+            "point"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "description": "Along a curve the user drew, through these points (2 to 4096, at least two distinct; smoothed when it is laid out). Text reads along it from the first point, and flips when that would put it upside down.",
+          "properties": {
+            "curve": {
+              "items": {
+                "$ref": "#/$defs/Position"
+              },
+              "maxItems": 4096,
+              "minItems": 2,
+              "type": "array"
+            }
+          },
+          "required": [
+            "curve"
+          ],
+          "type": "object"
+        }
+      ]
+    },
+    "LabelOverrides": {
+      "additionalProperties": false,
+      "description": "What one label changes from its style; left out keeps the style's value.",
+      "properties": {
+        "bare": {
+          "description": "Drawn without its style's halo, so on whatever lies beneath.",
+          "type": "boolean"
+        },
+        "flip": {
+          "default": false,
+          "description": "Read the other way along the curve than upright reading would choose.",
+          "type": "boolean"
+        },
+        "halo": {
+          "description": "How wide its halo is, in ems, 0.005 to 0.5; its style's when left out. Not with `bare`.",
+          "format": "double",
+          "maximum": 0.5,
+          "minimum": 0.005,
+          "type": "number"
+        },
+        "halo_colour": {
+          "description": "The colour of its halo, sRGB with straight alpha, 8 bits a channel; its style's when left out. Not with `bare`.",
+          "items": {
+            "format": "uint8",
+            "maximum": 255,
+            "minimum": 0,
+            "type": "integer"
+          },
+          "maxItems": 4,
+          "minItems": 4,
+          "type": "array"
+        },
+        "letter_spacing": {
+          "description": "Letter spacing in ems, -0.5 to 4.",
+          "format": "double",
+          "maximum": 4.0,
+          "minimum": -0.5,
+          "type": "number"
+        },
+        "offset_mu": {
+          "default": 0.0,
+          "description": "How far the text is set off its point or curve, in map units, at most 10000 either way. Positive is above the text as it reads: up from a point; along a curve, to the left looking the way the label reads, which for a curve drawn right to left (followed the other way so the label reads upright) is to the right of its stored points.",
+          "format": "double",
+          "maximum": 10000.0,
+          "minimum": -10000.0,
+          "type": "number"
+        },
+        "rotation": {
+          "description": "Clockwise point-label turn in 65536 per turn; curves turn their points instead.",
+          "format": "uint16",
+          "maximum": 65535,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "size_scale": {
+          "description": "The style's size times this, 0.0625 to 16.",
+          "format": "double",
+          "maximum": 16.0,
+          "minimum": 0.0625,
+          "type": "number"
+        },
+        "weight": {
+          "description": "How much thicker than their face's the letters' strokes are, in ems, 0 to 0.2.",
+          "format": "double",
+          "maximum": 0.2,
+          "minimum": 0.0,
+          "type": "number"
+        }
+      },
+      "type": "object"
+    },
+    "Layer": {
+      "additionalProperties": false,
+      "properties": {
+        "group": {
+          "type": "boolean"
+        },
+        "id": {
+          "$ref": "#/$defs/LayerId"
+        },
+        "locked": {
+          "type": "boolean"
+        },
+        "name": {
+          "maxLength": 256,
+          "type": "string"
+        },
+        "opacity": {
+          "description": "Left out when opaque.",
+          "format": "uint8",
+          "maximum": 100,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "parent": {
+          "$ref": "#/$defs/LayerId"
+        },
+        "size_multiplier": {
+          "format": "double",
+          "maximum": 10.0,
+          "minimum": 0.1,
+          "type": "number"
+        },
+        "visible": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "visible",
+        "locked",
+        "group"
+      ],
+      "type": "object"
+    },
+    "LayerId": {
+      "$ref": "#/$defs/ObjectId",
+      "description": "A user layer or group."
+    },
+    "LengthUnit": {
+      "description": "A unit of length in the world.",
+      "enum": [
+        "feet",
+        "metres"
+      ],
+      "type": "string"
+    },
+    "Limits": {
+      "additionalProperties": false,
+      "description": "The limits a map is checked against.",
+      "properties": {
+        "max_extent_mu": {
+          "description": "No `x` or `y` of the map is further than this from 0, in map units.",
+          "format": "int64",
+          "maximum": 1048575,
+          "minimum": 1,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "max_extent_mu"
+      ],
+      "type": "object"
+    },
+    "Line": {
+      "additionalProperties": false,
+      "description": "A river, road, trail or sea route.",
+      "properties": {
+        "bridges": {
+          "$ref": "#/$defs/RoadBridges",
+          "description": "What the bridges a road makes by itself are, where not as they are made (a road's or a trail's only). Left out when they all are."
+        },
+        "ends": {
+          "description": "What the first and the last step meet.",
+          "items": {
+            "$ref": "#/$defs/LineEnd"
+          },
+          "maxItems": 2,
+          "minItems": 2,
+          "type": "array"
+        },
+        "houses": {
+          "$ref": "#/$defs/StreetHouses",
+          "description": "The rows of houses along a street, with a key for each step (a route's only). Left out when it has none."
+        },
+        "junctions": {
+          "description": "The steps that meet a road junction, by step, strictly increasing (a route's only; at most one per step, so read against 4096). Left out when empty.",
+          "items": {
+            "$ref": "#/$defs/StepJunction"
+          },
+          "maxItems": 4096,
+          "type": "array"
+        },
+        "seed": {
+          "$ref": "#/$defs/Seed",
+          "description": "The seed of a river's meanders and banks; kept for a route's."
+        },
+        "shape": {
+          "$ref": "#/$defs/LineShape"
+        },
+        "steps": {
+          "description": "2 to 4096 points, at least two of them distinct, inside the map's limits; read against that cap, so a longer list is refused before it is built.",
+          "items": {
+            "$ref": "#/$defs/Position"
+          },
+          "maxItems": 4096,
+          "minItems": 2,
+          "type": "array"
+        }
+      },
+      "required": [
+        "shape",
+        "steps",
+        "seed",
+        "ends"
+      ],
+      "type": "object"
+    },
+    "LineEnd": {
+      "description": "What one end of a line meets.",
+      "oneOf": [
+        {
+          "const": "free",
+          "description": "Nothing: the end lies where its step is.",
+          "type": "string"
+        },
+        {
+          "const": "coast",
+          "description": "The sea, at the coast of the map's land.",
+          "type": "string"
+        },
+        {
+          "additionalProperties": false,
+          "description": "Another object: the lake a river flows into, the river it is a tributary of, the road it branches from. A reference the map does not check (an object deleted leaves a free end); the commands that draw and edit lines do.",
+          "properties": {
+            "joins": {
+              "$ref": "#/$defs/ObjectId"
+            }
+          },
+          "required": [
+            "joins"
+          ],
+          "type": "object"
+        }
+      ]
+    },
+    "LineShape": {
+      "description": "What a line is and how it is shaped.",
+      "oneOf": [
+        {
+          "additionalProperties": false,
+          "description": "A river: its preset, which end is the mouth (at the sea or a lake; the other end is the source), and the version of the recipe that draws it, at least 1 (1 when absent, as in rivers stored before it). Recipe 1 has no irregularity.",
+          "properties": {
+            "river": {
+              "additionalProperties": false,
+              "properties": {
+                "mouth": {
+                  "$ref": "#/$defs/LineSide"
+                },
+                "preset": {
+                  "$ref": "#/$defs/RiverPreset"
+                },
+                "recipe_version": {
+                  "default": 1,
+                  "format": "uint32",
+                  "maximum": 4294967295,
+                  "minimum": 1,
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "preset",
+                "mouth"
+              ],
+              "type": "object"
+            }
+          },
+          "required": [
+            "river"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "description": "A road, trail or sea route and its style.",
+          "properties": {
+            "route": {
+              "additionalProperties": false,
+              "properties": {
+                "class": {
+                  "$ref": "#/$defs/RouteClass"
+                },
+                "curve": {
+                  "$ref": "#/$defs/RouteCurve"
+                },
+                "style": {
+                  "$ref": "#/$defs/RouteStyle"
+                }
+              },
+              "required": [
+                "class",
+                "style"
+              ],
+              "type": "object"
+            }
+          },
+          "required": [
+            "route"
+          ],
+          "type": "object"
+        }
+      ]
+    },
+    "LineSide": {
+      "description": "One end of a line's steps.",
+      "enum": [
+        "first",
+        "last"
+      ],
+      "type": "string"
+    },
+    "LookOverrides": {
+      "additionalProperties": false,
+      "description": "The map's own changes on top of its look. Empty by default.",
+      "properties": {
+        "colours": {
+          "description": "Colour roles painted otherwise than the look's palette paints them: at most 64, by role, each role once.",
+          "items": {
+            "$ref": "#/$defs/RoleColour"
+          },
+          "maxItems": 64,
+          "type": "array"
+        },
+        "grid_opacity": {
+          "description": "The grid's opacity, in percent, 0 to 100; the look's when left out.",
+          "format": "uint8",
+          "maximum": 100,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "outlines": {
+          "description": "Text styles whose names have another outline than the look gives them: at most 64, by style, each style once.",
+          "items": {
+            "$ref": "#/$defs/StyleOutline"
+          },
+          "maxItems": 64,
+          "type": "array"
+        }
+      },
+      "type": "object"
+    },
+    "MapDistance": {
+      "additionalProperties": false,
+      "description": "What one map unit measures in real-world distance, used by scale bars.",
+      "properties": {
+        "per_mu": {
+          "description": "How many of `unit` one map unit measures: finite, from 0.000001 to 1000000.",
+          "format": "double",
+          "maximum": 1000000.0,
+          "minimum": 1e-6,
+          "type": "number"
+        },
+        "unit": {
+          "description": "The user-supplied unit name (\"miles\", \"km\", \"leagues\", \"days on foot\"): 1 to 24 characters after trimming, no control characters or line breaks, not only spaces.",
+          "maxLength": 256,
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "required": [
+        "unit",
+        "per_mu"
+      ],
+      "type": "object"
+    },
+    "MapId": {
+      "description": "A map's own id: 32 hexadecimal digits.",
+      "pattern": "^[0-9a-fA-F]{32}$",
+      "type": "string"
+    },
+    "MapKind": {
+      "description": "The three modes' map kinds.",
+      "enum": [
+        "world",
+        "city",
+        "battle"
+      ],
+      "type": "string"
+    },
+    "MapLook": {
+      "additionalProperties": false,
+      "description": "The map's look: one exact look per group, and the map's overrides. `text` and `symbols` are left out where the look the others name has no text style, or no symbol, of its own.",
+      "properties": {
+        "colours": {
+          "$ref": "#/$defs/PackItemRef"
+        },
+        "edges": {
+          "$ref": "#/$defs/PackItemRef"
+        },
+        "filled_from": {
+          "description": "The packs, in this order, that give a symbol slot or a text style the look's own pack has not: at most 16, each once, each in the map's list of packs. With none named (a map from before this was stored) every loaded pack is asked, in the host's order.",
+          "items": {
+            "$ref": "#/$defs/RefId"
+          },
+          "maxItems": 16,
+          "type": "array"
+        },
+        "lines": {
+          "$ref": "#/$defs/PackItemRef"
+        },
+        "overrides": {
+          "$ref": "#/$defs/LookOverrides"
+        },
+        "paper_frame": {
+          "$ref": "#/$defs/PackItemRef"
+        },
+        "symbols": {
+          "$ref": "#/$defs/PackItemRef"
+        },
+        "text": {
+          "$ref": "#/$defs/PackItemRef"
+        }
+      },
+      "type": "object"
+    },
+    "MapMeta": {
+      "additionalProperties": false,
+      "description": "What the map is.",
+      "properties": {
+        "extent": {
+          "description": "The drawing area, in quanta, inside the limits and not empty.",
+          "items": {
+            "format": "int64",
+            "maximum": 1073740800,
+            "minimum": -1073740800,
+            "type": "integer"
+          },
+          "maxItems": 4,
+          "minItems": 4,
+          "type": "array"
+        },
+        "grid": {
+          "$ref": "#/$defs/CellGrid"
+        },
+        "id": {
+          "$ref": "#/$defs/MapId",
+          "description": "The map's identity (it names the recovery folder)."
+        },
+        "kind": {
+          "$ref": "#/$defs/MapKind"
+        },
+        "limits": {
+          "$ref": "#/$defs/Limits"
+        },
+        "min_feature_mu": {
+          "description": "The smallest feature worth keeping, in map units: more than 0, at most the extent limit. Feeds the flattening tolerance.",
+          "exclusiveMinimum": 0,
+          "format": "double",
+          "maximum": 1048575,
+          "type": "number"
+        },
+        "seed": {
+          "$ref": "#/$defs/Seed",
+          "description": "The visible map seed."
+        },
+        "title": {
+          "description": "At most 1024 bytes.",
+          "maxLength": 1024,
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "title",
+        "extent",
+        "seed",
+        "min_feature_mu",
+        "limits"
+      ],
+      "type": "object"
+    },
+    "MapSettings": {
+      "additionalProperties": false,
+      "description": "Map-wide settings.",
+      "properties": {
+        "cell_sized": {
+          "description": "Whether a Battle map's symbols are sized in its grid's cells: set by `map.new` on a Battle map made since, so a stored grid's cell scales its symbols (`effective_scale`). A map without it, every Battle map made before B5 among them, draws as it did whatever grid it stores. Absent when false.",
+          "type": "boolean"
+        },
+        "clip_to_paper": {
+          "description": "Clip content to the paper's outline at composite and export time; on by default.",
+          "type": "boolean"
+        },
+        "colours": {
+          "description": "The user's own colours, in the order they were kept: at most 64, names unique. Shared between a map's versions, as `distance` is.",
+          "items": {
+            "$ref": "#/$defs/OwnColour"
+          },
+          "maxItems": 64,
+          "type": "array"
+        },
+        "content_scale": {
+          "description": "The size that names and symbols were given at the start: names are drawn at a 24th of it.",
+          "format": "double",
+          "maximum": 64.0,
+          "minimum": 0.25,
+          "type": "number"
+        },
+        "distance": {
+          "$ref": "#/$defs/MapDistance",
+          "description": "Real-world distance per map unit, for scale bars; absent until set. Shared between a map's versions, so each counts it once (`memory`)."
+        },
+        "ground": {
+          "$ref": "#/$defs/GroundCover",
+          "description": "What covers a map's open ground, under everything in its Ground layer: a City map's grass, a Battle map's stone; the paper is bare when absent."
+        },
+        "ground_drawn_as": {
+          "$ref": "#/$defs/PackItemRef",
+          "description": "A thing of a pack the open ground is drawn as; `ground` is drawn where that cannot be."
+        },
+        "houses_lacking": {
+          "description": "What a settled town lacked when its houses were laid out, as a digest: drawings it is built from or keeps off whose packs were not here. While the same is lacking the next edit may still lay out only what stands about it; once that changes, it lays out the whole town. Set and cleared with `houses_settled`.",
+          "format": "uint64",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "houses_settled": {
+          "description": "That a town's houses are *settled*: what laying out all of its rows and quarters gives, so the next edit may lay out only what stands about it. The number is the farthest, in quanta, that any building's drawing reached from its anchor when that was so (a building deleted since is grown by it). Set by every whole plan of the houses and kept (at the most of the two reaches) by one made about an edit; cleared by a step that left the houses as they were (a lock, the work's budget, a failure). Absent, as in maps stored before it, the next plan lays out the whole town.",
+          "format": "uint64",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "map_scale": {
+          "description": "\"Map scale\": sizes symbols and names together; 1 when absent.",
+          "format": "double",
+          "maximum": 64.0,
+          "minimum": 0.25,
+          "type": "number"
+        },
+        "paper_marks": {
+          "$ref": "#/$defs/PaperMarks",
+          "description": "Where the paper's marks (stains, foxing, char) are drawn and whether they are shown; above the paper and shown when absent."
+        },
+        "raised_rocks": {
+          "description": "Whether a Battle map's larger outcrops of rock are drawn with height on top: set by `map.new` on a Battle map made since. A map without it, every one made before, draws all its rocks as it did, also those painted later. Absent when false; it says nothing on a map of another kind.",
+          "type": "boolean"
+        },
+        "symbol_scale": {
+          "format": "double",
+          "maximum": 256.0,
+          "minimum": 0.25,
+          "type": "number"
+        },
+        "travel_grid": {
+          "$ref": "#/$defs/TravelGrid",
+          "description": "Squares or hexes over a World map's page, to count a journey by; none when absent."
+        }
+      },
+      "required": [
+        "clip_to_paper"
+      ],
+      "type": "object"
+    },
+    "Meta": {
+      "additionalProperties": false,
+      "description": "What a map file is, and which programs may read it.",
+      "properties": {
+        "app_version": {
+          "description": "The program that wrote the file.",
+          "pattern": "^[!-~]{1,64}$",
+          "type": "string"
+        },
+        "created": {
+          "description": "When the map was made, in milliseconds since 1970-01-01T00:00:00Z.",
+          "format": "int64",
+          "type": "integer"
+        },
+        "format": {
+          "const": "fantasymapcraft.map",
+          "description": "Always the same: this is a map of FantasyMapCraft.",
+          "type": "string"
+        },
+        "id_floor": {
+          "description": "Every counted id in the map is below it.",
+          "format": "uint64",
+          "minimum": 1,
+          "type": "integer"
+        },
+        "kind": {
+          "$ref": "#/$defs/MapKind"
+        },
+        "map_id": {
+          "$ref": "#/$defs/MapId",
+          "description": "As in the document, as are the next three."
+        },
+        "modified": {
+          "description": "When the file was written, in the same way.",
+          "format": "int64",
+          "type": "integer"
+        },
+        "packs": {
+          "items": {
+            "$ref": "#/$defs/PackRef"
+          },
+          "maxItems": 256,
+          "type": "array"
+        },
+        "seq_high_water": {
+          "description": "The last change of the recovery journal that the file includes.",
+          "format": "uint64",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "title": {
+          "maxLength": 1024,
+          "type": "string"
+        },
+        "unstable": {
+          "description": "Set in a file of a version that was not final: only development programs read it.",
+          "type": "boolean"
+        },
+        "uses": {
+          "description": "What the map uses that is newer than the first release of version 1; left out when that is nothing.",
+          "items": {
+            "$ref": "#/$defs/Use"
+          },
+          "maxItems": 64,
+          "type": "array"
+        },
+        "version": {
+          "description": "The version of the format the file is written in.",
+          "format": "uint32",
+          "maximum": 1,
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "format",
+        "version",
+        "app_version",
+        "created",
+        "modified",
+        "map_id",
+        "kind",
+        "title",
+        "packs",
+        "seq_high_water",
+        "id_floor"
+      ],
+      "type": "object"
+    },
+    "MixItem": {
+      "additionalProperties": false,
+      "description": "One symbol of a fill area's mix and its weight, 1 to 1048576.",
+      "properties": {
+        "style": {
+          "$ref": "#/$defs/StyleOverrides",
+          "description": "The colours of their own its instances are given, by role; only a fill area's mix may have some."
+        },
+        "symbol": {
+          "$ref": "#/$defs/SymbolChoice",
+          "description": "For a slot, the instance's variant seed is derived from this one and its slot key."
+        },
+        "weight": {
+          "format": "uint32",
+          "maximum": 1048576,
+          "minimum": 1,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "symbol",
+        "weight"
+      ],
+      "type": "object"
+    },
+    "Mode": {
+      "description": "Whether a stack entry adds to its target or removes from it.",
+      "enum": [
+        "add",
+        "remove"
+      ],
+      "type": "string"
+    },
+    "Object": {
+      "additionalProperties": false,
+      "description": "An object as written: its id, its user layer and its content.",
+      "properties": {
+        "content": {
+          "$ref": "#/$defs/ObjectContent"
+        },
+        "id": {
+          "$ref": "#/$defs/ObjectId"
+        },
+        "layer": {
+          "$ref": "#/$defs/LayerId"
+        }
+      },
+      "required": [
+        "id",
+        "layer",
+        "content"
+      ],
+      "type": "object"
+    },
+    "ObjectContent": {
+      "additionalProperties": false,
+      "description": "An object's content: what an edit gives and what is stored, without the id and generation the map assigns.",
+      "properties": {
+        "locked": {
+          "type": "boolean"
+        },
+        "name": {
+          "description": "At most 256 bytes.",
+          "maxLength": 256,
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/Payload"
+        },
+        "style": {
+          "$ref": "#/$defs/StyleOverrides"
+        }
+      },
+      "required": [
+        "name",
+        "locked",
+        "payload"
+      ],
+      "type": "object"
+    },
+    "ObjectId": {
+      "description": "An object's identity within its map, never reused in the map's life.",
+      "format": "uint64",
+      "minimum": 1,
+      "type": "integer"
+    },
+    "OpeningKind": {
+      "description": "What an opening is.",
+      "enum": [
+        "door",
+        "double_door",
+        "secret_door",
+        "window",
+        "arch",
+        "portcullis"
+      ],
+      "type": "string"
+    },
+    "OpeningState": {
+      "description": "Whether an opening stands open, shut or locked.",
+      "enum": [
+        "closed",
+        "open",
+        "locked"
+      ],
+      "type": "string"
+    },
+    "Outline": {
+      "additionalProperties": false,
+      "description": "An area as it is, and for each of its rings, in order, who each piece of the boundary came from.",
+      "properties": {
+        "region": {
+          "$ref": "#/$defs/Region"
+        },
+        "spans": {
+          "items": {
+            "items": {
+              "$ref": "#/$defs/Span"
+            },
+            "maxItems": 2097152,
+            "type": "array"
+          },
+          "maxItems": 349525,
+          "type": "array"
+        }
+      },
+      "required": [
+        "region",
+        "spans"
+      ],
+      "type": "object"
+    },
+    "Overrides": {
+      "additionalProperties": false,
+      "description": "Edits after drawing: the live controls. An absent value keeps the brush's own.",
+      "properties": {
+        "moved": {
+          "description": "How far the stroke was moved since it was drawn, in quanta. Its knots are where it is now; its body is worked out where it was drawn and its edge's noise is read there, so a move changes neither. At most 2147481600 each way.",
+          "items": {
+            "format": "int64",
+            "maximum": 2147481600,
+            "minimum": -2147481600,
+            "type": "integer"
+          },
+          "maxItems": 2,
+          "minItems": 2,
+          "type": "array"
+        },
+        "pressure": {
+          "$ref": "#/$defs/Curve",
+          "description": "The pressure mapping, in place of the brush's pressure curves."
+        },
+        "roughness": {
+          "description": "How strong the brush's rough edge is: 0 smooth, 1 as the brush has it, up to 4. Past 1 only a region's edge grows; a mark's counts as 1.",
+          "format": "double",
+          "maximum": 4.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "size_scale": {
+          "description": "A factor on the brush's size, 1/64 to 64.",
+          "format": "double",
+          "maximum": 64.0,
+          "minimum": 0.015625,
+          "type": "number"
+        },
+        "softness": {
+          "description": "0 to 1.",
+          "format": "double",
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "type": "number"
+        }
+      },
+      "type": "object"
+    },
+    "OwnColour": {
+      "additionalProperties": false,
+      "description": "One of the user's own colours, kept with the map under a name: opaque sRGB.",
+      "properties": {
+        "name": {
+          "description": "1 to 32 characters on one line, not only spaces.",
+          "maxLength": 256,
+          "minLength": 1,
+          "type": "string"
+        },
+        "rgb": {
+          "items": {
+            "format": "uint8",
+            "maximum": 255,
+            "minimum": 0,
+            "type": "integer"
+          },
+          "maxItems": 3,
+          "minItems": 3,
+          "type": "array"
+        }
+      },
+      "required": [
+        "name",
+        "rgb"
+      ],
+      "type": "object"
+    },
+    "Owner": {
+      "description": "Who owns a piece of boundary: a stack entry (a ribbon or a polygon fill) or a base run.",
+      "oneOf": [
+        {
+          "additionalProperties": false,
+          "properties": {
+            "entry": {
+              "$ref": "#/$defs/ObjectId"
+            }
+          },
+          "required": [
+            "entry"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "base_run": {
+              "$ref": "#/$defs/ObjectId"
+            }
+          },
+          "required": [
+            "base_run"
+          ],
+          "type": "object"
+        }
+      ]
+    },
+    "PackItemRef": {
+      "additionalProperties": false,
+      "description": "Something a pack defines, by pack and id: a paper preset or a frame.",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/RefId"
+        },
+        "pack": {
+          "$ref": "#/$defs/RefId"
+        }
+      },
+      "required": [
+        "pack",
+        "id"
+      ],
+      "type": "object"
+    },
+    "PackRef": {
+      "additionalProperties": false,
+      "description": "A pack the map uses, exactly: id, version and content hash.",
+      "properties": {
+        "content_hash": {
+          "items": {
+            "format": "uint8",
+            "maximum": 255,
+            "minimum": 0,
+            "type": "integer"
+          },
+          "maxItems": 32,
+          "minItems": 32,
+          "type": "array"
+        },
+        "id": {
+          "$ref": "#/$defs/RefId"
+        },
+        "name": {
+          "description": "What a pack made by others calls itself, for whoever does not have it: its maker's words, shown beside the id and never gone by. In the map's own list of packs alone; none for the app's own packs, whose ids have no dot. 1 to 64 characters on one line, none of which turns the direction of text.",
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string"
+        },
+        "version": {
+          "format": "uint32",
+          "maximum": 4294967295,
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "version",
+        "content_hash"
+      ],
+      "type": "object"
+    },
+    "Painted": {
+      "additionalProperties": false,
+      "description": "A painted object's brush state: an optional base, the stack of entries (oldest first), and the stored outline, which is the stack rule's result, never recomputed on load.",
+      "properties": {
+        "base": {
+          "$ref": "#/$defs/Base"
+        },
+        "entries": {
+          "items": {
+            "$ref": "#/$defs/Entry"
+          },
+          "maxItems": 4096,
+          "type": "array"
+        },
+        "outline": {
+          "$ref": "#/$defs/Outline"
+        }
+      },
+      "required": [
+        "outline"
+      ],
+      "type": "object"
+    },
+    "PaintedKind": {
+      "description": "How a painted object composes.",
+      "oneOf": [
+        {
+          "const": "region",
+          "description": "An area: the latest stroke decides what is inside.",
+          "type": "string"
+        },
+        {
+          "const": "mark_group",
+          "description": "Ink: the strokes are drawn over each other.",
+          "type": "string"
+        }
+      ]
+    },
+    "PaperMarks": {
+      "additionalProperties": false,
+      "description": "The paper's marks as a layer of their own: stains, foxing and a burnt edge's char, drawn just above the paper (under everything painted on it) or over everything, and shown or hidden.",
+      "properties": {
+        "over_all": {
+          "description": "Over everything on the map instead of just above the paper.",
+          "type": "boolean"
+        },
+        "visible": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "over_all",
+        "visible"
+      ],
+      "type": "object"
+    },
+    "PaperParams": {
+      "additionalProperties": false,
+      "description": "The paper's look parameters, each 0 to 1 (none to most).",
+      "properties": {
+        "age": {
+          "format": "double",
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "burn": {
+          "format": "double",
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "edge_jaggedness": {
+          "format": "double",
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "edge_wear": {
+          "format": "double",
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "folds": {
+          "$ref": "#/$defs/Folds"
+        },
+        "foxing": {
+          "format": "double",
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "grain": {
+          "format": "double",
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "stains": {
+          "format": "double",
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "tint": {
+          "format": "double",
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "type": "number"
+        }
+      },
+      "required": [
+        "age",
+        "edge_jaggedness",
+        "edge_wear",
+        "stains",
+        "foxing",
+        "folds",
+        "burn",
+        "tint",
+        "grain"
+      ],
+      "type": "object"
+    },
+    "PaperSheet": {
+      "additionalProperties": false,
+      "description": "The map's one sheet of paper.",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/ObjectId"
+        },
+        "params": {
+          "$ref": "#/$defs/PaperParams"
+        },
+        "preset": {
+          "$ref": "#/$defs/PackItemRef"
+        },
+        "recipe_version": {
+          "description": "The version of the paper recipe that derives the sheet; old versions stay evaluable.",
+          "format": "uint32",
+          "maximum": 4294967295,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "seed": {
+          "$ref": "#/$defs/Seed"
+        },
+        "surface": {
+          "$ref": "#/$defs/RollSurface"
+        }
+      },
+      "required": [
+        "id",
+        "preset",
+        "recipe_version",
+        "params",
+        "seed"
+      ],
+      "type": "object"
+    },
+    "Part": {
+      "additionalProperties": false,
+      "description": "A stored part of a ribbon. Parts are a storage detail: a ribbon's parts are evaluated as one ribbon, with one body, one `u` axis, one load and one lattice.",
+      "properties": {
+        "knots": {
+          "description": "1 to 2048 knots.",
+          "items": {
+            "$ref": "#/$defs/Knot"
+          },
+          "maxItems": 2048,
+          "minItems": 1,
+          "type": "array"
+        }
+      },
+      "required": [
+        "knots"
+      ],
+      "type": "object"
+    },
+    "Payload": {
+      "description": "What an object is: one of these kinds.",
+      "oneOf": [
+        {
+          "additionalProperties": false,
+          "description": "A painted stack: entries (intent), base and outline (stored results).",
+          "properties": {
+            "painted": {
+              "additionalProperties": false,
+              "properties": {
+                "kind": {
+                  "$ref": "#/$defs/PaintedKind"
+                },
+                "painted": {
+                  "$ref": "#/$defs/Painted"
+                }
+              },
+              "required": [
+                "kind",
+                "painted"
+              ],
+              "type": "object"
+            }
+          },
+          "required": [
+            "painted"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "description": "A placed symbol: which, where, the fill area and slot it came from (none when placed by hand), and what the user changed on it.",
+          "properties": {
+            "instance": {
+              "additionalProperties": false,
+              "properties": {
+                "area": {
+                  "maxItems": 2,
+                  "minItems": 2,
+                  "prefixItems": [
+                    {
+                      "$ref": "#/$defs/ObjectId"
+                    },
+                    {
+                      "$ref": "#/$defs/SlotKey"
+                    }
+                  ],
+                  "type": "array"
+                },
+                "choice": {
+                  "$ref": "#/$defs/SymbolChoice"
+                },
+                "placement": {
+                  "$ref": "#/$defs/PlacementOverrides",
+                  "default": {
+                    "moved": false,
+                    "pinned": false,
+                    "scaled": false,
+                    "tombstone": false,
+                    "variant": false
+                  }
+                },
+                "xform": {
+                  "$ref": "#/$defs/Xform"
+                }
+              },
+              "required": [
+                "choice",
+                "xform"
+              ],
+              "type": "object"
+            }
+          },
+          "required": [
+            "instance"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "description": "An area filled with symbols.",
+          "properties": {
+            "fill_area": {
+              "$ref": "#/$defs/FillArea"
+            }
+          },
+          "required": [
+            "fill_area"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "description": "A river, road, trail or sea route.",
+          "properties": {
+            "line": {
+              "$ref": "#/$defs/Line"
+            }
+          },
+          "required": [
+            "line"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "description": "Text at a point or along a curve.",
+          "properties": {
+            "label": {
+              "$ref": "#/$defs/Label"
+            }
+          },
+          "required": [
+            "label"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "description": "A named area of land, drawn inside land.",
+          "properties": {
+            "realm": {
+              "$ref": "#/$defs/Realm"
+            }
+          },
+          "required": [
+            "realm"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "description": "A scale bar, frame, key of places or title box.",
+          "properties": {
+            "decoration": {
+              "$ref": "#/$defs/Decoration"
+            }
+          },
+          "required": [
+            "decoration"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "description": "A road junction: not drawn; the routes that meet there name it.",
+          "properties": {
+            "junction": {
+              "$ref": "#/$defs/Junction"
+            }
+          },
+          "required": [
+            "junction"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "description": "A soft-edged area of ground colour, drawn inside land.",
+          "properties": {
+            "biome": {
+              "$ref": "#/$defs/Biome"
+            }
+          },
+          "required": [
+            "biome"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "description": "A flat area of a town with a hard edge.",
+          "properties": {
+            "surface": {
+              "$ref": "#/$defs/Surface"
+            }
+          },
+          "required": [
+            "surface"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "description": "A part of a town that fills itself: not drawn; what stands in it names it.",
+          "properties": {
+            "quarter": {
+              "$ref": "#/$defs/Quarter"
+            }
+          },
+          "required": [
+            "quarter"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "description": "A town wall: its body is drawn; its towers and gates are instances that name it.",
+          "properties": {
+            "wall": {
+              "$ref": "#/$defs/TownWall"
+            }
+          },
+          "required": [
+            "wall"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "description": "A Battle map's walls, rooms and openings: its rooms' floors and its walls are drawn.",
+          "properties": {
+            "wall_plan": {
+              "$ref": "#/$defs/WallPlan"
+            }
+          },
+          "required": [
+            "wall_plan"
+          ],
+          "type": "object"
+        }
+      ]
+    },
+    "PlaceKey": {
+      "additionalProperties": false,
+      "description": "A key of the map's places: a light panel listing each place by its number, the same number drawn on the place.",
+      "properties": {
+        "at": {
+          "$ref": "#/$defs/Position",
+          "description": "The panel's top left corner, inside the map's limits."
+        },
+        "order": {
+          "description": "Places numbered first, in this order (at most 999, each once); the rest follow in reading order. Ids no longer places are passed over.",
+          "items": {
+            "$ref": "#/$defs/ObjectId"
+          },
+          "maxItems": 999,
+          "type": "array"
+        },
+        "style": {
+          "$ref": "#/$defs/RefId",
+          "description": "The text style of its entries and of the numbers on the map, in the look."
+        },
+        "title": {
+          "description": "Its heading, 1 to 256 bytes, not blank, with no control character and none that turns the direction of text; none when left out.",
+          "maxLength": 256,
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "required": [
+        "at",
+        "style"
+      ],
+      "type": "object"
+    },
+    "PlacementOverrides": {
+      "additionalProperties": false,
+      "description": "What the user changed on an instance of a fill area, so re-deriving the area keeps it. The changed values themselves are the instance's own: these say which of them to keep.",
+      "properties": {
+        "coloured": {
+          "description": "Its colours were chosen by hand, the look's own among them, in an area whose mix gives colours (`style`): they are kept, where the others' follow the mix. Elsewhere an instance's own colours are by hand anyway. Left out when not so, as in maps stored before mixes had colours.",
+          "type": "boolean"
+        },
+        "moved": {
+          "description": "Its position was set by hand.",
+          "type": "boolean"
+        },
+        "pinned": {
+          "description": "Kept as it is by every re-derivation.",
+          "type": "boolean"
+        },
+        "scaled": {
+          "description": "Its scale or rotation was set by hand.",
+          "type": "boolean"
+        },
+        "tombstone": {
+          "description": "Deleted: the slot stays empty (only an area's instance has one).",
+          "type": "boolean"
+        },
+        "variant": {
+          "description": "Its symbol or variant was chosen by hand.",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "pinned",
+        "tombstone",
+        "moved",
+        "scaled",
+        "variant"
+      ],
+      "type": "object"
+    },
+    "PlanOpening": {
+      "additionalProperties": false,
+      "description": "An opening on wall `host`, `at` sub-cells from its start, `width` wide along it.",
+      "properties": {
+        "at": {
+          "format": "int64",
+          "maximum": 131072,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "faces": {
+          "$ref": "#/$defs/WallSide",
+          "description": "The side of its wall it faces: where a door swings and a secret door has its mark, and away from a window's sill. Left out, the room on the wall's left, or where there is none, the right."
+        },
+        "host": {
+          "format": "uint64",
+          "minimum": 1,
+          "type": "integer"
+        },
+        "id": {
+          "format": "uint64",
+          "minimum": 1,
+          "type": "integer"
+        },
+        "kind": {
+          "$ref": "#/$defs/OpeningKind"
+        },
+        "state": {
+          "$ref": "#/$defs/OpeningState"
+        },
+        "width": {
+          "format": "int64",
+          "maximum": 131072,
+          "minimum": 1,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "host",
+        "at",
+        "width",
+        "kind",
+        "state"
+      ],
+      "type": "object"
+    },
+    "PlanRoom": {
+      "additionalProperties": false,
+      "description": "A room: the face whose walls name it, with its floor.",
+      "properties": {
+        "drawn_as": {
+          "$ref": "#/$defs/PackItemRef",
+          "description": "A thing of a pack it is drawn as; what is named beside it decides what it does, and is drawn where that cannot be."
+        },
+        "floor": {
+          "$ref": "#/$defs/FloorKind"
+        },
+        "id": {
+          "format": "uint64",
+          "minimum": 1,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "floor"
+      ],
+      "type": "object"
+    },
+    "PlanWall": {
+      "additionalProperties": false,
+      "description": "One straight wall from `a` to `b`. `left` is the room on the side where `(b − a) × (p − a) > 0`, `right` the one on the other.",
+      "properties": {
+        "a": {
+          "items": {
+            "format": "int64",
+            "maximum": 65536,
+            "minimum": -65536,
+            "type": "integer"
+          },
+          "maxItems": 2,
+          "minItems": 2,
+          "type": "array"
+        },
+        "b": {
+          "items": {
+            "format": "int64",
+            "maximum": 65536,
+            "minimum": -65536,
+            "type": "integer"
+          },
+          "maxItems": 2,
+          "minItems": 2,
+          "type": "array"
+        },
+        "blocks": {
+          "description": "Whether it blocks sight, light and movement.",
+          "type": "boolean"
+        },
+        "drawn_as": {
+          "$ref": "#/$defs/PackItemRef",
+          "description": "A thing of a pack it is drawn as; what is named beside it decides what it does, and is drawn where that cannot be."
+        },
+        "free": {
+          "description": "Drawn on its own: it stays with no room beside it, and splits no room.",
+          "type": "boolean"
+        },
+        "id": {
+          "format": "uint64",
+          "minimum": 1,
+          "type": "integer"
+        },
+        "left": {
+          "format": "uint64",
+          "minimum": 1,
+          "type": "integer"
+        },
+        "material": {
+          "$ref": "#/$defs/WallMaterial"
+        },
+        "right": {
+          "format": "uint64",
+          "minimum": 1,
+          "type": "integer"
+        },
+        "support": {
+          "description": "The line it was drawn along, which its corners keep within half a sub-cell of on each axis.",
+          "items": {
+            "items": {
+              "format": "int64",
+              "maximum": 65536,
+              "minimum": -65536,
+              "type": "integer"
+            },
+            "maxItems": 2,
+            "minItems": 2,
+            "type": "array"
+          },
+          "maxItems": 2,
+          "minItems": 2,
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "a",
+        "b",
+        "support",
+        "material",
+        "blocks",
+        "free"
+      ],
+      "type": "object"
+    },
+    "Polygon": {
+      "additionalProperties": false,
+      "description": "A polygon as written: the outer ring, then the holes, each a list of vertices.",
+      "properties": {
+        "holes": {
+          "items": {
+            "items": {
+              "$ref": "#/$defs/Position"
+            },
+            "maxItems": 1048576,
+            "minItems": 3,
+            "type": "array"
+          },
+          "maxItems": 349525,
+          "type": "array"
+        },
+        "outer": {
+          "items": {
+            "$ref": "#/$defs/Position"
+          },
+          "maxItems": 1048576,
+          "minItems": 3,
+          "type": "array"
+        }
+      },
+      "required": [
+        "outer"
+      ],
+      "type": "object"
+    },
+    "PolygonEntry": {
+      "additionalProperties": false,
+      "description": "A stack entry whose body is a polygon rather than a swept nib.",
+      "properties": {
+        "body": {
+          "$ref": "#/$defs/Region",
+          "description": "The body, not empty, at most 1048576 vertices. Its edges are the source segments the outline's spans name.",
+          "minItems": 1
+        },
+        "brush": {
+          "$ref": "#/$defs/BrushRef"
+        },
+        "id": {
+          "$ref": "#/$defs/ObjectId"
+        },
+        "mode": {
+          "$ref": "#/$defs/Mode"
+        },
+        "seed": {
+          "$ref": "#/$defs/Seed"
+        },
+        "tips": {
+          "$ref": "#/$defs/Tips",
+          "description": "The shore tips along the body's edges: the brush each run of source segments' edge is drawn with. Absent, the edge is smooth (and the entry is stored, hashed and keyed as it was before tips)."
+        }
+      },
+      "required": [
+        "id",
+        "brush",
+        "seed",
+        "mode",
+        "body"
+      ],
+      "type": "object"
+    },
+    "Position": {
+      "description": "A position, `[x, y]` in quanta, 1,024 to a map unit; `x` grows to the right and `y` down. How a point is written, for the written schema of a map (`schema`).",
+      "items": {
+        "format": "int64",
+        "maximum": 1073740800,
+        "minimum": -1073740800,
+        "type": "integer"
+      },
+      "maxItems": 2,
+      "minItems": 2,
+      "type": "array"
+    },
+    "Quarter": {
+      "additionalProperties": false,
+      "description": "A part of a town that fills itself.",
+      "properties": {
+        "area": {
+          "$ref": "#/$defs/Region",
+          "description": "Canonical, not empty, at most 65536 vertices.",
+          "minItems": 1
+        },
+        "backs": {
+          "$ref": "#/$defs/BackBuildings"
+        },
+        "style": {
+          "$ref": "#/$defs/HouseStyle",
+          "description": "How the houses along its streets stand, where a street has no row of its own."
+        },
+        "trees": {
+          "$ref": "#/$defs/QuarterTrees"
+        }
+      },
+      "required": [
+        "area",
+        "style",
+        "backs",
+        "trees"
+      ],
+      "type": "object"
+    },
+    "QuarterTrees": {
+      "additionalProperties": false,
+      "description": "The trees in what is left of a quarter's blocks (`TreeStyle`).",
+      "properties": {
+        "mix": {
+          "description": "Their kinds and how often each stands; none without any.",
+          "items": {
+            "$ref": "#/$defs/MixItem"
+          },
+          "maxItems": 64,
+          "type": "array"
+        },
+        "share": {
+          "description": "The share of places that hold one, 0 to 1.",
+          "format": "double",
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "type": "number"
+        }
+      },
+      "required": [
+        "mix",
+        "share"
+      ],
+      "type": "object"
+    },
+    "Realm": {
+      "additionalProperties": false,
+      "description": "A realm or a province of one.",
+      "properties": {
+        "colour": {
+          "$ref": "#/$defs/RefId",
+          "description": "The colour role it is drawn in, in the look's palette."
+        },
+        "intent": {
+          "$ref": "#/$defs/Region",
+          "description": "The shape the user drew, which may reach over water: canonical, not empty, at most 65536 vertices.",
+          "minItems": 1
+        },
+        "parent": {
+          "$ref": "#/$defs/ObjectId",
+          "description": "The realm this one is a province of. A reference the map does not check; the realm commands do, refusing a cycle."
+        }
+      },
+      "required": [
+        "colour",
+        "intent"
+      ],
+      "type": "object"
+    },
+    "RecipeParam": {
+      "additionalProperties": false,
+      "description": "One parameter a generator was run with: its name and value.",
+      "properties": {
+        "name": {
+          "$ref": "#/$defs/RefId"
+        },
+        "value": {
+          "description": "A finite number.",
+          "format": "double",
+          "type": "number"
+        }
+      },
+      "required": [
+        "name",
+        "value"
+      ],
+      "type": "object"
+    },
+    "RefId": {
+      "description": "An opaque id of something a pack defines (a pack, a look, a paper preset, a frame): 1 to 64 bytes of `a-z`, `0-9`, `.`, `_` and `-`.",
+      "pattern": "^[a-z0-9._-]{1,64}$",
+      "type": "string"
+    },
+    "ReferencePicture": {
+      "additionalProperties": false,
+      "description": "The map's one reference picture.",
+      "properties": {
+        "file": {
+          "contentEncoding": "base64",
+          "maxLength": 22369624,
+          "minLength": 1,
+          "type": "string"
+        },
+        "name": {
+          "description": "What it is called: its file's name, without the folder.",
+          "maxLength": 256,
+          "minLength": 1,
+          "type": "string"
+        },
+        "place": {
+          "$ref": "#/$defs/ReferencePlace"
+        },
+        "size_px": {
+          "description": "Its width and height in pixels.",
+          "items": {
+            "format": "uint32",
+            "maximum": 8192,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "maxItems": 2,
+          "minItems": 2,
+          "type": "array"
+        }
+      },
+      "required": [
+        "name",
+        "size_px",
+        "file",
+        "place"
+      ],
+      "type": "object"
+    },
+    "ReferencePlace": {
+      "additionalProperties": false,
+      "description": "Where and how the reference picture lies on the map.",
+      "properties": {
+        "centre": {
+          "$ref": "#/$defs/Position",
+          "description": "Its middle, inside the map's limits."
+        },
+        "locked": {
+          "description": "Kept where it is: only fading, showing and hiding it are allowed.",
+          "type": "boolean"
+        },
+        "opacity": {
+          "description": "0 to 100 percent.",
+          "format": "uint8",
+          "maximum": 100,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "rotation": {
+          "description": "Clockwise about its middle, in 65536 per turn.",
+          "format": "uint16",
+          "maximum": 65535,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "visible": {
+          "type": "boolean"
+        },
+        "width_mu": {
+          "description": "Its width in map units, in 1 to 4194304; its height follows its own shape.",
+          "format": "double",
+          "maximum": 4194304.0,
+          "minimum": 1.0,
+          "type": "number"
+        }
+      },
+      "required": [
+        "centre",
+        "width_mu",
+        "rotation",
+        "opacity",
+        "visible",
+        "locked"
+      ],
+      "type": "object"
+    },
+    "Region": {
+      "description": "A region: a list of polygons, in the one form each has.",
+      "items": {
+        "$ref": "#/$defs/Polygon"
+      },
+      "maxItems": 349525,
+      "type": "array"
+    },
+    "Ribbon": {
+      "additionalProperties": false,
+      "description": "A stroke as stored: knots written by the Hand, and everything its result depends on.",
+      "properties": {
+        "brush": {
+          "$ref": "#/$defs/BrushRef"
+        },
+        "device": {
+          "$ref": "#/$defs/Device"
+        },
+        "draw_scale": {
+          "description": "Map units per screen pixel at the first sample; sets tolerances. Finite and positive.",
+          "exclusiveMinimum": 0,
+          "format": "double",
+          "type": "number"
+        },
+        "hand_version": {
+          "description": "The version of the Hand that wrote the knots.",
+          "format": "uint32",
+          "maximum": 4294967295,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "id": {
+          "$ref": "#/$defs/ObjectId"
+        },
+        "lattice_pitch": {
+          "description": "The lattice pitch in quanta, fixed when drawn (`lattice_pitch`); 0 when the brush has no lattice. Size overrides and linked parts do not change it.",
+          "format": "uint32",
+          "maximum": 4294967295,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "mode": {
+          "$ref": "#/$defs/Mode"
+        },
+        "overrides": {
+          "$ref": "#/$defs/Overrides"
+        },
+        "parts": {
+          "description": "1 to 64 linked parts: one ribbon.",
+          "items": {
+            "$ref": "#/$defs/Part"
+          },
+          "maxItems": 64,
+          "minItems": 1,
+          "type": "array"
+        },
+        "seed": {
+          "$ref": "#/$defs/Seed"
+        }
+      },
+      "required": [
+        "id",
+        "brush",
+        "seed",
+        "hand_version",
+        "mode",
+        "draw_scale",
+        "lattice_pitch",
+        "device",
+        "parts"
+      ],
+      "type": "object"
+    },
+    "RiverBridge": {
+      "additionalProperties": false,
+      "description": "The bridges a road has over one river.",
+      "properties": {
+        "river": {
+          "$ref": "#/$defs/ObjectId",
+          "description": "The river. A reference the map does not check: one that is gone, or that the road does not cross, says nothing."
+        },
+        "size": {
+          "anyOf": [
+            {
+              "maximum": 0.0,
+              "minimum": 0.0
+            },
+            {
+              "maximum": 8.0,
+              "minimum": 0.25
+            }
+          ],
+          "description": "As `size`.",
+          "format": "double",
+          "type": "number"
+        }
+      },
+      "required": [
+        "river",
+        "size"
+      ],
+      "type": "object"
+    },
+    "RiverPreset": {
+      "additionalProperties": false,
+      "description": "The settings that shape a river along its steps: `RiverPreset` without its seed, which is the line's.",
+      "properties": {
+        "amplitude_mu": {
+          "description": "How far the river may wander from its steps, 0 to 10000 map units.",
+          "format": "double",
+          "maximum": 10000.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "bank_mu": {
+          "anyOf": [
+            {
+              "maximum": 0.0,
+              "minimum": 0.0
+            },
+            {
+              "maximum": 1000.0,
+              "minimum": 0.01
+            }
+          ],
+          "description": "How wide its banks are drawn, in map units: 0 (none), or 0.01 to 1,000. Left out when they are as the look has them.",
+          "format": "double",
+          "type": "number"
+        },
+        "irregularity": {
+          "default": 0.0,
+          "description": "How often and how far the meander breaks its even rhythm, 0 to 1 (recipe 2 on; 0 when absent, as in rivers stored before it).",
+          "format": "double",
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "jaggedness": {
+          "description": "How rough the banks are, 0 to 1.",
+          "format": "double",
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "mouth_width_mu": {
+          "description": "The width at the mouth, 0.01 to 5000.",
+          "format": "double",
+          "maximum": 5000.0,
+          "minimum": 0.01,
+          "type": "number"
+        },
+        "taper": {
+          "description": "How long the inland point is, 0 to 1; below 0, how much of its mouth's width the river starts with (−1: all).",
+          "format": "double",
+          "maximum": 1.0,
+          "minimum": -1.0,
+          "type": "number"
+        },
+        "wavelength_mu": {
+          "description": "One meander's length along the line, 1 to 100000.",
+          "format": "double",
+          "maximum": 100000.0,
+          "minimum": 1.0,
+          "type": "number"
+        }
+      },
+      "required": [
+        "amplitude_mu",
+        "wavelength_mu",
+        "mouth_width_mu",
+        "taper",
+        "jaggedness"
+      ],
+      "type": "object"
+    },
+    "RoadBridges": {
+      "additionalProperties": false,
+      "description": "The bridges a road or trail makes by itself where it crosses rivers, where they are not as they are made.",
+      "properties": {
+        "over": {
+          "description": "Those over the rivers named here, in their stead: by river, strictly increasing. Left out when empty.",
+          "items": {
+            "$ref": "#/$defs/RiverBridge"
+          },
+          "maxItems": 1024,
+          "type": "array"
+        },
+        "size": {
+          "anyOf": [
+            {
+              "maximum": 0.0,
+              "minimum": 0.0
+            },
+            {
+              "maximum": 8.0,
+              "minimum": 0.25
+            }
+          ],
+          "description": "How large they are, times as they are made, from 0.25 to 8; 0: none, and no ford, the road runs on over the water. Left out when it is 1.",
+          "format": "double",
+          "type": "number"
+        }
+      },
+      "type": "object"
+    },
+    "RoadRoom": {
+      "description": "How much room a fill leaves the roads it keeps off, or the water.",
+      "oneOf": [
+        {
+          "const": "feet",
+          "description": "Symbols may overlap one: trunks and the bases of mountains stay off it, but a crown or a peak may reach across it.",
+          "type": "string"
+        },
+        {
+          "const": "whole",
+          "description": "Symbols stay clear of one: no part of a symbol reaches it.",
+          "type": "string"
+        }
+      ]
+    },
+    "RoleColour": {
+      "additionalProperties": false,
+      "description": "One colour role painted in another colour: sRGB with straight alpha, 8 bits a channel.",
+      "properties": {
+        "rgba": {
+          "items": {
+            "format": "uint8",
+            "maximum": 255,
+            "minimum": 0,
+            "type": "integer"
+          },
+          "maxItems": 4,
+          "minItems": 4,
+          "type": "array"
+        },
+        "role": {
+          "$ref": "#/$defs/RefId"
+        }
+      },
+      "required": [
+        "role",
+        "rgba"
+      ],
+      "type": "object"
+    },
+    "RollEdges": {
+      "additionalProperties": false,
+      "description": "Which edges of the sheet roll; at least one.",
+      "properties": {
+        "bottom": {
+          "type": "boolean"
+        },
+        "left": {
+          "type": "boolean"
+        },
+        "right": {
+          "type": "boolean"
+        },
+        "top": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "top",
+        "bottom",
+        "left",
+        "right"
+      ],
+      "type": "object"
+    },
+    "RollSurface": {
+      "additionalProperties": false,
+      "description": "The rolled sheet: a developable surface the paper and the map on it are shown on, never applied to the stored map.",
+      "properties": {
+        "corner_curl": {
+          "description": "0 to 1.",
+          "format": "double",
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "edges": {
+          "$ref": "#/$defs/RollEdges"
+        },
+        "end_flare": {
+          "description": "How much wider than the middle each free end opens, 0 to 1, per end.",
+          "items": {
+            "format": "double",
+            "maximum": 1.0,
+            "minimum": 0.0,
+            "type": "number"
+          },
+          "maxItems": 2,
+          "minItems": 2,
+          "type": "array"
+        },
+        "looseness": {
+          "description": "0 (hard-rolled) to 1 (loose).",
+          "format": "double",
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "seed": {
+          "$ref": "#/$defs/Seed"
+        },
+        "skew": {
+          "description": "−1 to 1: the roll's axis leans off the edge.",
+          "format": "double",
+          "maximum": 1.0,
+          "minimum": -1.0,
+          "type": "number"
+        },
+        "taper": {
+          "description": "−1 to 1: the roll narrows toward one end.",
+          "format": "double",
+          "maximum": 1.0,
+          "minimum": -1.0,
+          "type": "number"
+        },
+        "turns": {
+          "description": "Rotations of the roll, 0.4 to 1.6.",
+          "format": "double",
+          "maximum": 1.6,
+          "minimum": 0.4,
+          "type": "number"
+        },
+        "waviness": {
+          "description": "0 to 1.",
+          "format": "double",
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "whole_map": {
+          "const": true,
+          "description": "The whole map lies on the flat part, and the rolls are more paper of the same sheet beyond it; else the map runs into them. Written only when `true`.",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "turns",
+        "looseness",
+        "taper",
+        "skew",
+        "waviness",
+        "edges",
+        "corner_curl",
+        "end_flare",
+        "seed"
+      ],
+      "type": "object"
+    },
+    "RouteClass": {
+      "description": "What a route is, for its look and the commands that edit it.",
+      "oneOf": [
+        {
+          "enum": [
+            "road",
+            "trail",
+            "sea_route",
+            "street",
+            "alley"
+          ],
+          "type": "string"
+        },
+        {
+          "const": "main_street",
+          "description": "A town's streets, widest first.",
+          "type": "string"
+        }
+      ]
+    },
+    "RouteCurve": {
+      "description": "How a route passes through its stored points. Absence preserves legacy polylines.",
+      "enum": [
+        "straight",
+        "smooth"
+      ],
+      "type": "string"
+    },
+    "RouteStyle": {
+      "additionalProperties": false,
+      "description": "How a route is drawn (`RouteStyle`): a casing, a fill inside it and dashes on top. A casing or fill of 0 is left out.",
+      "properties": {
+        "casing_mu": {
+          "anyOf": [
+            {
+              "maximum": 0.0,
+              "minimum": 0.0
+            },
+            {
+              "maximum": 1000.0,
+              "minimum": 0.01
+            }
+          ],
+          "description": "0, or 0.01 to 1000, as is `fill_mu`.",
+          "format": "double",
+          "type": "number"
+        },
+        "dash": {
+          "$ref": "#/$defs/DashPattern"
+        },
+        "fill_mu": {
+          "anyOf": [
+            {
+              "maximum": 0.0,
+              "minimum": 0.0
+            },
+            {
+              "maximum": 1000.0,
+              "minimum": 0.01
+            }
+          ],
+          "format": "double",
+          "type": "number"
+        }
+      },
+      "required": [
+        "casing_mu",
+        "fill_mu"
+      ],
+      "type": "object"
+    },
+    "RunOutput": {
+      "description": "What a `Channel` varies. A brush may vary more (`Output`), which no settled run has kept yet: one that is to be kept is a new name here.",
+      "oneOf": [
+        {
+          "const": "roughness",
+          "description": "How strong the rough edge is.",
+          "type": "string"
+        }
+      ]
+    },
+    "ScaleBar": {
+      "additionalProperties": false,
+      "description": "A scale bar: where it starts, how long it is, its divisions and its style.",
+      "properties": {
+        "at": {
+          "$ref": "#/$defs/Position",
+          "description": "Its left end, inside the map's limits."
+        },
+        "divisions": {
+          "description": "1 to 20.",
+          "format": "uint8",
+          "maximum": 20,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "length_mu": {
+          "description": "More than 0, at most 2097152; its figures say this in the map's units.",
+          "exclusiveMinimum": 0,
+          "format": "double",
+          "maximum": 2097152.0,
+          "type": "number"
+        },
+        "style": {
+          "$ref": "#/$defs/RefId",
+          "description": "Its style, in the look."
+        }
+      },
+      "required": [
+        "at",
+        "length_mu",
+        "divisions",
+        "style"
+      ],
+      "type": "object"
+    },
+    "Seed": {
+      "description": "A 64-bit seed. Written in decimal.",
+      "format": "uint64",
+      "minimum": 0,
+      "type": "integer"
+    },
+    "SettledRun": {
+      "additionalProperties": false,
+      "description": "What a run settling made keeps of the entry it was, beyond its brush, seed and overrides: what its edge needs and what its spans may name.",
+      "properties": {
+        "draw_scale": {
+          "description": "The ribbon's draw scale (map units per screen pixel at its first sample), which its brush's edge lengths in pixels are read at; absent for a polygon fill (a smooth edge).",
+          "exclusiveMinimum": 0,
+          "format": "double",
+          "type": "number"
+        },
+        "segments": {
+          "description": "The source segments a span the run owns may name, in the object's outline and in the base's own: those of the settled entry's body (its edges over all its rings, as the entry's spans named them), or, for a run an earlier base held (made otherwise than by settling), those of that base's outline, which its spans still name.",
+          "format": "uint64",
+          "maximum": 1048576,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "tips": {
+          "$ref": "#/$defs/Tips",
+          "description": "The settled polygon fill's shore tips, by the same segment numbers; absent for a fill without tips and for a ribbon (which has a draw scale instead: a run has one or the other)."
+        }
+      },
+      "required": [
+        "segments"
+      ],
+      "type": "object"
+    },
+    "SlotKey": {
+      "additionalProperties": false,
+      "description": "Where in its fill area an instance came from: a cell of the area's lattice and the ordinal of the candidate in it. Its identity across re-derivations.",
+      "properties": {
+        "cell": {
+          "items": {
+            "format": "int32",
+            "type": "integer"
+          },
+          "maxItems": 2,
+          "minItems": 2,
+          "type": "array"
+        },
+        "ordinal": {
+          "format": "uint32",
+          "maximum": 4294967295,
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "cell",
+        "ordinal"
+      ],
+      "type": "object"
+    },
+    "SourceRef": {
+      "description": "What a fill area's source is, by reference: an object, a user layer or group (with what is in it), or a whole core layer (with what is added to it later). Never a copy of its geometry: the commands read the source when they derive the fill, so what it came from is kept.",
+      "oneOf": [
+        {
+          "additionalProperties": false,
+          "properties": {
+            "object": {
+              "$ref": "#/$defs/ObjectId"
+            }
+          },
+          "required": [
+            "object"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "layer": {
+              "$ref": "#/$defs/LayerId"
+            }
+          },
+          "required": [
+            "layer"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "core": {
+              "$ref": "#/$defs/CoreLayerName"
+            }
+          },
+          "required": [
+            "core"
+          ],
+          "type": "object"
+        }
+      ]
+    },
+    "SourceRole": {
+      "description": "How a fill area reads a source.",
+      "oneOf": [
+        {
+          "const": "area",
+          "description": "The fill's area is this object's area (a region's outline, a realm's or another fill's shape); `shape` holds it as the instances were last derived from it.",
+          "type": "string"
+        },
+        {
+          "const": "bound",
+          "description": "The fill stays on it (as `keep_on_land` keeps it on land).",
+          "type": "string"
+        },
+        {
+          "const": "avoid",
+          "description": "Nothing is placed on it (water, roads, other fills).",
+          "type": "string"
+        }
+      ]
+    },
+    "Span": {
+      "additionalProperties": false,
+      "description": "A piece of a ring: where it starts, and the part of its owner's edge that it is.",
+      "properties": {
+        "from": {
+          "$ref": "#/$defs/Position"
+        },
+        "owner": {
+          "$ref": "#/$defs/Owner"
+        },
+        "segment": {
+          "format": "uint32",
+          "maximum": 4294967295,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "t": {
+          "items": {
+            "format": "double",
+            "maximum": 1.0,
+            "minimum": 0.0,
+            "type": "number"
+          },
+          "maxItems": 2,
+          "minItems": 2,
+          "type": "array"
+        }
+      },
+      "required": [
+        "from",
+        "owner",
+        "segment",
+        "t"
+      ],
+      "type": "object"
+    },
+    "StepJunction": {
+      "additionalProperties": false,
+      "description": "A step of a route that meets a junction.",
+      "properties": {
+        "node": {
+          "$ref": "#/$defs/ObjectId",
+          "description": "The junction object."
+        },
+        "step": {
+          "description": "The step's index in the route's steps.",
+          "format": "uint32",
+          "maximum": 4294967295,
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "step",
+        "node"
+      ],
+      "type": "object"
+    },
+    "StreetHouses": {
+      "additionalProperties": false,
+      "description": "A street's rows of houses and the keys of its steps.",
+      "properties": {
+        "keys": {
+          "description": "One for each step, in their order, each at least 1 and no two the same.",
+          "items": {
+            "format": "uint32",
+            "maximum": 4294967295,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "maxItems": 4096,
+          "type": "array"
+        },
+        "rows": {
+          "description": "None where only a quarter's houses are counted from the street.",
+          "items": {
+            "$ref": "#/$defs/HouseRow"
+          },
+          "maxItems": 8190,
+          "type": "array"
+        }
+      },
+      "required": [
+        "keys",
+        "rows"
+      ],
+      "type": "object"
+    },
+    "StreetSide": {
+      "description": "The side of a street, walking along its steps, as the map is seen (`y` down).",
+      "enum": [
+        "left",
+        "right"
+      ],
+      "type": "string"
+    },
+    "StyleOutline": {
+      "additionalProperties": false,
+      "description": "The outline (the halo) of the names in one text style: how wide it is, its colour, or both. One that says neither is refused.",
+      "properties": {
+        "colour": {
+          "description": "sRGB with straight alpha, 8 bits a channel; the look's when left out.",
+          "items": {
+            "format": "uint8",
+            "maximum": 255,
+            "minimum": 0,
+            "type": "integer"
+          },
+          "maxItems": 4,
+          "minItems": 4,
+          "type": "array"
+        },
+        "style": {
+          "$ref": "#/$defs/RefId"
+        },
+        "width": {
+          "description": "In thousandths of the letters' size (their em): 0 for none, at most 500. The look's when left out.",
+          "format": "uint16",
+          "maximum": 500,
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "style"
+      ],
+      "type": "object"
+    },
+    "StyleOverrides": {
+      "additionalProperties": false,
+      "description": "One object's own changes on top of the map's look. Empty by default.",
+      "properties": {
+        "colours": {
+          "description": "Colour roles this object paints otherwise: at most 64, by role, each role once.",
+          "items": {
+            "$ref": "#/$defs/RoleColour"
+          },
+          "maxItems": 64,
+          "type": "array"
+        }
+      },
+      "type": "object"
+    },
+    "Surface": {
+      "additionalProperties": false,
+      "description": "A flat area of ground.",
+      "properties": {
+        "area": {
+          "$ref": "#/$defs/Region",
+          "description": "Canonical, not empty, at most 65536 vertices.",
+          "minItems": 1
+        },
+        "drawn_as": {
+          "$ref": "#/$defs/PackItemRef",
+          "description": "A thing of a pack it is drawn as; `kind` decides what it does, and is drawn where that cannot be."
+        },
+        "kind": {
+          "$ref": "#/$defs/SurfaceKind"
+        },
+        "softness": {
+          "description": "How far past the area its colour fades out, in quanta: 0 (a hard edge, and left out) to 65,536; 0 for a kind that may not fade. What asks what lies where asks the area, without the fade.",
+          "format": "uint32",
+          "maximum": 65536,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "water_through": {
+          "description": "Of rock alone: the water of a Battle map's Water layer runs through it, so it is seen without what the water covers and is whole again once that is gone. Left out when false: such rock, as maps had it before, covers the water that lies under it.",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "kind",
+        "area"
+      ],
+      "type": "object"
+    },
+    "SurfaceKind": {
+      "description": "What a surface is.",
+      "oneOf": [
+        {
+          "const": "square",
+          "description": "An open square or yard, of the streets' paving: streets open into it.",
+          "type": "string"
+        },
+        {
+          "const": "garden",
+          "description": "A garden, a green or a park.",
+          "type": "string"
+        },
+        {
+          "const": "field",
+          "description": "A ploughed or sown field.",
+          "type": "string"
+        },
+        {
+          "const": "water",
+          "description": "A harbour, a pond or a wide river; on a Battle map, a pool, a moat or a stream.",
+          "type": "string"
+        },
+        {
+          "const": "quay",
+          "description": "A paved landing beside water.",
+          "type": "string"
+        },
+        {
+          "const": "flagstone",
+          "description": "A Battle map's paved ground.",
+          "type": "string"
+        },
+        {
+          "const": "planks",
+          "description": "A Battle map's boarded ground: a deck, a stage, a raised floor.",
+          "type": "string"
+        },
+        {
+          "const": "dirt",
+          "description": "A Battle map's bare ground.",
+          "type": "string"
+        },
+        {
+          "const": "grass",
+          "description": "A Battle map's grown ground.",
+          "type": "string"
+        },
+        {
+          "const": "pit",
+          "description": "A hole in a Battle map's ground or floor.",
+          "type": "string"
+        },
+        {
+          "const": "cave",
+          "description": "A hollow in a Battle map's rock, whose edge is a wall of rock that blocks sight.",
+          "type": "string"
+        },
+        {
+          "const": "bog",
+          "description": "A Battle map's wet ground, with small pools and reeds: walked in, not water.",
+          "type": "string"
+        },
+        {
+          "const": "stone",
+          "description": "A Battle map's bare rock underfoot.",
+          "type": "string"
+        },
+        {
+          "const": "rock",
+          "description": "A mass of rock that rises from a Battle map's ground, a boundary: nothing but a drawing, so it blocks no sight.",
+          "type": "string"
+        },
+        {
+          "const": "deep_water",
+          "description": "Water of a Battle map too deep to wade: drawn over the water it lies in, without a bank of its own.",
+          "type": "string"
+        }
+      ]
+    },
+    "SymbolChoice": {
+      "description": "Which symbol an instance shows, by document-owned ids.",
+      "oneOf": [
+        {
+          "additionalProperties": false,
+          "description": "A slot of the vocabulary (`mountain.peak`), resolved in the packs the map's look uses; the seed picks the variant.",
+          "properties": {
+            "slot": {
+              "additionalProperties": false,
+              "properties": {
+                "slot": {
+                  "$ref": "#/$defs/RefId"
+                },
+                "variant_seed": {
+                  "$ref": "#/$defs/Seed"
+                }
+              },
+              "required": [
+                "slot",
+                "variant_seed"
+              ],
+              "type": "object"
+            }
+          },
+          "required": [
+            "slot"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "description": "One symbol of one exact pack.",
+          "properties": {
+            "pinned": {
+              "additionalProperties": false,
+              "properties": {
+                "pack": {
+                  "$ref": "#/$defs/PackRef"
+                },
+                "symbol": {
+                  "$ref": "#/$defs/RefId"
+                }
+              },
+              "required": [
+                "pack",
+                "symbol"
+              ],
+              "type": "object"
+            }
+          },
+          "required": [
+            "pinned"
+          ],
+          "type": "object"
+        }
+      ]
+    },
+    "TipRun": {
+      "additionalProperties": false,
+      "description": "One run of a tip table: the brush the edge is drawn with from source segment `first_segment` up to the next run's.",
+      "properties": {
+        "brush": {
+          "$ref": "#/$defs/BrushRef"
+        },
+        "first_segment": {
+          "format": "uint32",
+          "maximum": 4294967295,
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "first_segment",
+        "brush"
+      ],
+      "type": "object"
+    },
+    "Tips": {
+      "additionalProperties": false,
+      "description": "The tips of a polygon fill's edge, by runs of its source segments: its edge is drawn with each run's brush at `draw_scale`, as a ribbon's is at its own, from the run's first segment to the next run's. Settling keeps the table on the run it makes (`tips`), whose spans keep the entry's segment numbers.",
+      "properties": {
+        "draw_scale": {
+          "description": "Map units per screen pixel, which the tips' edge lengths in pixels are read at.",
+          "exclusiveMinimum": 0,
+          "format": "double",
+          "type": "number"
+        },
+        "moved": {
+          "description": "How far the fill was moved since it was made, in quanta, as `moved` is for a stroke: its tips' edges keep their detail. A fill without tips has a smooth edge, and nothing to keep.",
+          "items": {
+            "format": "int64",
+            "maximum": 2147481600,
+            "minimum": -2147481600,
+            "type": "integer"
+          },
+          "maxItems": 2,
+          "minItems": 2,
+          "type": "array"
+        },
+        "runs": {
+          "items": {
+            "$ref": "#/$defs/TipRun"
+          },
+          "maxItems": 4096,
+          "minItems": 1,
+          "type": "array"
+        }
+      },
+      "required": [
+        "draw_scale",
+        "runs"
+      ],
+      "type": "object"
+    },
+    "TitleBorder": {
+      "description": "What a title box looks like round its text.",
+      "oneOf": [
+        {
+          "const": "plain",
+          "description": "One line.",
+          "type": "string"
+        },
+        {
+          "const": "double",
+          "description": "A broad line with a fine one inside it.",
+          "type": "string"
+        },
+        {
+          "const": "notched",
+          "description": "As `Double`, its corners cut in.",
+          "type": "string"
+        },
+        {
+          "const": "banner",
+          "description": "A ribbon with its ends folded behind it.",
+          "type": "string"
+        }
+      ]
+    },
+    "TitleBox": {
+      "additionalProperties": false,
+      "description": "The map's title on a light panel: its text and a smaller line under it, as large as they are laid out.",
+      "properties": {
+        "at": {
+          "$ref": "#/$defs/Position",
+          "description": "The middle of the panel's top edge, inside the map's limits: a longer text grows it to both sides, a larger one down."
+        },
+        "border": {
+          "$ref": "#/$defs/TitleBorder"
+        },
+        "colour": {
+          "description": "The letters' colour, sRGB with straight alpha, 8 bits a channel, as every colour here; the style's when left out.",
+          "items": {
+            "format": "uint8",
+            "maximum": 255,
+            "minimum": 0,
+            "type": "integer"
+          },
+          "maxItems": 4,
+          "minItems": 4,
+          "type": "array"
+        },
+        "drawn_as": {
+          "$ref": "#/$defs/PackItemRef",
+          "description": "A border that a pack defines, drawn in place of `border`; without that pack `border` is drawn, and which pack is missing is said."
+        },
+        "outline": {
+          "$ref": "#/$defs/TitleOutline",
+          "description": "The line round the letters; none when left out."
+        },
+        "panel": {
+          "description": "The panel's colour; the light its style is read on when left out.",
+          "items": {
+            "format": "uint8",
+            "maximum": 255,
+            "minimum": 0,
+            "type": "integer"
+          },
+          "maxItems": 4,
+          "minItems": 4,
+          "type": "array"
+        },
+        "size": {
+          "description": "How many times as large as its style is made, 0.25 to 8; left out is 1, and the only way to say so, so one box has one hash.",
+          "format": "double",
+          "maximum": 8.0,
+          "minimum": 0.25,
+          "type": "number"
+        },
+        "style": {
+          "$ref": "#/$defs/RefId",
+          "description": "Its text style, in the look."
+        },
+        "subtitle": {
+          "description": "The line under it, held to the same; none when left out.",
+          "maxLength": 256,
+          "minLength": 1,
+          "type": "string"
+        },
+        "text": {
+          "description": "1 to 256 bytes, not blank, with no control character and none that turns the direction of text. Its own, not the map's title, so a map kept under a working name can be headed otherwise.",
+          "maxLength": 256,
+          "minLength": 1,
+          "type": "string"
+        },
+        "weight": {
+          "description": "How much thicker than their face's the letters' strokes are, in ems, 0 to 0.2; the style's when left out.",
+          "format": "double",
+          "maximum": 0.2,
+          "minimum": 0.0,
+          "type": "number"
+        }
+      },
+      "required": [
+        "at",
+        "text",
+        "style",
+        "border"
+      ],
+      "type": "object"
+    },
+    "TitleOutline": {
+      "additionalProperties": false,
+      "description": "The line round a title's letters.",
+      "properties": {
+        "colour": {
+          "items": {
+            "format": "uint8",
+            "maximum": 255,
+            "minimum": 0,
+            "type": "integer"
+          },
+          "maxItems": 4,
+          "minItems": 4,
+          "type": "array"
+        },
+        "width": {
+          "description": "In ems of the letters, 0.005 to 0.5.",
+          "format": "double",
+          "maximum": 0.5,
+          "minimum": 0.005,
+          "type": "number"
+        }
+      },
+      "required": [
+        "width",
+        "colour"
+      ],
+      "type": "object"
+    },
+    "TownWall": {
+      "additionalProperties": false,
+      "description": "A town wall.",
+      "properties": {
+        "body": {
+          "$ref": "#/$defs/Region",
+          "description": "Its ground as it stands, cut at the gates and the water: at most 262144 vertices; empty until it is worked out."
+        },
+        "closed": {
+          "description": "Whether it runs on from its last step to its first.",
+          "type": "boolean"
+        },
+        "gate": {
+          "$ref": "#/$defs/SymbolChoice",
+          "description": "The drawing of its gates, as wide as each street needs."
+        },
+        "keys": {
+          "description": "One for each step, in their order, each at least 1 and no two the same.",
+          "items": {
+            "format": "uint32",
+            "maximum": 4294967295,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "maxItems": 4096,
+          "minItems": 2,
+          "type": "array"
+        },
+        "spacing_mu": {
+          "description": "The most between the middles of two neighbouring towers, in map units, more than 0 and at most 8192.",
+          "exclusiveMinimum": 0,
+          "format": "double",
+          "maximum": 8192.0,
+          "type": "number"
+        },
+        "steps": {
+          "description": "2 to 4096 points, at least two of them distinct (three for a closed wall), inside the map's limits.",
+          "items": {
+            "$ref": "#/$defs/Position"
+          },
+          "maxItems": 4096,
+          "minItems": 2,
+          "type": "array"
+        },
+        "tower": {
+          "$ref": "#/$defs/SymbolChoice",
+          "description": "The drawing of its towers."
+        },
+        "width_mu": {
+          "description": "How thick it is, in map units, more than 0 and at most 4096.",
+          "exclusiveMinimum": 0,
+          "format": "double",
+          "maximum": 4096.0,
+          "type": "number"
+        }
+      },
+      "required": [
+        "steps",
+        "keys",
+        "closed",
+        "width_mu",
+        "spacing_mu",
+        "tower",
+        "gate",
+        "body"
+      ],
+      "type": "object"
+    },
+    "TravelGrid": {
+      "additionalProperties": false,
+      "description": "Squares or hexes over a World map's page.",
+      "properties": {
+        "cell_mu": {
+          "description": "From the middle of one cell to the middle of one it shares an edge with, in map units: a square's side, a hex's width from side to side. Of 0.25 to 2097152.",
+          "format": "double",
+          "maximum": 2097152.0,
+          "minimum": 0.25,
+          "type": "number"
+        },
+        "numbers": {
+          "description": "Whether each cell shows its number.",
+          "type": "boolean"
+        },
+        "offset_mu": {
+          "description": "How far to the right and down the first cell stands from the page's upper left corner, in map units, each at least 0 and less than from one column, or row, to the next: whole numbers of 1/1024, neither within half of that of a whole step, not both 0. A grid that is not moved has none.",
+          "items": {
+            "format": "double",
+            "maximum": 2097152.0,
+            "minimum": 0.0,
+            "type": "number"
+          },
+          "maxItems": 2,
+          "minItems": 2,
+          "type": "array"
+        },
+        "opacity": {
+          "description": "How opaque the lines are, in percent, 1 to 100.",
+          "format": "uint8",
+          "maximum": 100,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "shape": {
+          "$ref": "#/$defs/GridShape"
+        }
+      },
+      "required": [
+        "shape",
+        "cell_mu",
+        "numbers",
+        "opacity"
+      ],
+      "type": "object"
+    },
+    "Use": {
+      "additionalProperties": false,
+      "description": "A feature as a file lists it.",
+      "properties": {
+        "id": {
+          "description": "Its name for programs, which never changes.",
+          "pattern": "^[a-z0-9.-]{1,64}$",
+          "type": "string"
+        },
+        "name": {
+          "description": "What it puts on the map, in English; left out where there is nothing to see.",
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string"
+        },
+        "since": {
+          "description": "The first version of FantasyMapCraft that opens a map with it.",
+          "maxLength": 16,
+          "pattern": "^[0-9]+([.][0-9]+)*$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "since"
+      ],
+      "type": "object"
+    },
+    "WallMaterial": {
+      "description": "What a wall is built of.",
+      "enum": [
+        "stone",
+        "timber"
+      ],
+      "type": "string"
+    },
+    "WallPlan": {
+      "additionalProperties": false,
+      "description": "A wall plan.",
+      "properties": {
+        "cell_log2": {
+          "description": "The plan's cell, `2^cell_log2` quanta, 4 to 30.",
+          "format": "uint32",
+          "maximum": 30,
+          "minimum": 4,
+          "type": "integer"
+        },
+        "next_opening": {
+          "format": "uint64",
+          "maximum": 9007199254740992,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "next_room": {
+          "format": "uint64",
+          "maximum": 9007199254740992,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "next_wall": {
+          "description": "The ids the plan gives next: each above every id of its kind it has, so none is given twice.",
+          "format": "uint64",
+          "maximum": 9007199254740992,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "openings": {
+          "description": "At most 1024, by id.",
+          "items": {
+            "$ref": "#/$defs/PlanOpening"
+          },
+          "maxItems": 1024,
+          "type": "array"
+        },
+        "rooms": {
+          "description": "At most 4096, by id.",
+          "items": {
+            "$ref": "#/$defs/PlanRoom"
+          },
+          "maxItems": 4096,
+          "type": "array"
+        },
+        "walls": {
+          "description": "At most 4096, by id.",
+          "items": {
+            "$ref": "#/$defs/PlanWall"
+          },
+          "maxItems": 4096,
+          "type": "array"
+        }
+      },
+      "required": [
+        "cell_log2",
+        "walls",
+        "rooms",
+        "openings",
+        "next_wall",
+        "next_room",
+        "next_opening"
+      ],
+      "type": "object"
+    },
+    "WallSide": {
+      "description": "A side of a wall, looking from its start to its end: `left` is where `left`'s room is.",
+      "enum": [
+        "left",
+        "right"
+      ],
+      "type": "string"
+    },
+    "Xform": {
+      "additionalProperties": false,
+      "description": "Where and how an instance is placed, canonically: a grid point, a rotation in 65536 per turn, a 16.16 fixed-point scale and a mirror. The symbol is mirrored across the vertical line through its anchor first, then scaled and rotated (clockwise, `y` down) about its anchor, and moved so its anchor is at the point.",
+      "properties": {
+        "flip": {
+          "type": "boolean"
+        },
+        "rotation": {
+          "format": "uint16",
+          "maximum": 65535,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "scale": {
+          "description": "1024 to 4194304; 65536 is the symbol's own size.",
+          "format": "uint32",
+          "maximum": 4194304,
+          "minimum": 1024,
+          "type": "integer"
+        },
+        "x": {
+          "description": "The symbol's anchor, in quanta, inside the map's limits.",
+          "format": "int64",
+          "maximum": 1073740800,
+          "minimum": -1073740800,
+          "type": "integer"
+        },
+        "y": {
+          "format": "int64",
+          "maximum": 1073740800,
+          "minimum": -1073740800,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "x",
+        "y",
+        "rotation",
+        "scale",
+        "flip"
+      ],
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "The two JSON entries of a map file, by their names in the archive.",
+  "properties": {
+    "document.json": {
+      "$ref": "#/$defs/Document",
+      "description": "The map."
+    },
+    "meta.json": {
+      "$ref": "#/$defs/Meta",
+      "description": "What the file is and which programs may read it."
+    }
+  },
+  "required": [
+    "meta.json",
+    "document.json"
+  ],
+  "title": "MapFile",
+  "type": "object"
+}

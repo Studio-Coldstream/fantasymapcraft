@@ -1,0 +1,241 @@
+[workspace]
+resolver = "3"
+# Library crates in `crates/`, lowest layer first in `xtask/src/layers.rs`, and the apps in `apps/`.
+members = ["apps/*", "crates/*", "pipelines/packtool", "xtask"]
+
+[workspace.package]
+version = "0.2.0-rc.2"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+# Where the project lives, and the only place that says so: the program, its packages and its links take it from here (docs/releasing.md).
+repository = "https://github.com/Studio-Coldstream/fantasymapcraft"
+# At least craft-libs' (1.95 at the pinned rev); craft-anything uses 1.97.
+rust-version = "1.97"
+publish = false
+
+[workspace.dependencies]
+craft-pdf = { git = "https://github.com/storytold/craft-libs", rev = "2d9d096e4fd54ced45385634639fbf407c917be1", default-features = false }
+# The program's own updates; without its `egui` feature, as ours is the window's part (`apps/fantasymapcraft/src/updates.rs`).
+craft-update = { git = "https://github.com/storytold/craft-libs", rev = "2d9d096e4fd54ced45385634639fbf407c917be1", default-features = false }
+# craft-libs: ONE rev for every crate, merged on craft-libs `main` (AGENTS.md rule 10; `cargo xtask pins` checks it).
+craft-xtask = { git = "https://github.com/storytold/craft-libs", rev = "2d9d096e4fd54ced45385634639fbf407c917be1" }
+# The GPU capability record (`DeviceCaps`) behind `gpu`'s `Caps` (L6 edge).
+craft-gpu = { git = "https://github.com/storytold/craft-libs", rev = "2d9d096e4fd54ced45385634639fbf407c917be1" }
+# Dev-dependency only: hostile-input sweeps (`hostile::hammer`).
+# The app's settings file (platform opens it, the engine's settings implement its trait).
+craft-settings = { git = "https://github.com/storytold/craft-libs", rev = "2d9d096e4fd54ced45385634639fbf407c917be1" }
+craft-testkit = { git = "https://github.com/storytold/craft-libs", rev = "2d9d096e4fd54ced45385634639fbf407c917be1" }
+# Test support only (`testkit::parity`): CIEDE2000 between two renders, for the wet/dry measurement.
+craft-render-parity = { git = "https://github.com/storytold/craft-libs", rev = "2d9d096e4fd54ced45385634639fbf407c917be1" }
+# The MCP protocol layer (JSON-RPC over stdio, lifecycle, tool schemas) behind `mcp`'s `Tools` (L8 edge).
+craft-mcp-server = { git = "https://github.com/storytold/craft-libs", rev = "2d9d096e4fd54ced45385634639fbf407c917be1" }
+# The token-checked loopback channel between an open editor and `mcp --connect` (L8 edge).
+craft-control = { git = "https://github.com/storytold/craft-libs", rev = "2d9d096e4fd54ced45385634639fbf407c917be1" }
+# English-keyed translation lookup behind `ui-egui`'s `i18n` (L8 edge).
+craft-i18n = { git = "https://github.com/storytold/craft-libs", rev = "2d9d096e4fd54ced45385634639fbf407c917be1" }
+# Key chords, the shortcut catalog and dispatch from egui key events, behind `ui-egui`'s `keys` (L8 edge).
+craft-keymap = { git = "https://github.com/storytold/craft-libs", rev = "2d9d096e4fd54ced45385634639fbf407c917be1", features = ["egui"] }
+# The suite's icon catalogue (`craft_ui::icons::SvgIconSet`) behind `ui-egui`'s `icons` (L8 edge, D148);
+# only its base dependencies, no optional feature.
+craft-ui = { git = "https://github.com/storytold/craft-libs", rev = "2d9d096e4fd54ced45385634639fbf407c917be1" }
+# Whether a Linux desktop is light or dark, which the window library does not know (the desktop app).
+craft-platform = { git = "https://github.com/storytold/craft-libs", rev = "2d9d096e4fd54ced45385634639fbf407c917be1", features = ["appearance", "egui"] }
+# Bidirectional text (UAX #9): embedding levels and visual runs, behind `text`'s line shaping (L4).
+craft-text = { git = "https://github.com/storytold/craft-libs", rev = "2d9d096e4fd54ced45385634639fbf407c917be1", default-features = false, features = ["bidi"] }
+# Stand-in faces until R4-FN1 (rule 25: font files live in craft-fonts): the Latin catalog and the
+# script faces are dev inputs for tests and packtool only. Hosts optionally embed four allowlisted
+# faces through platform/build.rs with CRAFT_FONTS_DIR; production crates never depend on craft-fonts.
+craft-fonts = { git = "https://github.com/storytold/craft-fonts", rev = "26a79230872f9b2acd3dd68500677e294350ab94", features = ["embed", "embed-latin"] }
+
+# internal: `fantasymapcraft-<name> = { path = "crates/<name>" }`, added with the first crate that depends
+# on it (Cargo warns about unused entries); the layer map is in xtask/src/layers.rs.
+fantasymapcraft-base = { path = "crates/base" }
+fantasymapcraft-battle = { path = "crates/battle" }
+fantasymapcraft-brush = { path = "crates/brush" }
+fantasymapcraft-brush-model = { path = "crates/brush-model" }
+fantasymapcraft-city = { path = "crates/city" }
+fantasymapcraft-derive = { path = "crates/derive" }
+fantasymapcraft-doc = { path = "crates/doc" }
+fantasymapcraft-engine = { path = "crates/engine" }
+fantasymapcraft-format = { path = "crates/format" }
+fantasymapcraft-geom = { path = "crates/geom" }
+fantasymapcraft-gpu = { path = "crates/gpu" }
+fantasymapcraft-journal = { path = "crates/journal" }
+fantasymapcraft-lines = { path = "crates/lines" }
+fantasymapcraft-marks = { path = "crates/marks" }
+fantasymapcraft-mcp = { path = "crates/mcp" }
+fantasymapcraft-pack = { path = "crates/pack" }
+fantasymapcraft-pack-build = { path = "crates/pack-build" }
+fantasymapcraft-paper = { path = "crates/paper" }
+fantasymapcraft-platform = { path = "crates/platform" }
+fantasymapcraft-region = { path = "crates/region" }
+fantasymapcraft-render = { path = "crates/render" }
+fantasymapcraft-scatter = { path = "crates/scatter" }
+fantasymapcraft-stroke = { path = "crates/stroke" }
+fantasymapcraft-testkit = { path = "crates/testkit" }
+fantasymapcraft-text = { path = "crates/text" }
+fantasymapcraft-tools = { path = "crates/tools" }
+fantasymapcraft-ui-egui = { path = "crates/ui-egui" }
+fantasymapcraft-worldgen = { path = "crates/worldgen" }
+
+# external
+# Directory handles and path resolution beneath them (platform): the automation roots' confinement
+# is checked at open time, relative to an open root, so a later swap cannot redirect it (§4.2).
+cap-std = "4.0"
+# CRC-32 of the entries of format 0's own minimal ZIP envelope (format).
+crc32fast = "1.4"
+# Deflate for the map file (`format::zip`); already in the graph under `png`.
+miniz_oxide = "0.9"
+# vello_cpu's SIMD layer, named only to force its scalar level in `render`, so the CPU reference
+# renders the same bytes on every target (its fused multiply-add differs by level).
+fearless_simd = { version = "1.2", default-features = false, features = ["force_support_fallback"] }
+# Calendar dates (pack ledgers' receipt dates), D35: a recorded departure from AGENTS.md rule 12's chrono.
+# No default features: civil dates only, no time zone database, no std.
+jiff = { version = "1.0", default-features = false }
+# Text shaping (text): OpenType features, clusters, marks and joining, in font units (integers), so
+# shaped advances agree on every target.
+harfrust = { version = "0.16.1", default-features = false, features = ["std"] }
+# Unhinted glyph outlines and font metrics in font units (text); the same font model harfrust reads.
+skrifa = { version = "0.50", default-features = false, features = ["std"] }
+# The Pencil looks' lettering face, Lex Gwyndor (packtool only, D257): fontations' subsetter, which
+# cuts LXGW WenKai Lite to its Latin letters keeping cmap, GSUB and GPOS for what it keeps, and
+# rewrites the name table. Same read-fonts as skrifa.
+skera = { version = "0.10", default-features = false }
+# Grapheme clusters (UAX #29), the unit a face is chosen for when falling back (text).
+unicode-segmentation = "1.13"
+# Polygon booleans on the integer grid (geom); integer API only, so results agree on every target.
+# Pinned exactly: geom's memory bound (`crates/geom/src/budget.rs`) mirrors this version's internals
+# (its input filter, its column layout and when it uses it, #271); a new version needs that bound
+# checked again.
+i_overlay = { version = "=9.2.0", default-features = false }
+# Pinned with it, for the same bound: the tree split's chunks (i_tree) and the sort buffers
+# (i_key_sort) whose sizes the bound counts; i_overlay itself asks only for ^0.20 and ^0.12.
+i_key_sort = { version = "=0.12.0", default-features = false }
+i_tree = { version = "=0.20.0", default-features = false }
+# Curves at geom's edge (adapters in and out); not used for stored geometry's arithmetic.
+kurbo = { version = "0.13", default-features = false, features = ["std"] }
+# The editor (ui-egui, the desktop app only): egui and eframe from the storytold fork (the patch
+# block below). eframe draws through wgpu, which the canvas compositor will share (§5.2); AccessKit
+# comes with its `accesskit` feature.
+egui = { version = "0.37", default-features = false, features = ["default_fonts"] }
+eframe = { version = "0.37", default-features = false, features = ["accesskit", "default_fonts", "glow", "wgpu", "wayland", "x11"] }
+# eframe's window, from the same fork, named for one feature of it (the desktop app only): what is copied reaches other programs, on Wayland through
+# the window's own connection (docs/dependency-audit.md).
+egui-winit = { version = "0.37", default-features = false, features = ["clipboard"] }
+# The editor's SVG icons rasterised by resvg (ui-egui), from the same fork. No default features (its
+# default is the `file://` loader's mime_guess2), no SVG text or raster images.
+egui_extras = { version = "0.37", default-features = false, features = ["svg"] }
+# The canvas's paint callback in egui's own wgpu pass (ui-egui, architecture §5.2), from the same fork.
+# No default features: eframe's `wgpu` feature turns them on in the desktop app; the editor needs
+# none of its own (no window, no surface, no backend).
+egui-wgpu = { version = "0.37", default-features = false }
+# Headless UI tests (ui-egui, dev only), from the same fork.
+egui_kittest = { version = "0.37" }
+# Native open and save dialogs (the desktop app only).
+rfd = { version = "0.17.2" }
+# What rfd says when a dialog cannot open, which its answer does not tell (the desktop app only).
+log = "0.4.35"
+# The canvas compositor (gpu): the wgpu eframe already resolves, so the host's device is shared
+# (architecture §5.2). Default features, as egui-wgpu takes them: no backend or crate joins the graph.
+wgpu = "30.0.2"
+# PNG export, streamed band by band (render); taken directly rather than through craft-image-codecs,
+# which is heavy for the wasm build (reuse audit, render row).
+png = "0.18"
+# The reference picture's bytes in the map's one JSON document (`doc`).
+base64 = { version = "0.22", default-features = false, features = ["std"] }
+# JPEG decoding for `render::picture`: hayro's reader, so in the graph already. Not craft-jpeg, which
+# at our rev reads many progressive photos wrongly (its AC refinement skips 17 zeros for a ZRL's 16).
+zune-core = "0.5"
+zune-jpeg = "0.5"
+# JSON Schema of the brush recipe types (brush-model), for pack authors and the MCP surface.
+schemars = { version = "1.2", default-features = false, features = ["derive", "std"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip", "raw_value"] }
+# Checks the signature of a release (the desktop app); https brings it in already.
+ring = "0.17"
+# The desktop app fetches packages by it: craft-update's own, with the same features.
+ureq = { version = "3.4", default-features = false, features = ["rustls-no-provider", "_ring", "gzip", "platform-verifier"] }
+# The desktop app unpacks a release that is a `.tar.gz`; craft-update brings both in already.
+flate2 = "1"
+tar = { version = "0.4", default-features = false }
+# Its tests.
+tempfile = "3"
+toml = "0.9"
+# The monotonic clock on wasm (platform's `SystemClock`), where `std::time::Instant` panics; already in
+# the graph through winit and egui.
+web-time = "1.1"
+# The CPU reference rasteriser (render): the u8 pipeline, single-threaded, without text or PNG.
+vello_cpu = { version = "0.4", default-features = false, features = ["std", "u8_pipeline"] }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+dbg_macro = "warn"
+todo = "warn"
+
+# As craft-anything: our own code keeps file and line for backtraces; dependencies carry no debug
+# information but are optimised. To step through variables, build with CARGO_PROFILE_DEV_DEBUG=2.
+[profile.dev.package."*"]
+opt-level = 2
+debug = false
+
+[profile.dev]
+opt-level = 1
+debug = "line-tables-only"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+
+# Optimised tests that keep debug assertions (#153): format 0 is for development builds only (§6.0),
+# so a `--release` build refuses it and the durability tests cannot run there; run them optimised
+# with `cargo test --profile release-checked`.
+[profile.release-checked]
+inherits = "release"
+debug-assertions = true
+overflow-checks = true
+lto = false
+codegen-units = 16
+incremental = true
+
+# The browser build (`apps/fantasymapcraft-web`): small and fast to load.
+[profile.web-release]
+inherits = "release"
+opt-level = "s"
+lto = "fat"
+codegen-units = 1
+debug = false
+# wasm-bindgen reads which instructions are used, and drops the names itself.
+strip = "debuginfo"
+panic = "abort"
+
+# Cargo applies patches only from the root: mirror craft-libs' git patches and its vendored
+# path patches as git entries at the same rev. `cargo xtask pins` checks both. A mirror unused
+# by this graph is inert and Cargo reports it.
+[patch.crates-io]
+krilla = { git = "https://github.com/storytold/craft-libs", rev = "2d9d096e4fd54ced45385634639fbf407c917be1" }
+hayro-interpret = { git = "https://github.com/storytold/craft-libs", rev = "2d9d096e4fd54ced45385634639fbf407c917be1" }
+hayro-syntax = { git = "https://github.com/storytold/craft-libs", rev = "2d9d096e4fd54ced45385634639fbf407c917be1" }
+hayro-jbig2 = { git = "https://github.com/storytold/craft-libs", rev = "2d9d096e4fd54ced45385634639fbf407c917be1" }
+hayro = { git = "https://github.com/storytold/craft-libs", rev = "2d9d096e4fd54ced45385634639fbf407c917be1" }
+hayro-cmap = { git = "https://github.com/storytold/craft-libs", rev = "2d9d096e4fd54ced45385634639fbf407c917be1" }
+hayro-postscript = { git = "https://github.com/storytold/craft-libs", rev = "2d9d096e4fd54ced45385634639fbf407c917be1" }
+linesweeper = { git = "https://github.com/storytold/craft-libs", rev = "2d9d096e4fd54ced45385634639fbf407c917be1" }
+vello_common = { git = "https://github.com/storytold/craft-libs", rev = "2d9d096e4fd54ced45385634639fbf407c917be1" }
+vello_cpu = { git = "https://github.com/storytold/craft-libs", rev = "2d9d096e4fd54ced45385634639fbf407c917be1" }
+ecolor = { git = "https://github.com/storytold/egui.git", rev = "6d518fc799681571963842f95b55a6b68431b15a" }
+emath = { git = "https://github.com/storytold/egui.git", rev = "6d518fc799681571963842f95b55a6b68431b15a" }
+epaint = { git = "https://github.com/storytold/egui.git", rev = "6d518fc799681571963842f95b55a6b68431b15a" }
+epaint_default_fonts = { git = "https://github.com/storytold/egui.git", rev = "6d518fc799681571963842f95b55a6b68431b15a" }
+egui = { git = "https://github.com/storytold/egui.git", rev = "6d518fc799681571963842f95b55a6b68431b15a" }
+egui-winit = { git = "https://github.com/storytold/egui.git", rev = "6d518fc799681571963842f95b55a6b68431b15a" }
+egui-wgpu = { git = "https://github.com/storytold/egui.git", rev = "6d518fc799681571963842f95b55a6b68431b15a" }
+egui_glow = { git = "https://github.com/storytold/egui.git", rev = "6d518fc799681571963842f95b55a6b68431b15a" }
+egui_extras = { git = "https://github.com/storytold/egui.git", rev = "6d518fc799681571963842f95b55a6b68431b15a" }
+egui_kittest = { git = "https://github.com/storytold/egui.git", rev = "6d518fc799681571963842f95b55a6b68431b15a" }
+egui_system_font_provider = { git = "https://github.com/storytold/egui.git", rev = "6d518fc799681571963842f95b55a6b68431b15a" }
+eframe = { git = "https://github.com/storytold/egui.git", rev = "6d518fc799681571963842f95b55a6b68431b15a" }
+egui_demo_lib = { git = "https://github.com/storytold/egui.git", rev = "6d518fc799681571963842f95b55a6b68431b15a" }
+egui_inspection = { git = "https://github.com/storytold/egui.git", rev = "6d518fc799681571963842f95b55a6b68431b15a" }
+winit = { git = "https://github.com/storytold/winit.git", rev = "a517b3846ee8457d84ee4975110bfda6797c44dc" }

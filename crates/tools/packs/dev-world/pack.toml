@@ -1,0 +1,10 @@
+# The development world symbols: placeholder shapes drawn by hand on the grid for this repository,
+# so the symbol commands have a pack to place from until the World Parchment pack exists (R5 plan
+# §3.5). Copied from nothing; recorded in ATTRIBUTION.md.
+format = 1
+id = "dev-world"
+version = 3
+name = "Development world symbols"
+licence = "CC0-1.0"
+modes = ["world"]
+area_slots = ["forest.tree", "terrain.hill", "terrain.mountain"]

@@ -1,0 +1,19 @@
+[package]
+name = "fantasymapcraft-worldgen"
+description = "FantasyMapCraft layer 4: the world generator's land and the coast synthesiser (outline to land), on canonical arithmetic"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+fantasymapcraft-base.workspace = true
+fantasymapcraft-geom.workspace = true
+
+[dev-dependencies]
+# Hostile-input sweeps (`hostile::hammer`).
+craft-testkit.workspace = true

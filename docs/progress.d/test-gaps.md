@@ -1,0 +1,6 @@
+# Tests where a fault could pass unseen: refused commands, locks, bad files, City undo, the short wait, town and dungeon on the canvas
+
+- `testkit`: the command hunt compares the map, the undo history and what is pending before and after every refused call. A second hunt lets every command that reads or writes files (told by the registry) at them: bad files, each to be done or refused as listed; parameters of its schema; and each disk fault or a lost power at steps of a good call, after which a file is as it was or whole, whole once it was said to be done, with nothing left beside it. `MemFs::disarm` takes back a fault that did not fire.
+- `tools`: what is locked by itself, by its layer or by its fill is as it was after every command, also where only some of what it is given is locked. Every edit of the registry must be done by some call of the sweep: eleven were always refused there, and so never tried.
+- `fantasymapcraft-cli`: every editing command that works on a City map changes a town, and is undone and redone to the same map.
+- `ui-egui`: the short wait of a save is counted by its slices, without a clock; a town and a dungeon are on the canvas, byte for byte, what one drawing of the whole is, also after an edit and its undo.

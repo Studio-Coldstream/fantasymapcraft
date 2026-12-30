@@ -1,0 +1,12 @@
+{
+  "format": "fantasymapcraft-conformance-case",
+  "version": 1,
+  "what": "a land stroke along a synthetic coast's shore where a coast stroke under later ones was reshaped: the water line drawn from the replayed stack",
+  "required_by": "P1b-O5b",
+  "stack": [
+    { "coast": { "centre": [600, 600], "radius": 300, "strokes": 8, "wobble": 12 } },
+    { "append": [ { "path": [[820, 520], [880, 620], [850, 740]], "ms": 700 } ] },
+    { "deep_edit": { "entry": 1, "edit": "reshape" } }
+  ],
+  "stroke": { "path": [[860, 420], [910, 560], [880, 700]], "ms": 900, "device": "mouse" }
+}

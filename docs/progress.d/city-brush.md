@@ -1,0 +1,7 @@
+# Trees are painted on City maps
+
+`ui-egui`: a City map's Ground has the Forests brush and the Scatter brush, as a Battle map's Trees has. They keep clear of streets, houses, walls and water; the tick on the bar is "Keep clear of streets and houses". What they place goes into Ground, so no house along a street makes way for a tree, whether the tick is on or off. The brush begins a few trees wide. Kinds of trees that no package draws for a kind of map (Branching, Slender, Pine) are left out of the brush picker and the search on City and Battle maps, as they were from the bar. The search finds the Scatter brush by "asset". They keep clear of a building set by hand in Ground and of a town wall's masonry as well.
+
+On every kind of map: a spray brush places nothing in a hidden layer and says why, where it placed symbols nobody saw; and the Scatter brush places the symbols of a package made by others, which it refused with "The preview listed symbols the editor cannot read."
+
+`tools`: `scatter.spray` alone (and its preview): `places`, which did nothing on a City map, keeps its symbols clear there of the buildings set by hand in `city.ground`; and told to keep off a layer with a town wall it keeps off the masonry near the stroke, not the towers and gates alone. Both are off when nothing is given, as before. `scatter.fill`, `scatter.update` and `scatter.rederive` are as they were, on a City map too, so no fill of a saved map changes. No change to the map file.

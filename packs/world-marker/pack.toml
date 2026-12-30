@@ -1,0 +1,11 @@
+format = 2
+id = "world-marker"
+version = 3
+name = "Marker"
+licence = "CC0-1.0"
+modes = ["world"]
+area_slots = ["terrain.hill", "terrain.marsh", "terrain.mountain", "terrain.plain", "terrain.range.left", "terrain.range.middle", "terrain.range.right", "tree.broadleaf", "tree.conifer"]
+
+# The four cities drawn before: maps that have them keep them.
+[kept_slots]
+"place.city" = "settlement.walled"

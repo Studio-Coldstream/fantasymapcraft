@@ -1,0 +1,24 @@
+id = "parchment"
+name = "Parchment"
+recipe_version = 1
+
+[params]
+age = 0.4
+edge_jaggedness = 0.3
+edge_wear = 0.2
+stains = 0.1
+foxing = 0.05
+burn = 0.0
+tint = 0.5
+grain = 0.3
+folds = { cols = 2, rows = 1 }
+
+[roll]
+turns = 0.8
+looseness = 0.3
+taper = -0.2
+skew = 0.1
+waviness = 0.4
+edges = { left = true, right = true }
+corner_curl = 0.5
+end_flare = [0.2, 0.6]

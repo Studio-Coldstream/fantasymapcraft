@@ -1,0 +1,3 @@
+# File errors can be translated: each kind says what happened in its own sentence
+
+#540. `IoRefusal` now implements `Explain`. Each `RefusalKind` has its own English sentence (the translation key), and the detail (the system's words and the file's path) is a literal, never translated. The engine's `ToolError::File` carries that message, so a file failure says what kind it is, for example "The disk or storage quota is full: …". The editor can translate that sentence; the CLI and MCP give it in English, as they give every message. `IoRefusal`'s `Display` stays the detail, for logs. Crates: `base`, `engine`. Test: `base/it::message::a_file_refusal_is_keyed_by_its_kind_with_its_detail_literal`; `BadSample` joins the list of errors that explain themselves.

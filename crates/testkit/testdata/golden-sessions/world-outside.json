@@ -1,0 +1,11 @@
+[
+  {"why": "What a map takes from a pack made by others: a kind only that pack has, by its slot, one drawing of it, a kind our packs have too, an area filled, its paper and its look; and the pack in its list, by the name it gives itself.", "tool": "map.new", "args": {"kind": "world", "seed": 47, "title": "Sands of another", "half_extent_mu": 256}},
+  {"tool": "land.fill_polygon", "args": {"rings": [[[-200, -120], [200, -120], [200, 120], [-200, 120]]]}},
+  {"tool": "symbol.place", "args": {"slot": "terrain.dune", "pack": "community.test-pack", "x": -60, "y": -60, "seed": 1, "more": [{"x": -20, "y": -70}, {"x": 20, "y": -60}]}},
+  {"tool": "symbol.place", "args": {"item": "terrain.dune.2", "pack": "community.test-pack", "x": 60, "y": -60}},
+  {"tool": "symbol.place", "args": {"slot": "terrain.hill", "pack": "community.test-pack", "x": 110, "y": -60, "seed": 1}},
+  {"tool": "symbol.place", "args": {"slot": "terrain.mountain", "x": -120, "y": -40, "seed": 2}},
+  {"tool": "scatter.fill", "args": {"polygon": [[[-150, 0], [150, 0], [150, 100], [-150, 100]]], "mix": [{"slot": "terrain.dune", "pack": "community.test-pack"}], "seed": 3}},
+  {"tool": "paper.set", "args": {"pack": "community.test-pack", "preset": "slate", "seed": 4}},
+  {"tool": "look.apply", "args": {"pack": "community.test-pack", "look": "chalk"}}
+]

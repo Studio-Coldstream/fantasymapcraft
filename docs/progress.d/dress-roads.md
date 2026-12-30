@@ -1,0 +1,6 @@
+# The dress pass lays roads between the settlements it places
+
+- `worldgen`: the dress pass (recipe `worldgen.dress` v3) joins the settlements with roads: a seeded least-cost search on its grid that keeps to the land (each step and the straight pieces between steps tested against the coast, so a strait narrower than a cell is not crossed) and goes round mountains, along valleys and rivers, trunk roads between the cities and towns (a spanning tree; with `Many` also near neighbours) and lanes to the villages, with shared stretches merged. The search is charged to a meter that can stop it. Roads cross rivers with no bridge or ford, which is counted and said. Everything else is recipe 2's.
+- `tools`: `world.dress` takes `roads` (`none`, `few`, `many`) and lays the network as `route.road` and `route.trail` lines with junctions where they meet, in the same undo step and record; its search is charged to the command's work. A road is drawn smooth only where its curve keeps to the land, else straight through its steps.
+- `ui-egui`: the Dress sheet has a Roads slider (none, few, many), reached by keyboard; the preview shows the roads before Enter.
+- Roadmap: R5.7 (already [x]) and R5.4's roads (already [x]) gain roads on the dress pass; no line is edited here.

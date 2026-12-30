@@ -1,0 +1,40 @@
+generator = "town.house"
+version = 1
+
+[params]
+annex = 0.35
+both = 0.0
+chimney = 0.6
+count = [3, 4]
+depth = [0.6, 0.9]
+lean = 0.015
+slot = "town.row"
+stagger = 0.08
+width = [0.5, 0.9]
+wing = 0.0
+
+[params.hand]
+hatch_angle = 0.0
+hatch_spacing = 150.0
+light = [-1.0, -1.0]
+step = 96.0
+stipple = 200.0
+taper = 0.03
+tolerance = 0.01
+variation = 0.15
+view = "top_down"
+wavelength = 2400.0
+weight = 110.0
+wobble = 8.0
+
+[params.placed]
+name = "row"
+size = [20480, 12288]
+
+[params.roof]
+eaves = 0.5
+hip = [0.5, 1.0]
+hipped = 0.6
+pitch = 0.9
+ridge = 0.7
+slate = 0.3

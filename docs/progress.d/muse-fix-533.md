@@ -1,0 +1,3 @@
+# ui-egui: hold selection transforms, moves and boxes while the hit index rebuilds (#533)
+
+ui-egui: turn/resize keys and move/box endpoints wait for the index, with one polite “Getting the selection ready…” announcement. Lassos while rebuilding are explicitly refused with a request to draw again. Replay preserves release modifiers and returns release messages. Escape is processed before replay; focus loss, changed selection/view/tool/shape mode and unsuccessful builds cancel held actions once, with a reason. Transform previews retain TurnScale rounding and completed changes are announced politely. R5 V5b2 / E3.1; no roadmap checkbox changes.

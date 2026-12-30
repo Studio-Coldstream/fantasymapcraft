@@ -1,0 +1,12 @@
+id = "names-city"
+name = "Plain letters"
+mode = "city"
+
+# For a look without a palette.
+[roles]
+ink = "#3b2f22"
+ground = "#f0e6d0"
+
+[print]
+ink = { grey = 20 }
+ground = { grey = 240 }

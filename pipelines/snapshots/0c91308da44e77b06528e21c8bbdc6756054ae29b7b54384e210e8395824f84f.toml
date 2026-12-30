@@ -1,0 +1,127 @@
+generator = "palette.srgb"
+version = 1
+
+[params]
+mode = "battle"
+
+[params.palette]
+id = "stone-and-timber"
+name = "Stone and Timber"
+
+[params.palette.print.accent]
+grey = 40
+
+[params.palette.print.door]
+grey = 26
+
+[params.palette.print.floor]
+grey = 200
+
+[params.palette.print.green]
+grey = 185
+pattern = "tufts"
+
+[params.palette.print.grid]
+grey = 120
+
+[params.palette.print.ink]
+grey = 26
+
+[params.palette.print.joint]
+grey = 150
+
+[params.palette.print.metal]
+grey = 70
+
+[params.palette.print.planks]
+grey = 170
+pattern = "planks"
+
+[params.palette.print.shadow]
+grey = 110
+
+[params.palette.print.stone]
+grey = 160
+
+[params.palette.print.surround]
+grey = 60
+
+[params.palette.print.wall]
+grey = 26
+
+[params.palette.print.wall_cap]
+grey = 240
+
+[params.palette.print.water]
+grey = 140
+pattern = "water-lines"
+
+[params.palette.print.water_edge]
+grey = 80
+
+[params.palette.print.wood]
+grey = 130
+
+[params.palette.roles.accent]
+oklab = [0.3308, 0.0848, 0.049]
+
+[params.palette.roles.door]
+described = "#2b2724"
+oklab = [0.276, 0.0041, 0.0069]
+
+[params.palette.roles.floor]
+described = "#a69e90"
+oklab = [0.7021, 0.0032, 0.0218]
+
+[params.palette.roles.green]
+oklab = [0.6046, -0.0348, 0.0604]
+
+[params.palette.roles.grid]
+alpha = 0.22
+described = "#000000"
+oklab = [0.0, 0.0, 0.0]
+
+[params.palette.roles.ink]
+described = "#1d1a17"
+oklab = [0.2201, 0.0028, 0.0069]
+
+[params.palette.roles.joint]
+described = "#7d756a"
+oklab = [0.5663, 0.0047, 0.0187]
+
+[params.palette.roles.metal]
+oklab = [0.4387, -0.0051, -0.01]
+
+[params.palette.roles.planks]
+described = "#9a7350"
+oklab = [0.616, 0.0315, 0.0615]
+
+[params.palette.roles.shadow]
+alpha = 0.35
+oklab = [0.16, 0.006, 0.012]
+
+[params.palette.roles.stone]
+oklab = [0.622, 0.0022, 0.0176]
+
+[params.palette.roles.surround]
+described = "#47423c"
+oklab = [0.3821, 0.0036, 0.0115]
+
+[params.palette.roles.wall]
+described = "#2b2724"
+oklab = [0.276, 0.0041, 0.0069]
+
+[params.palette.roles.wall_cap]
+described = "#d9d2c4"
+oklab = [0.8655, 0.0019, 0.0204]
+
+[params.palette.roles.water]
+described = "#4f7f8c"
+oklab = [0.5672, -0.0446, -0.0334]
+
+[params.palette.roles.water_edge]
+described = "#2f5560"
+oklab = [0.4259, -0.0367, -0.0292]
+
+[params.palette.roles.wood]
+oklab = [0.52, 0.045, 0.062]

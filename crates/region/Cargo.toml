@@ -1,0 +1,25 @@
+[package]
+name = "fantasymapcraft-region"
+description = "FantasyMapCraft rank 44: the region target (stack, speculative outline, rough edge, tail) and its consequences (water line)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+fantasymapcraft-base.workspace = true
+# The body and the chain a land stroke applies (rank 44 → 40).
+fantasymapcraft-brush.workspace = true
+fantasymapcraft-brush-model.workspace = true
+fantasymapcraft-geom.workspace = true
+# The seeded noise of the rough edge (rank 44 → 42).
+fantasymapcraft-marks.workspace = true
+
+[dev-dependencies]
+# Hostile-input sweeps (`hostile::hammer`) and the shared region test vectors (JSON).
+craft-testkit.workspace = true
+serde_json.workspace = true

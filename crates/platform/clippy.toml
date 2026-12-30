@@ -1,0 +1,14 @@
+# Clippy reads only the nearest clippy.toml: this file repeats every entry of the root one.
+# `platform` is the crate that implements I/O, so it does not carry the I/O bans the other library
+# crates do (architecture §1.1). `cargo xtask layers` checks this.
+
+allow-unwrap-in-tests = true
+allow-expect-in-tests = true
+allow-panic-in-tests = true
+allow-indexing-slicing-in-tests = true
+
+disallowed-types = [
+    # root
+    { path = "std::sync::Mutex", reason = "use fantasymapcraft_platform::sync::Mutex, which times out instead of hanging" },
+    { path = "std::sync::MutexGuard", reason = "use fantasymapcraft_platform::sync::MutexGuard" },
+]

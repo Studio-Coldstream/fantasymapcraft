@@ -1,0 +1,6 @@
+# P1b O5b: the engine side of deep edits (R3.9)
+
+- `engine`: `stroke::edit_entry`, a land entry below the top deleted or replaced by `region`'s exact ordered replay, through the job meter (progress, Cancel, work charged before it is done); the session's prefix checkpoints per land object, fed by commits and deep edits, applied at commit, counted by address and evicted before looks; looks derived over a change's areas kept apart and a restyled owner's coast; M0's deep-edit harness on `edit_entry`, and `undo_memory`'s session (g) for §5's deep-edit figures. E5's deep-edit part and E6's engine side (tests through a hook until T3's commands).
+- `region`: the edge derivation, its invalidation and the water line's over a list of areas (`derive_in`, `Detailed::changed_in`, `ConsequenceSet::next_in`); `ribbon_entry_body`, `Checkpoints::len`/`hold`, `changed_areas`, `ReplayWork` segments and vertices. E4 for derived outputs after deep edits.
+- `testkit`: the conformance deep-edit hook; E13's `coast-deep-edit` and `water-line-deep-edit` cases.
+- Roadmap: R3.9 stays `[~]` (no flip); with O5a, P1b-O5 is done but for T3's commands. No golden, format, semantic hash or `ALGORITHM_VERSION` change.

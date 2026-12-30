@@ -1,0 +1,40 @@
+generator = "town.cathedral"
+version = 1
+
+[params]
+aisle = [0.35, 0.6]
+apse = 0.5
+arms = [0.4, 0.85]
+choir = [0.25, 0.5]
+lean = 0.01
+length = [2.2, 3.4]
+slot = "town.cathedral"
+spire = 0.35
+west = 0.6
+width = [0.75, 0.95]
+
+[params.hand]
+hatch_angle = 0.0
+hatch_spacing = 150.0
+light = [-1.0, -1.0]
+step = 96.0
+stipple = 200.0
+taper = 0.03
+tolerance = 0.01
+variation = 0.15
+view = "top_down"
+wavelength = 2400.0
+weight = 110.0
+wobble = 8.0
+
+[params.placed]
+name = "cathedral"
+size = [40960, 24576]
+
+[params.roof]
+eaves = 0.5
+hip = [0.5, 1.0]
+hipped = 0.6
+pitch = 0.9
+ridge = 0.7
+slate = 0.3

@@ -1,0 +1,22 @@
+# The development world symbols' own colours, chosen by hand for this repository (R5 SC3): what
+# their parts are painted with when the map's look has no palette, as the development looks do.
+# Copied from nothing; recorded in ATTRIBUTION.md.
+id = "development"
+name = "Development symbols"
+mode = "world"
+
+[roles]
+ground = "#e2d3ad"
+shade = "#a98f63"
+forest = "#6f8a4e"
+forest_shade = "#4d6638"
+settlement = "#b5563f"
+ink = "#2e261c"
+
+[print]
+ground = { grey = 255 }
+shade = { grey = 190 }
+forest = { grey = 215 }
+forest_shade = { grey = 150 }
+settlement = { grey = 200 }
+ink = { grey = 20 }

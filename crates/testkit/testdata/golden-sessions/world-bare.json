@@ -1,0 +1,7 @@
+[
+  {"why": "A map that names no look for anything, as maps from development may, and has changes of its own.", "tool": "map.new", "args": {"kind": "world", "seed": 22, "title": "Without a look"}},
+  {"tool": "land.fill_polygon", "args": {"rings": [[[-700, -500], [300, -640], [760, -80], [420, 560], [-520, 480]]]}},
+  {"tool": "label.add", "args": {"text": "Nameless", "style": "names.region", "anchor": {"point": [0, 0]}}},
+  {"set": "/map_look", "to": {"overrides": {"outlines": [{"style": "names.region", "colour": [240, 230, 200, 255]}]}}},
+  {"set": "/meta/grid", "to": {"log2": 16}}
+]

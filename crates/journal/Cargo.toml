@@ -1,0 +1,18 @@
+[package]
+name = "fantasymapcraft-journal"
+description = "FantasyMapCraft layer 1: a generic crash-safe log of checksummed records, with group commit and checkpoint publication"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+fantasymapcraft-base.workspace = true
+
+[dev-dependencies]
+craft-testkit.workspace = true
+fantasymapcraft-testkit.workspace = true

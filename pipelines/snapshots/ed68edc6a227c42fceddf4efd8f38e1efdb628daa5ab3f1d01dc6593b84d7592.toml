@@ -1,0 +1,38 @@
+generator = "pencil.compass"
+version = 1
+
+[params]
+long = [0.29, 0.36]
+ring = [0.45, 0.9]
+short = [0.45, 0.7]
+slot = "compass.rose"
+width = [0.09, 0.22]
+
+[params.hand]
+hatch_angle = 0.03
+hatch_spacing = 380.0
+light = [-1.0, -1.0]
+step = 112.0
+stipple = 400.0
+taper = 0.35
+tolerance = 0.02
+variation = 0.55
+view = "oblique"
+wavelength = 2000.0
+weight = 280.0
+wobble = 40.0
+
+[params.placed]
+base_y = 9216
+footprint = 8192
+name = "compass"
+size = [16384, 17408]
+
+[params.touch]
+bands = [4, 6]
+offset = [0.7, 1.5]
+overshoot = [1.0, 3.0]
+press = 1.9
+reach = [0.6, 0.85]
+restate = 0.7
+span = [0.35, 0.7]

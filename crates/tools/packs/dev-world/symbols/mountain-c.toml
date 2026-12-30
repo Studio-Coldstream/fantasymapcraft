@@ -1,0 +1,21 @@
+# A broad peak leaning left, in the same box as mountain-a.
+id = "mountain-c"
+mode = "world"
+slot = "terrain.mountain"
+variant_group = "mountains"
+weight = 1
+view = "oblique"
+size = [16384, 16384]
+anchor = [8192, 15360]
+default_size = 6144
+footprint = { outer = [[1024, 14336], [1024, 16384], [15360, 16384], [15360, 14336]] }
+
+[[parts]]
+role = "ground"
+kind = "fill"
+fill = [{ outer = [[1024, 15360], [15360, 15360], [10240, 4096], [6144, 2048]] }]
+
+[[parts]]
+role = "ink"
+kind = "ink"
+line = { points = [[1024, 15360], [6144, 2048], [10240, 4096], [15360, 15360]] }

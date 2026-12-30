@@ -1,0 +1,34 @@
+generator = "ink.settlement"
+version = 1
+
+[params]
+house = [1700.0, 2300.0]
+houses = [4, 6]
+rows = 2
+slot = "settlement.village"
+spire = [0.42, 0.55]
+spires = [0, 1]
+spread = [0.6, 0.75]
+towers = [2, 2]
+wall = 0.0
+walls = "paper"
+
+[params.hand]
+hatch_angle = 0.02
+hatch_spacing = 420.0
+light = [-1.0, -1.0]
+step = 128.0
+stipple = 448.0
+taper = 0.3
+tolerance = 0.02
+variation = 0.35
+view = "oblique"
+wavelength = 3072.0
+weight = 300.0
+wobble = 64.0
+
+[params.placed]
+base_y = 6400
+footprint = 256
+name = "village"
+size = [12288, 6656]

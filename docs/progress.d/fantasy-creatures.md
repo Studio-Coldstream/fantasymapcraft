@@ -1,0 +1,4 @@
+# Creatures of legend to set on the land: candidates for Parchment and Pencil
+
+- `packtool`: `ink.vale` and `pencil.vale` draw a dragon, a centaur with a lance, a stone golem, a warg, a cyclops, a watcher (the wheel whose rims are full of eyes, of Ezekiel's vision) and a mimic, four poses each, in the slots `ornament.creature.*` of both theme files. Our own drawings, from old legends. They are about as large as the sea monsters, the dragon and the golem larger; nothing is painted of the ground they stand on. Candidates only: no pack changes until the owner has seen the sheets.
+- The older drawings and their digests are unchanged. The `vale_map` example has a fifth map, `creatures`: one in each kind of country, on bare land, on grass and in the Print palette, and every pose at half its size on land, grass and sand.

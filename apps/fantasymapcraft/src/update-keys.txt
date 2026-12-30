@@ -1,0 +1,8 @@
+# The public keys a release may be signed with (D353, docs/releasing.md "Signing a release"): an Ed25519 key a line, as 64 hexadecimal digits,
+# as `packaging/sign.sh public-key` prints it, with a comment on each: whose it is, since which version, where its private half is kept.
+#
+# A program installs only what one of its keys signs, so a new key has to be here one version before the first release signed with it.
+# Without any, the program finds newer versions and shows their page, and installs nothing.
+
+caa5e8f6b78214dee600bc3032cfda49648b717ab004195b8256de28a3714e82 # signs releases and the list of packages; made by the owner on 29 December 2026, who alone keeps its private half; known since the version after 0.1.5
+d778e48c756b07abec67acd8c95bbc062264c2557e7bb0ba64dcdde159159b3e # the spare, used for nothing until the first is lost or stolen; made and kept the same way, apart from the first; known since the same version

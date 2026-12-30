@@ -1,0 +1,73 @@
+[package]
+name = "fantasymapcraft-platform"
+description = "FantasyMapCraft layer 1: native and web implementations of file authorities, clock and parallelism; locks; durable file primitives"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+# The `Clock` trait `SystemClock` implements on every target, and the vocabulary of the native modules.
+craft-settings.workspace = true
+fantasymapcraft-base.workspace = true
+# The notices, packed by build.rs (`about`); in the graph through `format`.
+miniz_oxide.workspace = true
+
+[build-dependencies]
+miniz_oxide.workspace = true
+# The translations (`i18n/<locale>.json`), read by build.rs.
+serde_json.workspace = true
+
+# The browser's monotonic clock behind `SystemClock` (`std::time::Instant` panics on wasm32).
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+js-sys = "0.3"
+wasm-bindgen = "0.2"
+wasm-bindgen-futures = "0.4"
+web-sys = { version = "0.3", features = [
+    "Crypto",
+    "DomException",
+    "IdbDatabase",
+    "IdbFactory",
+    "IdbKeyRange",
+    "IdbObjectStore",
+    "IdbOpenDbRequest",
+    "IdbRequest",
+    "IdbTransaction",
+    "IdbTransactionMode",
+    "Navigator",
+    "Storage",
+    "Window",
+] }
+web-time.workspace = true
+
+[target.'cfg(any(unix, windows))'.dependencies]
+# How far the clock on the wall is from UTC, by the system's own time zone.
+jiff = { workspace = true, features = ["tz-system", "tzdb-zoneinfo"] }
+# The automation roots: files opened beneath an open root directory, never by path (§4.2).
+cap-std.workspace = true
+# The app's settings file in the data folder.
+craft-settings.workspace = true
+
+# Directory identity (`fstat`) and the ancestor walk through handles (`openat(fd, "..")`) that keep
+# automation roots apart from the app's folders, and where an opened root is on macOS
+# (`F_GETPATH`). Already in the graph through cap-std.
+[target.'cfg(unix)'.dependencies]
+rustix = { version = "1.1", default-features = false, features = ["std", "fs", "process"] }
+
+# Where an opened root is (`GetFinalPathNameByHandleW`), directory identity
+# (`GetFileInformationByHandle`) and a folder's handle reopened for its sync (`ReOpenFile`). Already
+# in the graph through cap-std.
+[target.'cfg(windows)'.dependencies]
+# Windows has no time zone database that `jiff` reads.
+jiff = { workspace = true, features = ["tzdb-bundle-always"] }
+winx = "0.36"
+# The rename that does not replace, on drives without hard links (`MoveFileExW`, which the standard library calls only to replace).
+tempfile = { version = "3.27", default-features = false }
+
+[dev-dependencies]
+fantasymapcraft-testkit.workspace = true

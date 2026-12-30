@@ -1,0 +1,42 @@
+generator = "pencil.vale"
+version = 1
+
+[params]
+slot = "ornament.land.elk"
+
+[params.hand]
+hatch_angle = 0.03
+hatch_spacing = 380.0
+light = [-1.0, -1.0]
+step = 112.0
+stipple = 400.0
+taper = 0.35
+tolerance = 0.02
+variation = 0.55
+view = "oblique"
+wavelength = 2000.0
+weight = 280.0
+wobble = 40.0
+
+[params.placed]
+base_y = 16640
+footprint = 768
+name = "land-elk"
+size = [19456, 17408]
+
+[params.shape]
+count = [4, 4]
+extra = 0.0
+height = [0.94, 0.94]
+kind = "elk"
+size = [1024.0, 1024.0]
+width = [0.92, 0.92]
+
+[params.touch]
+bands = [4, 6]
+offset = [0.7, 1.5]
+overshoot = [1.0, 3.0]
+press = 1.9
+reach = [0.6, 0.85]
+restate = 0.7
+span = [0.35, 0.7]

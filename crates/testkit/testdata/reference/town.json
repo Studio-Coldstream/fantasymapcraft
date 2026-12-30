@@ -1,0 +1,17 @@
+[
+  {"why": "A small town, kept small so the replay on many workers stays quick.", "tool": "map.new", "args": {"kind": "city", "seed": 7, "title": "Ashby Cross"}},
+  {"why": "A canal north of the market, which the cross street bridges.", "tool": "surface.draw", "args": {"kind": "water", "outline": [[-420, 150], [420, 150], [420, 185], [-420, 185]]}},
+  {"tool": "route.draw", "as": "high", "args": {"class": "main_street", "curve": "straight", "steps": [[-320, 0], [0, 0], [320, 0]]}},
+  {"tool": "route.draw", "as": "cross", "args": {"class": "street", "curve": "straight", "steps": [[0, -300], [0, 0], [0, 260]]}},
+  {"tool": "route.draw", "as": "lane", "args": {"class": "alley", "curve": "straight", "steps": [[-220, -130], [0, -130], [220, -130]]}},
+  {"tool": "surface.draw", "args": {"kind": "square", "outline": [[-40, -30], [40, -30], [40, 30], [-40, 30]], "core": "city.ground"}},
+  {"why": "Houses along the high street, both sides.", "tool": "houses.row", "args": {"street": "$high/ids/object", "seed": 3}},
+  {"why": "South of it a quarter that fills itself: houses, buildings in the yards behind them, and trees.", "tool": "houses.quarter", "args": {"outline": [[-240, -260], [240, -260], [240, -40], [-240, -40]], "seed": 2, "backs": 0.6, "trees": 0.5}},
+  {"why": "A wall round the town, with a gate where each street crosses it.", "tool": "walls.draw", "args": {"steps": [[-280, -280], [280, -280], [280, 120], [-280, 120]], "closed": true}},
+  {"tool": "houses.landmarks", "args": {"seed": 1}},
+  {"why": "A pier into the canal, and the key that numbers the town's places.", "tool": "surface.pier", "args": {"steps": [[-160, 146], [-160, 172]], "head": 12}},
+  {"tool": "finish.place_key", "args": {"title": "Ashby Cross", "x": -700, "y": -340}},
+  {"why": "Street edits: the rows, the quarter, the gates and the bridge follow.", "tool": "route.edit", "args": {"id": "$lane/ids/object", "steps": [{"move": {"index": 1, "x": 0, "y": -118}}]}},
+  {"tool": "route.edit", "args": {"id": "$cross/ids/object", "steps": [{"move": {"index": 2, "x": 14, "y": 260}}]}},
+  {"tool": "houses.row", "args": {"street": "$high/ids/object", "side": "left", "density": 0.7, "seed": 4}}
+]

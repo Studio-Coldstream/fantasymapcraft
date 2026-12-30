@@ -1,0 +1,30 @@
+generator = "prop.altar"
+version = 1
+
+[params]
+candles = [1, 4]
+depth = [0.45, 0.7]
+height = [0.6, 1.0]
+kneeler = 0.35
+slot = "prop.altar"
+step = 0.4
+turn = 0.08
+width = [0.85, 1.4]
+
+[params.hand]
+hatch_angle = 0.02
+hatch_spacing = 115.0
+light = [-1.0, -1.0]
+step = 48.0
+stipple = 200.0
+taper = 0.04
+tolerance = 0.01
+variation = 0.2
+view = "top_down"
+wavelength = 1600.0
+weight = 130.0
+wobble = 14.0
+
+[params.placed]
+name = "altar"
+size = [16384, 16384]

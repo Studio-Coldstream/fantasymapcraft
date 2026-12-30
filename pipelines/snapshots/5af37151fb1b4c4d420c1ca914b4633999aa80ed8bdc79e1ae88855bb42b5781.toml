@@ -1,0 +1,31 @@
+generator = "ink.landmark"
+version = 1
+
+[params]
+annex = 0.4
+cap = 0.5
+height = [0.5, 0.72]
+kind = "tower"
+slot = "landmark.tower"
+walls = "paper"
+width = [0.45, 0.75]
+
+[params.hand]
+hatch_angle = 0.02
+hatch_spacing = 420.0
+light = [-1.0, -1.0]
+step = 128.0
+stipple = 448.0
+taper = 0.3
+tolerance = 0.02
+variation = 0.35
+view = "oblique"
+wavelength = 3072.0
+weight = 300.0
+wobble = 64.0
+
+[params.placed]
+base_y = 8704
+footprint = 384
+name = "tower"
+size = [4096, 9216]

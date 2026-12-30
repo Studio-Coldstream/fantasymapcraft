@@ -1,0 +1,17 @@
+[
+  {"why": "A map as it is made, with one look for all of it and no pack besides, as another program may write one.", "tool": "map.new", "args": {"kind": "world", "seed": 21, "title": "Unwritten"}},
+  {"tool": "map.set_distance", "args": {"unit": "km", "across": 400}},
+  {"tool": "land.fill_polygon", "args": {"rings": [[[-700, -500], [300, -640], [760, -80], [420, 560], [-520, 480]]]}},
+  {"tool": "paper.place_reference", "args": {"path": "sketch.png"}},
+  {"tool": "paper.adjust_reference", "args": {"visible": false, "locked": true}},
+  {"tool": "layer.add", "as": "away", "args": {"core": "world.land", "name": "Put away"}},
+  {"tool": "layer.set_visible", "args": {"layer": "$away/ids/layer", "on": false}},
+  {"why": "Hexes lying on a side, without numbers.", "tool": "finish.travel_grid", "args": {"shape": "hex_flat", "size": 120, "numbers": false, "opacity": 100}},
+  {"tool": "finish.frame", "args": {"style": "double", "corners": "ornament", "outside": "map"}},
+  {"tool": "finish.title", "args": {"border": "double"}},
+  {"set": "/map_look"},
+  {"set": "/look", "to": {"pack": "world-parchment", "id": "parchment"}},
+  {"why": "What is usual, written out.", "set": "/layers/1/nodes/0/opacity", "to": 100},
+  {"set": "/settings/clip_to_paper", "to": false},
+  {"set": "/settings/content_scale"}
+]

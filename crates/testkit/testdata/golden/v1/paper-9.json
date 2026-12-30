@@ -1,0 +1,26 @@
+{"meta.json": {"format":"fantasymapcraft.map","version":1,"app_version":"fantasymapcraft/0.2.0-rc.1","created":0,"modified":0,"map_id":"05f2f1821fd224a274e6a136b2f80d63","kind":"world","title":"A sheet of paper","packs":[{"id":"basics","version":1,"content_hash":[253,218,184,73,28,137,247,124,207,108,115,194,241,199,28,193,17,146,179,230,96,186,186,171,132,148,225,158,172,176,57,29]},{"id":"world-marker","version":3,"content_hash":[87,242,122,221,64,87,43,80,35,212,29,138,219,32,147,162,56,73,18,145,7,113,47,153,172,224,146,151,221,56,247,172]},{"id":"world-parchment","version":13,"content_hash":[107,156,254,134,217,25,68,119,61,176,91,254,142,110,155,156,31,34,115,188,110,157,164,164,193,80,103,252,67,223,193,39]},{"id":"world-pencil","version":14,"content_hash":[215,92,32,40,37,181,213,96,150,166,10,83,233,173,19,240,31,205,17,144,20,176,225,18,90,169,209,51,232,199,136,81]}],"seq_high_water":4,"id_floor":49163},
+"document.json": {
+"layers": [
+{"insert_into":1,"kind":"world.paper","locked":true,"nodes":[{"group":false,"id":1,"locked":false,"name":"Paper","visible":true}],"visible":true},
+{"insert_into":2,"kind":"world.land","locked":false,"nodes":[{"group":false,"id":2,"locked":false,"name":"Land","visible":true}],"visible":true},
+{"insert_into":3,"kind":"world.water","locked":false,"nodes":[{"group":false,"id":3,"locked":false,"name":"Water","visible":true}],"visible":true},
+{"insert_into":4,"kind":"world.terrain","locked":false,"nodes":[{"group":false,"id":4,"locked":false,"name":"Terrain","visible":true}],"visible":true},
+{"insert_into":5,"kind":"world.places","locked":false,"nodes":[{"group":false,"id":5,"locked":false,"name":"Places","visible":true}],"visible":true},
+{"insert_into":6,"kind":"world.realms","locked":false,"nodes":[{"group":false,"id":6,"locked":false,"name":"Realms","visible":true}],"visible":true},
+{"insert_into":7,"kind":"world.names","locked":false,"nodes":[{"group":false,"id":7,"locked":false,"name":"Names","visible":true}],"visible":true},
+{"insert_into":8,"kind":"world.finish","locked":false,"nodes":[{"group":false,"id":8,"locked":false,"name":"Finish","visible":true}],"visible":true}
+],
+"map_look": {"colours":{"id":"parchment","pack":"world-parchment"},"edges":{"id":"parchment","pack":"world-parchment"},"filled_from":["world-parchment","world-pencil","world-marker"],"lines":{"id":"parchment","pack":"world-parchment"},"paper_frame":{"id":"parchment","pack":"world-parchment"},"symbols":{"id":"parchment","pack":"world-parchment"},"text":{"id":"parchment","pack":"world-parchment"}},
+"meta": {"extent":[-1048576,-1048576,1048576,1048576],"id":"05f2f1821fd224a274e6a136b2f80d63","kind":"world","limits":{"max_extent_mu":1000000},"min_feature_mu":0.5,"seed":23,"title":"A sheet of paper"},
+"objects": [
+{"content":{"locked":false,"name":"Land","payload":{"painted":{"kind":"region","painted":{"entries":[{"polygon":{"body":[{"outer":[[-409600,-307200],[-327680,337920],[368640,286720],[307200,-348160]]}],"brush":{"id":"land.fill","version":1},"id":16372759458944280508,"mode":"add","seed":10701954057420639737}}],"outline":{"region":[{"outer":[[-409600,-307200],[-327680,337920],[368640,286720],[307200,-348160]]}],"spans":[[{"from":[-409600,-307200],"owner":{"entry":16372759458944280508},"segment":0,"t":[0.0,1.0]},{"from":[-327680,337920],"owner":{"entry":16372759458944280508},"segment":1,"t":[0.0,1.0]},{"from":[368640,286720],"owner":{"entry":16372759458944280508},"segment":2,"t":[0.0,1.0]},{"from":[307200,-348160],"owner":{"entry":16372759458944280508},"segment":3,"t":[0.0,1.0]}]]}}}}},"id":32778,"layer":2}
+],
+"packs": [
+{"content_hash":[253,218,184,73,28,137,247,124,207,108,115,194,241,199,28,193,17,146,179,230,96,186,186,171,132,148,225,158,172,176,57,29],"id":"basics","version":1},
+{"content_hash":[87,242,122,221,64,87,43,80,35,212,29,138,219,32,147,162,56,73,18,145,7,113,47,153,172,224,146,151,221,56,247,172],"id":"world-marker","version":3},
+{"content_hash":[107,156,254,134,217,25,68,119,61,176,91,254,142,110,155,156,31,34,115,188,110,157,164,164,193,80,103,252,67,223,193,39],"id":"world-parchment","version":13},
+{"content_hash":[215,92,32,40,37,181,213,96,150,166,10,83,233,173,19,240,31,205,17,144,20,176,225,18,90,169,209,51,232,199,136,81],"id":"world-pencil","version":14}
+],
+"paper": {"id":16393,"params":{"age":0.8,"burn":0.5,"edge_jaggedness":0.6,"edge_wear":0.6,"folds":{"cols":2,"rows":1},"foxing":0.6,"grain":0.7,"stains":0.6,"tint":0.4},"preset":{"id":"aged","pack":"basics"},"recipe_version":9,"seed":5},
+"settings": {"clip_to_paper":true,"content_scale":16.0,"symbol_scale":28.0}
+}}

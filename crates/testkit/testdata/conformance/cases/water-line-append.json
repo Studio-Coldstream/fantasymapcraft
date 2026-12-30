@@ -1,0 +1,11 @@
+{
+  "format": "fantasymapcraft-conformance-case",
+  "version": 1,
+  "what": "land strokes appended to the top shore of a synthetic coast within one 64-map-unit index cell area; the water line is checked for seams, spontaneous changes and settled equality",
+  "required_by": "P1b-O3 (E13)",
+  "stack": [
+    {"coast": {"centre": [600, 600], "radius": 300, "strokes": 8, "wobble": 12}},
+    {"append": [{"path": [[600, 295], [606, 293], [612, 294]], "ms": 600}]}
+  ],
+  "stroke": {"path": [[600, 294], [606, 288], [612, 290]], "ms": 900, "device": "mouse"}
+}

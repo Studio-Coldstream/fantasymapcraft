@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <!-- FantasyMapCraft map icon "scale-bar": our own drawing on a 24-unit grid; MIT OR Apache-2.0 -->
+  <rect x="2.5" y="9" width="19" height="6" rx=".5"/>
+  <path d="M7.25 9v6M12 9v6M16.75 9v6"/>
+  <path d="M2.5 9h4.75v6H2.5zM12 9h4.75v6H12z" fill="currentColor" stroke="none"/>
+</svg>

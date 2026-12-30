@@ -1,0 +1,19 @@
+theme = "parchment"
+id = "parchment"
+name = "Parchment"
+mode = "world"
+paper = "parchment"
+palette = "parchment"
+
+[styles."world.land"]
+fill = "#d8c49a"
+ink = "#3b2f22"
+brush = "land.fill"
+
+[styles."world.water"]
+fill = "#9fb8b0c0"
+
+# Inked, three ripples (05-themes' World default; HP-02): ripples on a smoothed copy of the coast.
+[styles."world.land".coast]
+smoothing = 0.5
+ripples = { count = 3, first = 3.0, spacing = 3.0, growth = 1.2, fade = 0.5, pen = { width = 0.3, swell = 0.4, wobble = 0.3, breaks = 0.0 } }

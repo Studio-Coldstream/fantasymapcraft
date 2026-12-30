@@ -1,0 +1,10 @@
+[
+  {"why": "A Battle map as the first programs made it: its symbols not sized in its cells, and its rocks without height.", "tool": "map.new", "args": {"kind": "battle", "seed": 41, "title": "An old cellar", "cells": [16, 12]}},
+  {"tool": "battle.room", "as": "room", "args": {"corners": [[-384, -256], [0, -256], [0, 128], [-384, 128]], "floor": "grass"}},
+  {"tool": "symbol.place", "args": {"slot": "prop.pillar", "x": -192, "y": -64, "seed": 1}},
+  {"tool": "surface.draw", "args": {"kind": "rock", "outline": [[96, -320], [416, -320], [416, -64], [96, -64]]}},
+  {"tool": "surface.draw", "args": {"kind": "water", "outline": [[64, -160], [448, -160], [448, -96], [64, -96]]}},
+  {"tool": "scatter.fill", "args": {"polygon": [[[64, 64], [444, 64], [444, 344], [64, 344]]], "mix": [{"slot": "prop.rubble"}], "density": 0.3, "seed": 3}},
+  {"set": "/settings/cell_sized", "to": false},
+  {"set": "/settings/raised_rocks", "to": false}
+]

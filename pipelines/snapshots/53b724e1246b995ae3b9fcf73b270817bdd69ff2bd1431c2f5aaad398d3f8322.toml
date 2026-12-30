@@ -1,0 +1,90 @@
+generator = "palette.srgb"
+version = 1
+
+[params]
+mode = "city"
+
+[params.palette]
+id = "market-town"
+name = "Market Town"
+
+[params.palette.print.green]
+grey = 235
+pattern = "stipple"
+
+[params.palette.print.ground]
+grey = 218
+
+[params.palette.print.ink]
+grey = 26
+
+[params.palette.print.landmark]
+grey = 210
+
+[params.palette.print.quay]
+grey = 190
+pattern = "joints"
+
+[params.palette.print.roof_slate]
+grey = 90
+pattern = "hatch-dense"
+
+[params.palette.print.roof_tile]
+grey = 120
+pattern = "hatch-sparse"
+
+[params.palette.print.shade]
+grey = 60
+
+[params.palette.print.street]
+grey = 255
+
+[params.palette.print.water]
+grey = 255
+pattern = "water-lines"
+
+[params.palette.print.window]
+grey = 60
+
+[params.palette.roles.green]
+described = "#a1ae78"
+oklab = [0.727, -0.0369, 0.0656]
+
+[params.palette.roles.ground]
+described = "#e6dcc4"
+oklab = [0.8961, 0.0011, 0.0338]
+
+[params.palette.roles.ink]
+described = "#2e2a26"
+oklab = [0.2879, 0.0036, 0.0085]
+
+[params.palette.roles.landmark]
+described = "#d7b98a"
+oklab = [0.8004, 0.014, 0.0696]
+
+[params.palette.roles.quay]
+described = "#b8ad98"
+oklab = [0.7921, 0.0031, 0.0325]
+
+[params.palette.roles.roof_slate]
+described = "#64707a"
+oklab = [0.5386, -0.0096, -0.0191]
+
+[params.palette.roles.roof_tile]
+described = "#b4583e"
+oklab = [0.5676, 0.1012, 0.0753]
+
+[params.palette.roles.shade]
+described = "#3a2f2a"
+oklab = [0.3157, 0.0128, 0.0132]
+
+[params.palette.roles.street]
+described = "#f6f0e2"
+oklab = [0.956, 0.0009, 0.0196]
+
+[params.palette.roles.water]
+described = "#7fa3b1"
+oklab = [0.6936, -0.0321, -0.0307]
+
+[params.palette.roles.window]
+oklab = [0.4061, -0.0102, -0.0204]

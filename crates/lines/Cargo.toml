@@ -1,0 +1,23 @@
+[package]
+name = "fantasymapcraft-lines"
+description = "FantasyMapCraft layer 4: river centrelines that meander along a polyline, width profiles and outlines; route casings, fills and dashes by arc length"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+fantasymapcraft-base.workspace = true
+fantasymapcraft-geom.workspace = true
+
+[dev-dependencies]
+# Hostile-input sweeps (`hostile::hammer`).
+craft-testkit.workspace = true
+
+[[test]]
+name = "it"
+path = "tests/it/main.rs"

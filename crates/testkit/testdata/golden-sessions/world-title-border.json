@@ -1,0 +1,37 @@
+[
+  {
+    "why": "A title border made by another package, with its built-in plain fallback.",
+    "tool": "map.new",
+    "args": {
+      "kind": "world",
+      "seed": 52,
+      "title": "Woven Marches",
+      "half_extent_mu": 256
+    }
+  },
+  {
+    "tool": "look.apply",
+    "args": {
+      "pack": "world-parchment",
+      "look": "parchment"
+    }
+  },
+  {
+    "tool": "finish.borders",
+    "args": {}
+  },
+  {
+    "tool": "finish.title",
+    "args": {
+      "text": "Woven Marches",
+      "subtitle": "In the west",
+      "x": 0,
+      "y": -100,
+      "size": 2,
+      "drawn_as": {
+        "pack": "community.test-pack",
+        "id": "woven"
+      }
+    }
+  }
+]

@@ -1,0 +1,56 @@
+[package]
+name = "fantasymapcraft-packtool"
+description = "FantasyMapCraft's pack pipeline tool (unshipped): code-drawn symbol generators, their candidates and review sheets"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+# The command line is the binary; the generators and sheets are a library target so the tests in
+# `tests/it` can drive them. Nothing depends on this package (a tool in xtask/src/layers.rs).
+[lib]
+name = "packtool"
+path = "src/lib.rs"
+
+[[bin]]
+name = "fantasymapcraft-packtool"
+path = "src/main.rs"
+
+[lints]
+workspace = true
+
+[dependencies]
+fantasymapcraft-base.workspace = true
+# Sheets are display lists (`Item::Path`), which `render` draws.
+fantasymapcraft-derive.workspace = true
+fantasymapcraft-geom.workspace = true
+# The `lines` sheet: rivers and routes as `lines` derives them.
+fantasymapcraft-lines.workspace = true
+fantasymapcraft-pack.workspace = true
+# What art and palettes are judged by, ours and those of a pack from outside alike.
+fantasymapcraft-pack-build.workspace = true
+fantasymapcraft-render.workspace = true
+# The `text` sheet: labels as `text` lays them out, in craft-fonts' stand-in faces (compiled in;
+# the tool is unshipped).
+craft-fonts.workspace = true
+fantasymapcraft-text.workspace = true
+# `font lex-gwyndor`: the Latin cut of LXGW WenKai Lite (D257), and reading it back (`skrifa::raw`
+# is the read-fonts skera takes).
+skera.workspace = true
+skrifa.workspace = true
+# Candidate symbols are written as `pack` reads them; parameter snapshots, receipts and ledgers are
+# TOML records.
+serde.workspace = true
+toml.workspace = true
+
+[dev-dependencies]
+# The `paper-sheet` and `scatter_sheet` examples: the weathered paper's preset sheet (a `doc` sheet drawn by
+# `paper`) and fills and sprays as `scatter` places them (R5 SC1).
+fantasymapcraft-doc.workspace = true
+fantasymapcraft-paper.workspace = true
+fantasymapcraft-scatter.workspace = true
+# The `worldgen-sheet` example: the world generator's and coast synthesiser's review sheet.
+fantasymapcraft-worldgen.workspace = true
+# The `town_sheet` example: rows of houses along streets as `city` places them, the streets' curves by `lines`.
+fantasymapcraft-city.workspace = true

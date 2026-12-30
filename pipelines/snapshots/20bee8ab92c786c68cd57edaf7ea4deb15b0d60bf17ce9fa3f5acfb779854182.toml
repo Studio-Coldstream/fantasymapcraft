@@ -1,0 +1,39 @@
+generator = "town.church"
+version = 1
+
+[params]
+arms = [0.35, 0.6]
+chancel = [0.25, 0.4]
+lean = 0.015
+length = [1.2, 1.9]
+slot = "town.church"
+spire = 0.35
+tower = [0.85, 1.1]
+transept = 0.5
+width = [0.55, 0.8]
+
+[params.hand]
+hatch_angle = 0.0
+hatch_spacing = 150.0
+light = [-1.0, -1.0]
+step = 96.0
+stipple = 200.0
+taper = 0.03
+tolerance = 0.01
+variation = 0.15
+view = "top_down"
+wavelength = 2400.0
+weight = 110.0
+wobble = 8.0
+
+[params.placed]
+name = "church"
+size = [20480, 16384]
+
+[params.roof]
+eaves = 0.5
+hip = [0.5, 1.0]
+hipped = 0.6
+pitch = 0.9
+ridge = 0.7
+slate = 0.3

@@ -1,0 +1,49 @@
+# A probe of the conformance harness (P1-G4), not a development brush: the look check's Dry
+# variant (apps/fantasymapcraft-cli/examples/look_check.rs, our own work): 32 lattice cells across,
+# a weaker tooth, no run-dry, levels at 0.25 and 0.45. `cargo xtask conformance --probe
+# crates/testkit/testdata/conformance/probes/dry-variant.toml` measures it beside the development pack's Dry.
+format = 1
+id = "dry-variant"
+version = 1
+name = "Dry, variant (look check)"
+kind = "mark"
+compose = "layer"
+
+[hand.mouse]
+speed_to_pressure = { points = [[0.0, 1.0], [0.3, 0.7], [1.0, 0.45]] }
+taper_in = { px = 24.0 }
+taper_out = { px = 24.0 }
+
+[[dynamics]]
+input = "pressure"
+output = "size"
+curve = { points = [[0.0, 0.5], [1.0, 1.0]] }
+
+[[dynamics]]
+input = "pressure"
+output = "load"
+curve = { points = [[0.0, 0.4], [1.0, 1.0]] }
+
+[body]
+nib = "round"
+size = { px = 14.0 }
+min_size_ratio = 0.4
+end_taper = { length = { px = 20.0 } }
+
+[[edge]]
+rough = { amp = { px = 0.5 }, scale = { px = 4.0 }, octaves = 2, style = "smooth" }
+
+[lattice]
+cells_across = 32
+
+[deposit]
+terms = [
+    { tooth = { strength = 0.2, scale = { px = 3.0 } } },
+    { bristles = { count = 12, wander = 0.3 } },
+]
+levels = [{ threshold = 0.25, tone = 0.35 }, { threshold = 0.45, tone = 0.7 }]
+
+[budget]
+max_vertices_per_mu = 65536
+max_cells = 262144
+max_instances = 0

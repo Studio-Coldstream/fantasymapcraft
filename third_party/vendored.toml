@@ -1,0 +1,215 @@
+# Code in this repository that is copied or adapted from another project, and the upstream notices
+# kept with it (AGENTS.md rule 24; craft-contrib standards/licences.md). Each notice file is the
+# upstream file unchanged, fetched at `rev`. `cargo xtask notices` writes these notices into NOTICE
+# and the files into the "Vendored and adapted code" table of ATTRIBUTION.md; `--check` fails when
+# either is out of date, a listed file is missing or unreadable, a source has no licence text, or
+# an adapted file's header doesn't name its origin (the project and the short rev). A data file
+# copied byte for byte with no header to name its origin in is marked `unchanged = true`.
+
+[[source]]
+project = "storytold/craft-anything"
+repository = "https://github.com/storytold/craft-anything"
+rev = "44c89badd69c76eca7fd79315263a9ae80b5770f"
+license = "MIT OR Apache-2.0"
+notices = [
+    "third_party/craft-anything/LICENSE-MIT",
+    "third_party/craft-anything/LICENSE-APACHE",
+    "third_party/craft-anything/NOTICE",
+]
+files = [
+    { path = "xtask/src/fmt.rs", upstream = "xtask/src/fmt.rs" },
+    { path = "xtask/src/secrets.rs", upstream = "xtask/src/secrets.rs" },
+    # The command spec shape (reuse audit, action 3); unchanged upstream up to e64d7cb.
+    { path = "crates/engine/src/tool.rs", upstream = "crates/engine/src/tool.rs" },
+    { path = "crates/engine/src/registry.rs", upstream = "crates/engine/src/registry.rs" },
+    # The editor's theme tokens and the tool-argument sheet (reuse audit, ui-egui row).
+    { path = "crates/ui-egui/src/theme.rs", upstream = "crates/ui-egui/src/theme.rs" },
+    { path = "crates/ui-egui/src/schema_form.rs", upstream = "crates/ui-egui/src/schema_form.rs" },
+    { path = "packaging/env.sh", upstream = "packaging/env.sh" },
+    { path = "packaging/linux/AppRun", upstream = "packaging/linux/AppRun" },
+]
+
+[[source]]
+project = "storytold/craft-libs"
+repository = "https://github.com/storytold/craft-libs"
+rev = "2d9d096e4fd54ced45385634639fbf407c917be1"
+license = "MIT OR Apache-2.0"
+notices = [
+    "third_party/craft-libs/LICENSE-MIT",
+    "third_party/craft-libs/LICENSE-APACHE",
+    "third_party/craft-libs/NOTICE",
+]
+files = [
+    { path = "crates/platform/src/fs.rs", upstream = "crates/atomic/src/lib.rs" },
+    # craft-svg's shortest number formatting (`shortest`); craft-svg itself stays out of core (C1).
+    { path = "crates/render/src/num.rs", upstream = "crates/svg/src/write.rs" },
+    # font-catalog's run shaping and outline pen (R5 plan §3.6, ADAPT into `text`); its catalog of
+    # installed fonts stays out of core (D28a).
+    { path = "crates/text/src/shape.rs", upstream = "crates/font-catalog/src/shape.rs" },
+    { path = "crates/text/src/outline.rs", upstream = "crates/font-catalog/src/outline.rs" },
+]
+
+[[source]]
+project = "BLAKE3-team/BLAKE3"
+repository = "https://github.com/BLAKE3-team/BLAKE3"
+rev = "657284b1fa4c4378aa7422b4450dcb5c2c9052fc"
+license = "CC0-1.0 OR Apache-2.0 OR Apache-2.0 WITH LLVM-exception"
+notices = [
+    "third_party/blake3/LICENSE_CC0",
+    "third_party/blake3/LICENSE_A2",
+    "third_party/blake3/LICENSE_A2LLVM",
+]
+files = [
+    { path = "crates/base/src/blake3.rs", upstream = "reference_impl/reference_impl.rs" },
+    # The published test vectors, byte for byte (read by crates/base/tests/it/blake3.rs, our own).
+    { path = "crates/base/tests/it/blake3/test_vectors.json", upstream = "test_vectors/test_vectors.json", unchanged = true },
+]
+
+[[source]]
+project = "storytold/vectorcraft"
+repository = "https://github.com/storytold/vectorcraft"
+rev = "1759064a3e723f8edf66e4e0fd60beb930a5bc86"
+license = "MIT OR Apache-2.0"
+notices = [
+    "third_party/vectorcraft/LICENSE-MIT",
+    "third_party/vectorcraft/LICENSE-APACHE",
+    "third_party/vectorcraft/NOTICE",
+]
+files = [
+    { path = "crates/geom/src/budget.rs", upstream = "crates/pathops/src/budget.rs" },
+    # Test cases only (not the harness): the polygon cases of both files.
+    { path = "crates/geom/tests/it/vectorcraft_cases.rs", upstream = "crates/pathops/tests/it/{ops,regressions}.rs" },
+    # Arc-length frames along a polyline, its line part (R5 SC1, the spray); unchanged upstream up to 5b0a96b.
+    { path = "crates/scatter/src/track.rs", upstream = "crates/brush/src/track.rs" },
+]
+
+# Text on a path with an error bound (R5 plan §3.6, 09b S11): arc length along a curve and laying
+# clusters out along it, made canonical and put on the grid. The notices are unchanged at this rev.
+[[source]]
+project = "storytold/vectorcraft"
+repository = "https://github.com/storytold/vectorcraft"
+rev = "9d050d2b0152a06d35c7c47b9d98df2b0d8b789f"
+license = "MIT OR Apache-2.0"
+notices = [
+    "third_party/vectorcraft/LICENSE-MIT",
+    "third_party/vectorcraft/LICENSE-APACHE",
+    "third_party/vectorcraft/NOTICE",
+]
+files = [
+    { path = "crates/text/src/curve.rs", upstream = "crates/geom/src/arc.rs" },
+    { path = "crates/text/src/layout.rs", upstream = "crates/text/src/layout/on_path.rs" },
+]
+
+[[source]]
+project = "storytold/photocraft"
+repository = "https://github.com/storytold/photocraft"
+rev = "0dfd74dd3366c01eb67ef71f794ea4de29d2c8a5"
+license = "MIT OR Apache-2.0"
+notices = [
+    "third_party/photocraft/LICENSE-MIT",
+    "third_party/photocraft/LICENSE-APACHE",
+    "third_party/photocraft/NOTICE",
+]
+files = [
+    # The feel rig's raster dab walker: `PathWalker`'s distance spacing (P1 plan §3.7, reuse D28).
+    { path = "apps/fantasymapcraft-feelrig/src/dabs.rs", upstream = "crates/paint/src/dynamics.rs" },
+]
+
+# The editor's generic icons (D148, research 10 §5): Lucide 1.84.0's SVGs byte for byte, only the glyphs
+# the editor shows, named in `crates/ui-egui/src/icons.rs` by our ids. The notice is the upstream
+# LICENSE unchanged: ISC, and MIT for the icons derived from Feather, which it lists (some of these by
+# their older names: `trash-2`, `more-horizontal`). `trash` is the file of the deprecated alias `trash-2`.
+[[source]]
+project = "lucide-icons/lucide"
+repository = "https://github.com/lucide-icons/lucide"
+rev = "44bfe3f3ba0ec3667e1d282aa639e9f1c9bfb975"
+license = "ISC AND MIT"
+notices = ["third_party/lucide/LICENSE"]
+files = [
+    { path = "crates/ui-egui/assets/icons/lucide/chevron-left.svg", upstream = "icons/chevron-left.svg", unchanged = true },
+    { path = "crates/ui-egui/assets/icons/lucide/chevron-right.svg", upstream = "icons/chevron-right.svg", unchanged = true },
+    { path = "crates/ui-egui/assets/icons/lucide/clipboard-paste.svg", upstream = "icons/clipboard-paste.svg", unchanged = true },
+    { path = "crates/ui-egui/assets/icons/lucide/copy.svg", upstream = "icons/copy.svg", unchanged = true },
+    { path = "crates/ui-egui/assets/icons/lucide/crosshair.svg", upstream = "icons/crosshair.svg", unchanged = true },
+    { path = "crates/ui-egui/assets/icons/lucide/ellipsis.svg", upstream = "icons/ellipsis.svg", unchanged = true },
+    { path = "crates/ui-egui/assets/icons/lucide/lasso.svg", upstream = "icons/lasso.svg", unchanged = true },
+    { path = "crates/ui-egui/assets/icons/lucide/lasso-select.svg", upstream = "icons/lasso-select.svg", unchanged = true },
+    { path = "crates/ui-egui/assets/icons/lucide/mouse-pointer-2.svg", upstream = "icons/mouse-pointer-2.svg", unchanged = true },
+    { path = "crates/ui-egui/assets/icons/lucide/pencil.svg", upstream = "icons/pencil.svg", unchanged = true },
+    { path = "crates/ui-egui/assets/icons/lucide/sliders-horizontal.svg", upstream = "icons/sliders-horizontal.svg", unchanged = true },
+    { path = "crates/ui-egui/assets/icons/lucide/square-dashed-mouse-pointer.svg", upstream = "icons/square-dashed-mouse-pointer.svg", unchanged = true },
+    { path = "crates/ui-egui/assets/icons/lucide/stamp.svg", upstream = "icons/stamp.svg", unchanged = true },
+    { path = "crates/ui-egui/assets/icons/lucide/trash.svg", upstream = "icons/trash.svg", unchanged = true },
+    { path = "crates/ui-egui/assets/icons/lucide/x.svg", upstream = "icons/x.svg", unchanged = true },
+]
+
+# Optional host font integration and the four unmodified OFL stand-ins only.
+[[source]]
+project = "storytold/craft-fonts"
+repository = "https://github.com/storytold/craft-fonts"
+rev = "26a79230872f9b2acd3dd68500677e294350ab94"
+license = "(MIT OR Apache-2.0) AND OFL-1.1"
+notices = [
+    "third_party/crates/craft-fonts-0.1.0/LICENSE-MIT",
+    "third_party/crates/craft-fonts-0.1.0/LICENSE-APACHE",
+    "third_party/crates/craft-fonts-0.1.0/OFL-source-serif-4.txt",
+    "third_party/crates/craft-fonts-0.1.0/OFL-noto-sans-hebrew.txt",
+    "third_party/crates/craft-fonts-0.1.0/OFL-noto-sans-arabic.txt",
+    "third_party/crates/craft-fonts-0.1.0/OFL-noto-sans-devanagari.txt",
+]
+files = [
+    { path = "crates/platform/build.rs", upstream = "docs/integration.md" },
+    { path = "crates/engine/src/fonts.rs", upstream = "fonts/latin-manifest.txt" },
+]
+
+[[source]]
+project = "storytold/vectorcraft"
+repository = "https://github.com/storytold/vectorcraft"
+rev = "6b3a6b8788ebcb420d69449199cbdf323888d27e"
+license = "MIT OR Apache-2.0"
+notices = ["third_party/vectorcraft-pdf/LICENSE-MIT", "third_party/vectorcraft-pdf/LICENSE-APACHE", "third_party/vectorcraft-pdf/NOTICE"]
+files = [
+    { path = "crates/render/src/pdf.rs", upstream = "crates/pdf/src/export/writer.rs" },
+    { path = "crates/render/src/pdf.rs", upstream = "crates/pdf/src/export/paint.rs" },
+    { path = "crates/render/src/pdf.rs", upstream = "crates/pdf/src/export/nodes.rs" },
+]
+
+# Lex Gwyndor (D257), the Pencil looks' lettering face: LXGW WenKai Lite Regular v1.530 (the
+# release tag's commit), cut to its Latin letters and renamed by packtool's `font lex-gwyndor`
+# (`pipelines/packtool/src/font.rs`). Its notice is the upstream OFL.txt, unchanged, shipped beside it.
+[[source]]
+project = "lxgw/LxgwWenKai-Lite"
+repository = "https://github.com/lxgw/LxgwWenKai-Lite"
+rev = "b712c83d98acf977bacfb7fb010207802808bda9"
+license = "OFL-1.1"
+notices = ["crates/platform/fonts/lex-gwyndor/OFL.txt"]
+files = [
+    { path = "crates/platform/fonts/lex-gwyndor/LexGwyndor-Regular.ttf", upstream = "fonts/TTF/LXGWWenKaiLite-Regular.ttf", changed = "cut to its Latin letters and punctuation and renamed Lex Gwyndor (D257) by `fantasymapcraft-packtool font lex-gwyndor`" },
+]
+
+# Barlow Condensed Bold (D264), Stone and Timber's room numbers: Barlow v1.422 (the release tag's
+# commit), cut to its Latin letters by packtool's `font barlow-condensed` (`pipelines/packtool/src/font.rs`).
+# Its name is kept: Barlow reserves no font name. Its notice is the upstream OFL.txt at that commit, unchanged.
+[[source]]
+project = "jpt/barlow"
+repository = "https://github.com/jpt/barlow"
+rev = "697600fcece1685b0ba409eb82868546def9a84e"
+license = "OFL-1.1"
+notices = ["crates/platform/fonts/barlow-condensed/OFL.txt"]
+files = [
+    { path = "crates/platform/fonts/barlow-condensed/BarlowCondensed-Bold.ttf", upstream = "fonts/ttf/BarlowCondensed-Bold.ttf", changed = "cut to its Latin letters and punctuation (D264) by `fantasymapcraft-packtool font barlow-condensed`; its name kept" },
+]
+
+# Lex Tirador Sans (D264, named by the owner in D268), Stone and Timber's notes: Fira Sans Regular
+# v4.301 (bBox Type's repository, which tags no releases: the commit pinned), cut to its Latin letters
+# and renamed by packtool's `font battle-notes`, since Fira Sans reserves the name "Fira". Its notice
+# is the upstream OFL.txt at that commit, its line ends made LF and its text unchanged.
+[[source]]
+project = "bBoxType/FiraSans"
+repository = "https://github.com/bBoxType/FiraSans"
+rev = "f54eeb3124c63fe9b5bcd36d09d1cd46788cd15e"
+license = "OFL-1.1"
+notices = ["crates/platform/fonts/battle-notes/OFL.txt"]
+files = [
+    { path = "crates/platform/fonts/battle-notes/Regular.ttf", upstream = "Fira_Sans_4_3/Fonts/Fira_Sans_TTF_4301/Normal/Roman/FiraSans-Regular.ttf", changed = "cut to its Latin letters and punctuation and renamed Lex Tirador Sans (D264, D268) by `fantasymapcraft-packtool font battle-notes`; its trademark record dropped" },
+]

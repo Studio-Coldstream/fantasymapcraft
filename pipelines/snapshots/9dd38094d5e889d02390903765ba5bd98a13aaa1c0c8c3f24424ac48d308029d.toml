@@ -1,0 +1,36 @@
+generator = "town.rotunda"
+version = 1
+
+[params]
+porch = 0.5
+radius = [0.8, 1.1]
+ring = [0.25, 0.4]
+ringed = 0.4
+sided = 0.4
+slot = "town.rotunda"
+
+[params.hand]
+hatch_angle = 0.0
+hatch_spacing = 150.0
+light = [-1.0, -1.0]
+step = 96.0
+stipple = 200.0
+taper = 0.03
+tolerance = 0.01
+variation = 0.15
+view = "top_down"
+wavelength = 2400.0
+weight = 110.0
+wobble = 8.0
+
+[params.placed]
+name = "rotunda"
+size = [20480, 20480]
+
+[params.roof]
+eaves = 0.5
+hip = [0.5, 1.0]
+hipped = 0.6
+pitch = 0.9
+ridge = 0.7
+slate = 0.3

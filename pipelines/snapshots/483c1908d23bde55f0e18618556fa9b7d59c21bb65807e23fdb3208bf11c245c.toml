@@ -1,0 +1,42 @@
+generator = "ink.range"
+version = 1
+
+[params]
+aspect = [0.95, 1.5]
+depth = 0.016
+height = [8500.0, 11000.0]
+high = [0.65, 0.92]
+lean = 0.25
+low = [0.5, 0.62]
+overlap = [0.25, 0.5]
+piece = "left"
+slot = "terrain.range.left"
+
+[params.face]
+bulge = [0.0, 0.12]
+hatch = [0.1, 0.24]
+jag = 0.07
+knee = [0.4, 0.65]
+spur = [0.15, 0.45]
+twin = 0.2
+
+[params.hand]
+hatch_angle = 0.02
+hatch_spacing = 420.0
+light = [-1.0, -1.0]
+step = 128.0
+stipple = 448.0
+taper = 0.3
+tolerance = 0.02
+variation = 0.35
+view = "oblique"
+wavelength = 3072.0
+weight = 300.0
+wobble = 64.0
+
+[params.placed]
+base_y = 13312
+footprint = 512
+group = "range"
+name = "range-left"
+size = [28672, 14336]

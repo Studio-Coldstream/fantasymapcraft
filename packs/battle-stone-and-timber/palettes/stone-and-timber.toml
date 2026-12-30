@@ -1,0 +1,84 @@
+id = "stone-and-timber"
+name = "Stone and Timber"
+mode = "battle"
+
+[roles]
+forest = "#465f2e"
+forest_shade = "#283a1c"
+ink = "#1d1a17"
+water = "#4f7f8c"
+green = "#7c8858"
+surround = "#47423c"
+floor = "#a69e90"
+joint = "#7d756a"
+planks = "#a37c59"
+wall = "#2b2724"
+wall_cap = "#d9d2c4"
+water_edge = "#2f5560"
+door = "#2b2724"
+metal = "#4d5358"
+stone = "#8c867b"
+accent = "#5e1c14"
+grid = "#00000038"
+wood = "#8b5c3d"
+shadow = "#110c0759"
+
+[print.forest]
+grey = 95
+
+[print.forest_shade]
+grey = 52
+
+[print.ink]
+grey = 26
+
+[print.water]
+grey = 140
+pattern = "water-lines"
+
+[print.green]
+grey = 185
+pattern = "tufts"
+
+[print.surround]
+grey = 60
+
+[print.floor]
+grey = 200
+
+[print.joint]
+grey = 150
+
+[print.planks]
+grey = 170
+pattern = "planks"
+
+[print.wall]
+grey = 26
+
+[print.wall_cap]
+grey = 240
+
+[print.water_edge]
+grey = 80
+
+[print.door]
+grey = 26
+
+[print.metal]
+grey = 70
+
+[print.stone]
+grey = 160
+
+[print.accent]
+grey = 40
+
+[print.grid]
+grey = 120
+
+[print.wood]
+grey = 130
+
+[print.shadow]
+grey = 110

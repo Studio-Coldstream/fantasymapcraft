@@ -1,0 +1,79 @@
+name: CI
+
+# Quality gates (`cargo xtask ci`), through the
+# suite's shared gate workflow in craft-common-actions. Linux runs the whole gate; Windows and macOS
+# run clippy and the tests, which hold what differs by platform (file durability, paths).
+# Manual only (owner decision D32, 2026-11-21): there are no paid Actions minutes, so the merge gate
+# runs locally (`cargo xtask ci`, cross-clippy, durability seeds). The owner has added temporary minutes;
+# the coordinator dispatches this workflow on a PR branch, sparingly, for what can't run locally
+# (Windows and macOS tests): `gh workflow run CI --ref <branch> -f linux=false`.
+on:
+  workflow_dispatch:
+    inputs:
+      linux:
+        description: "Run the Linux gate too (it also runs locally)"
+        type: boolean
+        default: false
+      platforms:
+        description: "JSON list of other runners for clippy and tests"
+        type: string
+        default: '["windows-latest","macos-latest"]'
+
+# The token is only used to check out the code: no job writes to the repository.
+permissions:
+  contents: read
+
+# A newer dispatch on the same branch cancels the older run.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # The shared gate doesn't check where git dependencies come from.
+  git-sources:
+    if: ${{ inputs.linux }}
+    # Tracks @main so suite-wide CI fixes reach every app without a PR in each repository.
+    uses: storytold/craft-common-actions/.github/workflows/git-sources.yml@main
+
+  gate:
+    if: ${{ inputs.linux }}
+    # Tracks @main so suite-wide CI fixes reach every app without a PR in each repository.
+    uses: storytold/craft-common-actions/.github/workflows/gate.yml@main
+    with:
+      os: '["ubuntu-24.04"]'
+      # The L0-L1 skeleton has no GUI dependencies yet; egui/winit packages come with the shell.
+      packages: ""
+      # wasm32 for `cargo xtask wasm` (layers L0-L6 must build for the web).
+      targets: wasm32-unknown-unknown
+      # No `tools`: the gate installs them with step-security/taiki-e-install-action, which needs a
+      # StepSecurity subscription in private repositories. The deny step of `cargo xtask ci` fails
+      # without cargo-deny, so setup-command installs the pinned release binary, checksum-verified.
+      tools: ""
+      setup-command: |
+        set -euo pipefail
+        v=0.22.0
+        sum=98c56e6a408bfa5c3c60744b6015aaa6aa08f743fdeb88386d06fca035bb1786
+        name=cargo-deny-$v-x86_64-unknown-linux-musl
+        tmp=$(mktemp -d)
+        curl -fsSL --retry 3 -o "$tmp/$name.tar.gz" \
+          "https://github.com/EmbarkStudios/cargo-deny/releases/download/$v/$name.tar.gz"
+        echo "$sum  $tmp/$name.tar.gz" | sha256sum -c -
+        tar -xzf "$tmp/$name.tar.gz" -C "$tmp"
+        install -m 0755 "$tmp/$name/cargo-deny" "${CARGO_HOME:-$HOME/.cargo}/bin/cargo-deny"
+        cargo deny --version
+      command: cargo xtask ci
+
+  # What differs by platform: the build, clippy and the tests (the durability primitives' real
+  # file-system behaviour above all). The policy checks are platform-independent and run on Linux.
+  platforms:
+    # Tracks @main so suite-wide CI fixes reach every app without a PR in each repository.
+    uses: storytold/craft-common-actions/.github/workflows/gate.yml@main
+    with:
+      os: ${{ inputs.platforms }}
+      packages: ""
+      targets: ""
+      # No `tools`: the gate's installer needs a StepSecurity subscription in private repositories.
+      tools: ""
+      command: |
+        cargo clippy --workspace --all-targets --locked -- -D warnings
+        cargo test --workspace --locked

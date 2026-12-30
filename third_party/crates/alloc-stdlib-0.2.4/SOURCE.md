@@ -1,0 +1,1 @@
+alloc-stdlib 0.2.4 is the alloc-stdlib/ subcrate of https://github.com/dropbox/rust-alloc-no-stdlib (as recorded by its published Cargo.toml.orig). Its package omits the repository licence. This is the unchanged root BSD-3-Clause LICENSE distributed by alloc-no-stdlib 2.0.4 from the same repository; copyright 2016 Dropbox, Inc.

@@ -1,0 +1,30 @@
+generator = "ink.wayside"
+version = 1
+
+[params]
+annex = 0.0
+height = [0.6, 0.8]
+kind = "bridge"
+slot = "landmark.bridge"
+walls = "paper"
+width = [0.8, 0.92]
+
+[params.hand]
+hatch_angle = 0.02
+hatch_spacing = 420.0
+light = [-1.0, -1.0]
+step = 128.0
+stipple = 448.0
+taper = 0.3
+tolerance = 0.02
+variation = 0.35
+view = "oblique"
+wavelength = 3072.0
+weight = 300.0
+wobble = 64.0
+
+[params.placed]
+base_y = 4224
+footprint = 320
+name = "bridge"
+size = [10240, 4608]

@@ -1,0 +1,25 @@
+[package]
+name = "fantasymapcraft-scatter"
+description = "FantasyMapCraft layer 4: cell-keyed seeded placement of symbols in an area and along a spine, and re-derivation that keeps slots, pins and tombstones"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+fantasymapcraft-base.workspace = true
+# Fill areas, instances and their overrides are `doc`'s types (DM1); scatter places what they store.
+fantasymapcraft-doc.workspace = true
+fantasymapcraft-geom.workspace = true
+
+[dev-dependencies]
+# Hostile-input sweeps (`hostile::hammer`).
+craft-testkit.workspace = true
+
+[[test]]
+name = "it"
+path = "tests/it/main.rs"

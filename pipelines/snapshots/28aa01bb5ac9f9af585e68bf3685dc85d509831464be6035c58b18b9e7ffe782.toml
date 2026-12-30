@@ -1,0 +1,33 @@
+generator = "ink.vale"
+version = 1
+
+[params]
+slot = "settlement.town.loose"
+
+[params.hand]
+hatch_angle = 0.02
+hatch_spacing = 420.0
+light = [-1.0, -1.0]
+step = 128.0
+stipple = 448.0
+taper = 0.3
+tolerance = 0.02
+variation = 0.35
+view = "oblique"
+wavelength = 3072.0
+weight = 300.0
+wobble = 64.0
+
+[params.placed]
+base_y = 10752
+footprint = 512
+name = "loose-town"
+size = [17408, 11264]
+
+[params.shape]
+count = [12, 20]
+extra = 0.75
+height = [0.84, 0.92]
+kind = "cottages"
+size = [1400.0, 1800.0]
+width = [0.84, 0.92]

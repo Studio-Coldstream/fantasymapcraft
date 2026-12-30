@@ -1,0 +1,65 @@
+#!/bin/sh
+# Adapted from storytold/craft-anything, packaging/linux/AppRun at 44c89badd69c76eca7fd79315263a9ae80b5770f
+# (MIT OR Apache-2.0): our names and file type, and a menu entry only when it is asked for.
+#
+# An AppImage registers a separate launcher only on request. The .deb's desktop ID is never written.
+set -eu
+APPDIR="$(dirname "$(readlink -f "$0")")"
+DESK_ID=studio.coldstream.fantasymapcraft
+fail() { echo "AppImage integration: $*" >&2; exit 1; }
+image_path() {
+  DATA="${XDG_DATA_HOME:-${HOME:?HOME is needed}/.local/share}"
+  ENTRY="$DATA/applications/$DESK_ID.AppImage.desktop"
+  [ -n "${APPIMAGE:-}" ] || fail 'run the AppImage itself to register it'
+  image="$(readlink -f "$APPIMAGE")"
+  cr="$(printf '\r')"
+  case "$image" in
+    *[\"\`\$\\%]* | *'
+'* | *"$cr"*) fail 'this file name cannot be registered safely' ;;
+  esac
+}
+case "${1:-}" in
+  --integrate)
+    image_path
+    [ -f "$image" ] || fail 'the AppImage file is missing'
+    mkdir -p "$DATA/applications"
+    # The entry of an AppImage that is still there is not replaced. One whose file is gone, moved or deleted, holds up nobody.
+    owner="$(sed -n 's/^X-FantasyMapCraft-AppImage=//p' "$ENTRY" 2>/dev/null || true)"
+    if [ -n "$owner" ] && [ ! -e "$owner" ]; then rm -f "$ENTRY"; fi
+    # A hard link publishes without clobbering.
+    tmp="$(mktemp "$DATA/applications/.fantasymapcraft.XXXXXX")"
+    trap 'rm -f "$tmp"' EXIT HUP INT TERM
+    cat >"$tmp" <<DESKTOP
+[Desktop Entry]
+Type=Application
+Name=FantasyMapCraft (AppImage)
+Exec="$image" %f
+Icon=applications-graphics
+Terminal=false
+Categories=Graphics;
+MimeType=application/vnd.coldstream.fantasymapcraft+zip;
+X-FantasyMapCraft-AppImage=$image
+DESKTOP
+    chmod 644 "$tmp"
+    ln "$tmp" "$ENTRY" 2>/dev/null || fail 'a launcher is already registered; unregister that AppImage first'
+    echo "Registered $ENTRY"
+    ;;
+  --unintegrate)
+    image_path
+    if [ -e "$ENTRY" ]; then
+      grep -qxF "X-FantasyMapCraft-AppImage=$image" "$ENTRY" || fail 'the launcher belongs to another AppImage'
+      rm "$ENTRY"
+    fi
+    echo "Removed registration for $image"
+    ;;
+  *)
+    case "${ARGV0:-}" in
+      *fantasymapcraft-cli) exec "$APPDIR/usr/bin/fantasymapcraft-cli" "$@" ;;
+    esac
+    if [ "${1:-}" = --cli ]; then shift; exec "$APPDIR/usr/bin/fantasymapcraft-cli" "$@"; fi
+    exec "$APPDIR/usr/bin/fantasymapcraft" "$@"
+    ;;
+esac
+if command -v update-desktop-database >/dev/null 2>&1; then
+  update-desktop-database "$DATA/applications" >/dev/null 2>&1 || true
+fi

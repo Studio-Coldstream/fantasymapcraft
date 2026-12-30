@@ -1,0 +1,45 @@
+[package]
+name = "fantasymapcraft"
+description = "FantasyMapCraft, the desktop app: the editor in a window, with file dialogs and recovery"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[features]
+# For trying an update against a copy of the releases on this computer (`FANTASYMAPCRAFT_UPDATE_MIRROR`); no package is built with it.
+local-mirror = ["craft-update/local-mirror"]
+
+[lints]
+workspace = true
+
+[dependencies]
+craft-platform.workspace = true
+craft-update.workspace = true
+egui.workspace = true
+eframe.workspace = true
+egui-winit.workspace = true
+fantasymapcraft-base.workspace = true
+fantasymapcraft-engine.workspace = true
+fantasymapcraft-mcp.workspace = true
+# What a list of packages and a package are.
+fantasymapcraft-pack.workspace = true
+fantasymapcraft-platform.workspace = true
+fantasymapcraft-tools.workspace = true
+fantasymapcraft-ui-egui.workspace = true
+log.workspace = true
+rfd.workspace = true
+ring.workspace = true
+serde_json.workspace = true
+# Packages from addresses that may not lead elsewhere, which craft-update always follows.
+ureq.workspace = true
+
+[target.'cfg(target_os = "linux")'.dependencies]
+flate2.workspace = true
+tar.workspace = true
+
+[dev-dependencies]
+craft-update = { workspace = true, features = ["local-mirror"] }
+fantasymapcraft-testkit.workspace = true
+tempfile.workspace = true

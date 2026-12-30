@@ -1,0 +1,21 @@
+[
+  {"why": "A town of terraces with an open wall and fields.", "tool": "map.new", "as": "map", "args": {"kind": "city", "seed": 51, "title": "Netherby"}},
+  {"tool": "map.set_ground", "args": {"cover": "grass"}},
+  {"tool": "route.draw", "as": "street", "args": {"class": "main_street", "curve": "smooth", "steps": [[-400, 0], [0, 30], [400, 0]]}},
+  {"tool": "houses.row", "args": {"street": "$street/ids/object", "between": [[-400, 0], [0, 30]], "side": "left", "terraced": true, "seed": 2}},
+  {"tool": "houses.quarter", "as": "quarter", "args": {"outline": [[-380, 60], [320, 60], [320, 300], [-380, 300]], "seed": 3, "backs": 0.4, "trees": 0.4, "roof": "#8a5a4a"}},
+  {"tool": "walls.draw", "args": {"steps": [[-440, -200], [0, -260], [440, -200], [460, 200]], "closed": false}},
+  {"tool": "surface.draw", "args": {"kind": "field", "outline": [[-900, -760], [-400, -760], [-400, -400], [-900, -400]], "holes": [[[-760, -660], [-600, -660], [-600, -520], [-760, -520]]]}},
+  {"tool": "surface.draw", "args": {"kind": "garden", "outline": [[-300, -560], [-60, -560], [-60, -400], [-300, -400]]}},
+  {"tool": "surface.draw", "args": {"kind": "quay", "outline": [[200, -700], [500, -700], [500, -620], [200, -620]]}},
+  {"tool": "surface.draw", "args": {"kind": "water", "outline": [[200, -900], [700, -900], [700, -700], [200, -700]]}},
+  {"why": "A wall through that water, with towers on its banks.", "tool": "walls.draw", "args": {"steps": [[60, -800], [840, -800]], "closed": false}},
+  {"tool": "surface.draw", "as": "market", "args": {"kind": "square", "outline": [[-40, -140], [60, -140], [60, -50], [-40, -50]], "name": "Corn Market"}},
+  {"tool": "houses.landmarks", "as": "marks", "args": {"seed": 3}},
+  {"tool": "finish.place_key", "as": "key", "args": {"x": 600, "y": -300, "order": ["$market/ids/object"]}},
+  {"tool": "finish.title", "args": {"text": "Netherby", "border": "plain", "weight": 0.03, "size": 1}},
+  {"set": "/meta/grid", "to": {"log2": 14, "units": {"amount": 2.5, "unit": "metres"}}},
+  {"set": "/content/payload/decoration/place_key/title", "of": "$key/ids/object"},
+  {"set": "/content/payload/quarter/style/terraced", "of": "$quarter/ids/object", "to": false},
+  {"set": "/settings/houses_lacking", "to": 12345}
+]

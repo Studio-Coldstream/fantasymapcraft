@@ -1,0 +1,35 @@
+generator = "prop.table"
+version = 1
+
+[params]
+bare = true
+chair = [0.15, 0.15]
+chairs = [0, 0]
+height = [0.7, 0.8]
+length = [2.6, 3.1]
+pairs = [0, 0]
+radius = [0.4, 0.55]
+round = 0.0
+slot = "prop.set-table-six"
+things = [1, 4]
+turn = 0.0
+usual = 0.0
+width = [0.75, 1.05]
+
+[params.hand]
+hatch_angle = 0.02
+hatch_spacing = 115.0
+light = [-1.0, -1.0]
+step = 48.0
+stipple = 200.0
+taper = 0.04
+tolerance = 0.01
+variation = 0.2
+view = "top_down"
+wavelength = 1600.0
+weight = 130.0
+wobble = 14.0
+
+[params.placed]
+name = "set-table-six"
+size = [20480, 20480]

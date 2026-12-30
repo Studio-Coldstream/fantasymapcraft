@@ -1,0 +1,9 @@
+# Large deep edits finish sharing within their reservation
+
+Fix #419 in `brush-model`, `region` and `engine`: re-share immutable outline chunks without flattening vertices or owner spans, charge sharing scratch and nodes before allocation, and include that phase in the command's reported peak. P1b deep-edit memory accounting advances; no roadmap checkbox changes.
+
+The hard-cap regression uses 4,003/8,003-vertex staircases with four/eight owner spans per edge. Before the fix, the first case aborted at a 5,400,000-byte reservation: a 1,283,072-byte `Outline::to_spans` allocation during final sharing after the fold returned (`region::edit_keyed`, formerly replay.rs:824). Temporary phase probes isolated it and were removed. The crash input also seeds the region hostile-cap sweep; sharing equivalence uses the existing ring-change corpus.
+
+The no-step deletion test now succeeds with no sharing room: it returns its already-held checkpoint, preserving content, from/steps, fresh-index equality and index-retention threshold relations.
+
+Review round 2: sharing charges actual canonical tree topology rather than a flat 40 extra nodes per ring. Engine reservation stays as on main, using `SHARE_PER_VERTEX`. If sharing does not fit, replay retries without its index, then keeps its valid folded outline without final sharing. Node accounting counts unshared allocations separately; changed-area comparison conservatively widens redraw, while equality, serialization and semantic hashes remain content-based. The retained index is included in `held` before either pre-sharing drop subtracts it. Allocator regressions cover 1,000 islands and a large ring under engine admission; the fold-only regression checks content equality, reduced sharing and refusal below the fold cap. No roadmap checkbox changes.

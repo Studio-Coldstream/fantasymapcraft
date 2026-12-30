@@ -1,0 +1,33 @@
+generator = "ink.settlement"
+version = 1
+
+[params]
+house = [1700.0, 2300.0]
+houses = [10, 14]
+rows = 3
+slot = "settlement.walled"
+spire = [0.42, 0.52]
+spires = [1, 2]
+spread = [0.7, 0.82]
+towers = [2, 4]
+wall = 1.0
+
+[params.hand]
+hatch_angle = 0.02
+hatch_spacing = 420.0
+light = [-1.0, -1.0]
+step = 128.0
+stipple = 448.0
+taper = 0.3
+tolerance = 0.02
+variation = 0.35
+view = "oblique"
+wavelength = 3072.0
+weight = 300.0
+wobble = 64.0
+
+[params.placed]
+base_y = 8448
+footprint = 256
+name = "walled"
+size = [22528, 8704]

@@ -1,0 +1,33 @@
+generator = "town.wall"
+version = 1
+
+[params]
+buttress = 0.35
+corner = 0.0
+kink = 0.025
+length = [2.6, 3.4]
+slot = "town.wall"
+stair = 0.3
+
+[params.hand]
+hatch_angle = 0.0
+hatch_spacing = 150.0
+light = [-1.0, -1.0]
+step = 96.0
+stipple = 200.0
+taper = 0.03
+tolerance = 0.01
+variation = 0.15
+view = "top_down"
+wavelength = 2400.0
+weight = 110.0
+wobble = 8.0
+
+[params.masonry]
+height = [0.7, 1.0]
+merlon = 0.22
+thickness = [0.16, 0.24]
+
+[params.placed]
+name = "wall"
+size = [20480, 12288]

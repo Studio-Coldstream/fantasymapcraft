@@ -1,0 +1,9 @@
+# The dress pass places settlements and names them, with the greater rivers, ranges, forests and seas
+
+- `worldgen`: the dress pass (recipe `worldgen.dress` v2) chooses settlements where people would live (open, flat land, by the sea or a river more often than not, apart by the width their symbols are drawn; a few cities, more towns, most villages) and gives names from a seeded generator of our own (`names`: syllable tables written for it, a `Language` parameter with one language so far, no name twice).
+- `tools`: `world.dress` takes `towns`, `names` and `language`; it places the settlements as symbols of the `settlement.*` slots in the Places layer and the names as labels in the Names layer (rivers' along their courses), arranges them as `label.arrange` does (D203), all in the same undo step and record.
+- `ui-egui`: the Dress sheet has a Towns slider and a Names box, reached by keyboard; the preview shows settlements and names before Enter, and the Places and Names layers say "proposed".
+- Roadmap: R5.7 (already [x]) gets what its line left, names on the dress pass, with towns; the line itself is not edited here.
+- `derive`: a layer's standing symbols (oblique ones: mountains, hills, trees, settlements) are drawn in painter's order, the one whose foot is lower over the other, across fills and hand-placed symbols; picking (`tools`) stacks them as drawn. The dressed worlds' hills no longer stand over the mountains below them.
+- `derive`: only symbols that are drawn take part in that order (not left out, tombstoned or in a hidden fill), so a symbol left out of a list orders the rest as deleting it would (review of #888).
+- `derive`: whether a symbol is painted is read once per symbol and palette and charged to the build by its points, so many placements of one detailed stippled symbol do not walk it again each time (review of #888).

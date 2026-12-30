@@ -1,0 +1,37 @@
+generator = "ink.hill"
+version = 1
+
+[params]
+aspect = [0.2, 0.38]
+hatch = [0.25, 0.5]
+lean = 0.5
+second = 0.4
+shoulder = [0.1, 0.8]
+slot = "terrain.hill"
+spur = [0.1, 0.4]
+twin = 0.6
+twin_lift = 0.08
+twin_offset = [0.2, 0.38]
+twin_size = [0.45, 0.7]
+width = [6500.0, 10500.0]
+
+[params.hand]
+hatch_angle = 0.02
+hatch_spacing = 420.0
+light = [-1.0, -1.0]
+step = 128.0
+stipple = 448.0
+taper = 0.3
+tolerance = 0.02
+variation = 0.35
+view = "oblique"
+wavelength = 3072.0
+weight = 300.0
+wobble = 64.0
+
+[params.placed]
+base_y = 8704
+footprint = 384
+group = "hills"
+name = "hill"
+size = [16384, 9216]

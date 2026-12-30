@@ -1,0 +1,3 @@
+# A map can say what its map units measure
+
+R5.6 (EX3, part 1 of 3): added optional `MapDistance` (`unit`, `per_mu`) on `MapSettings` in `fantasymapcraft-doc`, hashed additively under tag 5 so existing maps keep their bytes and hashes, with `fantasymapcraft-format` bundle/patch round-trip coverage and `map.set_distance` in `fantasymapcraft-tools` (set by `per_mu` or `across`, or `clear: true` alone, in one undo step). Updated `MapSettings` call sites in `fantasymapcraft-format`, `fantasymapcraft-engine`, `fantasymapcraft-derive`, `fantasymapcraft-tools` and `fantasymapcraft-ui-egui` for `Clone` instead of `Copy`.

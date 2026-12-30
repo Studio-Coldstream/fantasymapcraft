@@ -1,0 +1,40 @@
+generator = "pencil.hill"
+version = 1
+
+[params]
+aspect = [0.18, 0.42]
+lean = 0.3
+shoulder = 0.35
+slot = "terrain.hill"
+ticks = [2, 4]
+twin = 0.5
+width = [8000.0, 12000.0]
+
+[params.hand]
+hatch_angle = 0.03
+hatch_spacing = 380.0
+light = [-1.0, -1.0]
+step = 112.0
+stipple = 400.0
+taper = 0.35
+tolerance = 0.02
+variation = 0.55
+view = "oblique"
+wavelength = 2000.0
+weight = 280.0
+wobble = 40.0
+
+[params.placed]
+base_y = 7680
+footprint = 512
+name = "hill"
+size = [24576, 8192]
+
+[params.touch]
+bands = [4, 6]
+offset = [0.7, 1.5]
+overshoot = [1.0, 3.0]
+press = 1.9
+reach = [0.6, 0.85]
+restate = 0.7
+span = [0.35, 0.7]

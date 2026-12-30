@@ -1,0 +1,46 @@
+# Licence choices for crates whose licence expression has `OR` and not every identifier of it on our
+# list (decision D38; AGENTS.md "## Licences"). Each entry names one crate at one exact version, the
+# alternative we use it under, which must be one `OR` branch of the crate's real expression and wholly
+# on deny.toml's allow list, the files that ship for it, and a one-line reason. `files` lists every
+# file that ships for the crate: the chosen licences' texts and the package's NOTICE and COPYRIGHT
+# files, each as the package names it (e.g. "LICENSE-APACHE") with the SHA-256 of the reviewed text
+# (`sha256sum`, CRLF read as LF). An MIT choice also records `copyright`: the exact copyright lines of its
+# licence file, in order (at most 8 printable-ASCII lines of at most 200 characters, each starting
+# "Copyright"); its file must be an optional title ("MIT License", "The MIT License", "The MIT License
+# (MIT)"), exactly those lines, then exactly the canonical MIT terms. Adding or changing an entry means
+# reviewing the listed files and these lines: a copyright line can carry extra terms.
+#
+# `cargo xtask licences` passes such a crate only with its entry, and fails on an entry for a crate or
+# version not in the graph, a choice that isn't an alternative of the real expression, a choice with an
+# identifier off the list or without a canonical template (TEMPLATES in xtask/src/licences.rs; fail
+# closed), and an entry for an expression that needs none. A version bump needs a new entry, made after
+# reading the new version's expression and files. `cargo xtask notices` refuses whatever `licences`
+# refuses, and a file whose hash differs from the entry, a NOTICE or COPYRIGHT file the entry doesn't
+# list, and licence files that aren't exactly the canonical texts of the chosen licences (whitespace
+# aside) or don't cover all of them. It writes only the listed files into NOTICE and records the choice
+# in ATTRIBUTION.md. A choice never adds an identifier to the list.
+#
+# The first entry arrives with egui (the UI PR), whose epaint depends on self_cell (which publishes
+# LICENSE-APACHE and LICENSE-GPLv2, no NOTICE).
+
+[[choice]]
+crate = "self_cell"
+version = "1.3.0"
+licence = "Apache-2.0"
+files = [{ path = "LICENSE-APACHE", sha256 = "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4" }]
+reason = "Apache-2.0 OR GPL-2.0-only; Apache-2.0 is on our list, GPL-2.0-only never is"
+
+# Both only in the Windows program, through craft-update.
+[[choice]]
+crate = "constant_time_eq"
+version = "0.6.2"
+licence = "Apache-2.0"
+files = [{ path = "LICENSE-APACHE", sha256 = "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a" }]
+reason = "CC0-1.0 OR MIT-0 OR Apache-2.0; Apache-2.0 is on our list, MIT-0 is not"
+
+[[choice]]
+crate = "dunce"
+version = "1.0.5"
+licence = "CC0-1.0"
+files = [{ path = "LICENSE", sha256 = "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499" }]
+reason = "CC0-1.0 OR MIT-0 OR Apache-2.0; its one licence file is CC0-1.0's text, which is on our list"

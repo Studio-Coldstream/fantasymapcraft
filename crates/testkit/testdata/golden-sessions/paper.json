@@ -1,0 +1,6 @@
+[
+  {"why": "A worn sheet with everything a sheet can have, for each version of the recipe before the newest.", "tool": "map.new", "args": {"kind": "world", "seed": 23, "title": "A sheet of paper"}},
+  {"tool": "paper.set", "args": {"pack": "basics", "preset": "aged", "seed": 5}},
+  {"tool": "paper.adjust", "args": {"age": 0.8, "edge_jaggedness": 0.6, "edge_wear": 0.6, "stains": 0.6, "foxing": 0.6, "burn": 0.5, "tint": 0.4, "grain": 0.7, "fold_cols": 2, "fold_rows": 1}},
+  {"tool": "land.fill_polygon", "args": {"rings": [[[-400, -300], [300, -340], [360, 280], [-320, 330]]]}}
+]

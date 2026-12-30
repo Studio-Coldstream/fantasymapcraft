@@ -1,0 +1,14 @@
+# Root clippy configuration: apps, xtask and any crate without its own file use it.
+# Clippy reads only the NEAREST clippy.toml, so every `crates/<name>/clippy.toml` repeats every entry
+# below; `cargo xtask layers` checks that, and that the library crates also carry the I/O bans.
+
+allow-unwrap-in-tests = true
+allow-expect-in-tests = true
+allow-panic-in-tests = true
+allow-indexing-slicing-in-tests = true
+
+# Locks must be able to notice a deadlock and get out of it (architecture §7.3).
+disallowed-types = [
+    { path = "std::sync::Mutex", reason = "use fantasymapcraft_platform::sync::Mutex, which times out instead of hanging" },
+    { path = "std::sync::MutexGuard", reason = "use fantasymapcraft_platform::sync::MutexGuard" },
+]

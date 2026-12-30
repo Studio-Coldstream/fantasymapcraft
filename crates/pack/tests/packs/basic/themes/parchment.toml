@@ -1,0 +1,34 @@
+id = "parchment"
+name = "Parchment"
+modes = ["world"]
+
+[aliases]
+old-road = "road"
+older-road = "old-road"
+old-label = "sea-name"
+old-hill = "hill"
+
+[lines.road]
+brush = "land.fill"
+width = 1.0
+role = "ink"
+dash = [2.0, 1.0]
+stamp = "hill"
+
+[texts.sea-name]
+fonts = [{ family = "Fixture Family", version = "1", sha256 = [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0] }]
+size = 12.0
+case = "preserve"
+spacing = 0.0
+fill = "ink"
+halo = "paper"
+halo_width = 1.0
+
+[line_classes]
+road = "older-road"
+
+[label_classes]
+sea = "old-label"
+
+[slots."terrain.hill"]
+variants = ["hill"]

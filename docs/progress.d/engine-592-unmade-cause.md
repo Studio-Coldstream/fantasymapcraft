@@ -1,0 +1,3 @@
+# engine, ui-egui: an unmade final records its target's look, and the budgets program reports pauses and pen-down pins (#592)
+
+Diagnostics for #592, part of #328; nothing decided, committed or refused changes. engine: `UnmadeRecord` gains `look` (`LookAtTake`: handed, no object, missing, evicted, another revision, other brushes, smooth, another level of detail, refused (#609), other), the final's target's look as its take found it. ui-egui (the canvas budgets program only): the finals scenarios report the unmade finals by that look, each stroke's open-land pauses, its target's look at pen-down, and the pins after each pen-down frame (`--pen-down-pins off` leaves them unread). No roadmap item changed.

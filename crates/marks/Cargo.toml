@@ -1,0 +1,32 @@
+[package]
+name = "fantasymapcraft-marks"
+description = "FantasyMapCraft rank 42: the lattice looks of mark brushes (noise, lattice samples and their store, dry contours, tiles, composition)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+fantasymapcraft-base.workspace = true
+# The chain, the body and the Hand adapter's out-taper the lattice is sampled from (rank 42 → 40).
+fantasymapcraft-brush.workspace = true
+fantasymapcraft-brush-model.workspace = true
+fantasymapcraft-geom.workspace = true
+
+[dev-dependencies]
+# Hostile-input sweeps (`hostile::hammer`).
+craft-testkit.workspace = true
+# The monotonic clock of the throughput example (`examples/dry_throughput.rs`).
+fantasymapcraft-platform.workspace = true
+# The memory test's counting allocator with a hard limit (`tests/memory`, its own binary).
+cap = { version = "0.1", features = ["stats"] }
+
+# Drying a whole stored ribbon stays within a memory bound whatever its size (`memory`). A binary
+# of its own (beside `tests/it`): its global allocator must not count any other test.
+[[test]]
+name = "memory"
+path = "tests/memory/main.rs"

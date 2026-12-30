@@ -1,0 +1,13 @@
+# The source of the AppImage runtime 20251108: SHA-256, name, address. packaging/linux/package.sh fetches each, checks it and puts
+# all of them beside an AppImage (LGPL-2.1 section 6). They are passed on unopened: nobody who writes code here reads libfuse's.
+4c4f6df4647c9f01f871d7edd3716d8aeeffda9d22ffbebe3fccd95a6ab52c95  type2-runtime-20251108.tar.gz  https://github.com/AppImage/type2-runtime/archive/refs/tags/20251108.tar.gz
+70589cfd5e1cff7ccd6ac91c86c01be340b227285c5e200baa284e401eea2ca0  fuse-3.15.0.tar.xz  https://github.com/libfuse/libfuse/releases/download/fuse-3.15.0/fuse-3.15.0.tar.xz
+db0238c5981dabbd80ee09ae15387f390091668ca060a7bc38047912491443d3  squashfuse-0.5.2.tar.gz  https://github.com/vasi/squashfuse/archive/0.5.2.tar.gz
+9a93b2b7dfdac77ceba5a558a580e74667dd6fede4585b91eefb60f03b72df23  zlib-1.3.1.tar.gz  https://zlib.net/fossils/zlib-1.3.1.tar.gz
+30f35f71c1203369dc979ecde0400ffea93c27391bfd2ac5a9715d2173d92ff7  zstd-1.5.6.tar.gz  https://github.com/facebook/zstd/archive/v1.5.6.tar.gz
+0eed39319f139afde8515010ff59baf24de9e47ea316a315398e8027d198202d  mimalloc-2.1.7.tar.gz  https://github.com/microsoft/mimalloc/archive/v2.1.7/mimalloc-2.1.7.tar.gz
+a9a118bbe84d8764da0ea0d28b3ab3fae8477fc7e4085d90102b8596fc7c75e4  musl-1.2.5.tar.gz  https://musl.libc.org/releases/musl-1.2.5.tar.gz
+2a65e03b94217063d72fe998e5fb2e25cd01716078a3ba1b0ab574ab205111e6  musl-1.2.5-handle-aux-at_base.patch  https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/files/main%2Fmusl%2Fhandle-aux-at_base.patch/raw?ref=efd4d5df7be0ea48d98512671f676fc5ceb14899
+1321d542b40921a4c248bb2d15dbd03fcbbf008c8725eb2043d3cab62faeba48  musl-1.2.5-isatty-glibc-align.patch  https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/files/main%2Fmusl%2Fisatty-glibc-align.patch/raw?ref=efd4d5df7be0ea48d98512671f676fc5ceb14899
+7f5806124d4a89536e53a07bfe95fcd0a8f1b7a27fc0dfc89c78c724dea1c924  musl-1.2.5-ldso-fix-non-functional-fix-to-early-dynamic-PAGE_SI.patch  https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/files/main%2Fmusl%2Fldso-fix-non-functional-fix-to-early-dynamic-PAGE_SI.patch/raw?ref=efd4d5df7be0ea48d98512671f676fc5ceb14899
+ab382da2bb5e1cc32d8904be28fb13f8ad3ce813967bd4bf7f5b1c6baee33e17  musl-1.2.5-CVE-2025-26519.patch  https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/files/main%2Fmusl%2FCVE-2025-26519.patch/raw?ref=efd4d5df7be0ea48d98512671f676fc5ceb14899

@@ -1,0 +1,42 @@
+generator = "pencil.vale"
+version = 1
+
+[params]
+slot = "terrain.field"
+
+[params.hand]
+hatch_angle = 0.03
+hatch_spacing = 380.0
+light = [-1.0, -1.0]
+step = 112.0
+stipple = 400.0
+taper = 0.35
+tolerance = 0.02
+variation = 0.55
+view = "oblique"
+wavelength = 2000.0
+weight = 280.0
+wobble = 40.0
+
+[params.placed]
+base_y = 5632
+footprint = 448
+name = "field"
+size = [14848, 6144]
+
+[params.shape]
+count = [8, 11]
+extra = 0.4
+height = [0.72, 0.88]
+kind = "field"
+size = [144.0, 192.0]
+width = [0.8, 0.92]
+
+[params.touch]
+bands = [4, 6]
+offset = [0.7, 1.5]
+overshoot = [1.0, 3.0]
+press = 1.9
+reach = [0.6, 0.85]
+restate = 0.7
+span = [0.35, 0.7]

@@ -1,0 +1,4101 @@
+# The provenance record of pack `world-pencil` (R4 plan §3.3): every file but this one, sorted by path.
+# Written by `packtool build` from pipelines/approvals/world-pencil.toml; not edited by hand.
+
+# The pack's earlier versions, every content each had. A symbol's `since` is the first version that has the same drawing;
+# `other` names the symbols a later content had drawn otherwise, or not at all. A symbol's `replaces` is the first version whose
+# drawing it takes the place of (pipelines/redrawn/), and `apart` names those that do not take a later content's.
+
+[[earlier]]
+version = 1
+content_hash = "051e55d65cd9b79495b0ed071089767046748db23fdd2847bb68c27c61c9e204"
+
+[[earlier]]
+version = 2
+content_hash = "e37ea6b770b888d529f199e5cc4bfcb2068ee71f5add3d441a474d5dfe19789b"
+
+[[earlier]]
+version = 3
+content_hash = "c78c3e0156a0797a4a4910fa65f6e82c94fe425e894eb747369b123c9298afc2"
+
+[[earlier]]
+version = 4
+content_hash = "a2d07b6aa2210b25eeeb949025696623f8541bd74a5b5ed83e9ffe47738bc86d"
+
+[[earlier]]
+version = 5
+content_hash = "3702cb954080073acadfc103ba8c9f618945cdffee2ced01674ac6cdf9417a87"
+
+[[earlier]]
+version = 5
+content_hash = "6af5a071139cf5ba542736d499efa3acb13c64f25a9ed3469d8fb8ad999d184d"
+other = ["broadleaf.1", "broadleaf.2", "broadleaf.3", "broadleaf.4", "conifer.1", "conifer.2", "conifer.3", "conifer.4", "port.1", "port.2", "port.3", "port.4"]
+apart = ["temple.1", "temple.2", "temple.3", "temple.4", "tower.1", "tower.2", "tower.3", "tower.4", "walled.1", "walled.2", "walled.3", "walled.4"]
+
+[[earlier]]
+version = 6
+content_hash = "6c1de33dd44187b30062c595e721d9a2ce0ac7e8484ffda778ce12fb8fc4a8d1"
+
+[[earlier]]
+version = 6
+content_hash = "a36432312edd9fa8b4032f45967739d9181aa4c218dca05e6b50de10a2e55e55"
+
+[[earlier]]
+version = 6
+content_hash = "d52c6d5cc6a397955ec13c156fa65bbb4ec891534a031162d550cfa490ec7db3"
+
+[[earlier]]
+version = 7
+content_hash = "386efc1c32e917645175e7ab0326cefceda9e2cbe9e197b6c39a9172e13c30ba"
+
+[[earlier]]
+version = 8
+content_hash = "8a5eb964c28f5ae6c46dc96ac00126c2138cab4e6367cc9572a96a7bb5c0bbfc"
+
+[[earlier]]
+version = 9
+content_hash = "c74ee83b24c017f4a9f0ab59a9c837615d8365d0c930476b24fa9be2c5bfa487"
+
+[[earlier]]
+version = 9
+content_hash = "c9671b43cfcd8f32d5c7d7b2a51df84887cf3befae9bba1f95686706d104aade"
+
+[[earlier]]
+version = 9
+content_hash = "e87ea7b48974467a72a2e2ea32af2758af252dbd5562c0ab4605c0f74e040f97"
+
+[[earlier]]
+version = 10
+content_hash = "804bad861aa09c89b120f4482299bfb480342fd79ae591d5102bec522f1a97ba"
+
+[[earlier]]
+version = 11
+content_hash = "fff91d8172d29c864f6d0a0e5ef7266cbaffd9a174eae409d0fe79c0bca451a6"
+
+[[earlier]]
+version = 12
+content_hash = "e12a065946ba79e5f2d687b578f3f57108a7212c9d767b48b7fda4d3d83b3785"
+
+[[earlier]]
+version = 12
+content_hash = "e763ac9fb6aabcb2457a973353b0db8deb9bf9608f418db6f9bcdc23a703847e"
+
+[[earlier]]
+version = 13
+content_hash = "d791beb99c9e8a40774ca685136e612f520e0133751328d9e22fd7e37cfb6888"
+
+[[entry]]
+path = "looks/graphite.toml"
+sha256 = "36ba7ad1b601d1c6ded71c890072a023ff554d4a65e4a4b2568e5a90e4e144a9"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "authored"
+revision = 3
+receipt = { id = 175, on = "2026-12-22" }
+method = "Written by hand: lakes and rivers have a drawn edge, as wide as the coast's line (D286)"
+
+[[entry]]
+path = "looks/ink.toml"
+sha256 = "fd3820674738c445ae0c1c7fdca8a37ff164706cd01a39213508d5e3386679a7"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "authored"
+revision = 3
+receipt = { id = 174, on = "2026-12-22" }
+method = "Written by hand: lakes and rivers have a drawn edge, as wide as the coast's line (D286)"
+
+[[entry]]
+path = "pack.toml"
+sha256 = "c18c2edcf609f2e1e99d6f027c34e392a6c401b51ad6a5031283287bb0f6bece"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "authored"
+revision = 14
+receipt = { id = 403, on = "2026-12-25" }
+method = "Written by hand: version 14, with the hatched low mountains of D346; the earlier six are kept for maps that have them (kept_slots)"
+
+[[entry]]
+path = "palettes/pencil-graphite.toml"
+sha256 = "aeb8aae4563df0057941643bca0d45571f1790dc5f09d649499669f3dea5d386"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "derived"
+revision = 2
+receipt = { id = 65, on = "2026-12-14" }
+transform = { id = "palette.srgb", version = 1 }
+inputs = [{ pipeline = "pipelines/snapshots/1a71a8aee9e63c4991d4ad5f6e21ba9bd8ee9525e629ed12e9276736da1f8be2.toml", sha256 = "1a71a8aee9e63c4991d4ad5f6e21ba9bd8ee9525e629ed12e9276736da1f8be2" }]
+
+[[entry]]
+path = "palettes/pencil-ink.toml"
+sha256 = "1ba0b50e37dfc965bacb6aba690e3deda12720d846c8102c48003d640a30c254"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "derived"
+revision = 2
+receipt = { id = 66, on = "2026-12-14" }
+transform = { id = "palette.srgb", version = 1 }
+inputs = [{ pipeline = "pipelines/snapshots/91740c9f1a8c5ef5b4c62fb42296f9c95e928e90cfb92cd1d7de2bcf59d55fb0.toml", sha256 = "91740c9f1a8c5ef5b4c62fb42296f9c95e928e90cfb92cd1d7de2bcf59d55fb0" }]
+
+[[entry]]
+path = "symbols/arches.1.toml"
+sha256 = "700a0114b489a0af896bbe5d2a7b714fda4a86df46242fac2208d6ad496d87be"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 360, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "344863545a23954abbc6491f5c8b9f0bce5c4adf94c2cb03e7770f3af2ae73df"
+
+[[entry]]
+path = "symbols/arches.2.toml"
+sha256 = "c0048913c090c08b10491f12310a46b8e237ccb9a005e4f0213e89ad0e106775"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 361, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "344863545a23954abbc6491f5c8b9f0bce5c4adf94c2cb03e7770f3af2ae73df"
+
+[[entry]]
+path = "symbols/arches.3.toml"
+sha256 = "9bbaa3870ae07f9af0bc50fa1c07c74a19eb09ea39961b3e38e2a351f7a6b485"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 362, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "344863545a23954abbc6491f5c8b9f0bce5c4adf94c2cb03e7770f3af2ae73df"
+
+[[entry]]
+path = "symbols/arches.4.toml"
+sha256 = "bc79720f0aa8e360ea56e080d1de76c86e8d1dab94603d26456e4323bc5ca0c4"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 363, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "344863545a23954abbc6491f5c8b9f0bce5c4adf94c2cb03e7770f3af2ae73df"
+
+[[entry]]
+path = "symbols/arrow.1.toml"
+sha256 = "549c41784e53423b0f00816173ca47b27b0717a522b180546670c43a1242f542"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 9
+receipt = { id = 108, on = "2026-12-21" }
+generator = { id = "pencil.wayside", seed = 1, version = 1 }
+params_sha256 = "2b99ff942feef78b230358a57a06d72976ea02e7bab9af772d3ee6acf8e73c5a"
+
+[[entry]]
+path = "symbols/arrow.2.toml"
+sha256 = "d7cf8271237bd2214fb1caeb558a002930d5dc53327270d26833cbf4227be85a"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 9
+receipt = { id = 109, on = "2026-12-21" }
+generator = { id = "pencil.wayside", seed = 2, version = 1 }
+params_sha256 = "2b99ff942feef78b230358a57a06d72976ea02e7bab9af772d3ee6acf8e73c5a"
+
+[[entry]]
+path = "symbols/arrow.3.toml"
+sha256 = "40044f3ccf32e68f37bcdeb41ee43b86202c967b99f44aec04c0de22a4ddc14c"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 9
+receipt = { id = 110, on = "2026-12-21" }
+generator = { id = "pencil.wayside", seed = 3, version = 1 }
+params_sha256 = "2b99ff942feef78b230358a57a06d72976ea02e7bab9af772d3ee6acf8e73c5a"
+
+[[entry]]
+path = "symbols/arrow.4.toml"
+sha256 = "d68be7e1808cd1db912fb083775f8587bdde0aee334cf5f980055659fc22fff4"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 9
+receipt = { id = 111, on = "2026-12-21" }
+generator = { id = "pencil.wayside", seed = 4, version = 1 }
+params_sha256 = "2b99ff942feef78b230358a57a06d72976ea02e7bab9af772d3ee6acf8e73c5a"
+
+[[entry]]
+path = "symbols/bare-tree.1.toml"
+sha256 = "e79cb3b05f872f88ad002ec5b0bf344547acc63b97eb488acf7ae314dc713653"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 11
+receipt = { id = 202, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "e1e3497ccb1b698125dcb2cfec9ff11a5f7756c6ded228ae6b1fddab9ef60639"
+
+[[entry]]
+path = "symbols/bare-tree.2.toml"
+sha256 = "3ee1ae6f580ce5c9295d89a8b01670082d51d33d4ca7e09787c889b94ba03772"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 11
+receipt = { id = 203, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "e1e3497ccb1b698125dcb2cfec9ff11a5f7756c6ded228ae6b1fddab9ef60639"
+
+[[entry]]
+path = "symbols/bare-tree.3.toml"
+sha256 = "beb5a117dd3d51c9a8f485867ed588c0017c93849be83df3a1125023fce1fca4"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 11
+receipt = { id = 204, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "e1e3497ccb1b698125dcb2cfec9ff11a5f7756c6ded228ae6b1fddab9ef60639"
+
+[[entry]]
+path = "symbols/bare-tree.4.toml"
+sha256 = "60084e1916d52f226882f1f486a80ce2abb77b95dfc5ab1fdb1b1b2bf5a2daf5"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 11
+receipt = { id = 205, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "e1e3497ccb1b698125dcb2cfec9ff11a5f7756c6ded228ae6b1fddab9ef60639"
+
+[[entry]]
+path = "symbols/bold-hill.10.toml"
+sha256 = "c4d7f4b269f2350eda12960ca69dab6947ec26ab5cf331c793ec123e60283cda"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 166, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 10, version = 1 }
+params_sha256 = "e5afc45005a19f40e578e0f4e9fa4b96cc4e33c5057fda04da6f499d54d86607"
+
+[[entry]]
+path = "symbols/bold-hill.11.toml"
+sha256 = "a02a75012b32ad3d21a6b1a961470ca967068390fa944a2ba280d7162b333d61"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 167, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 11, version = 1 }
+params_sha256 = "e5afc45005a19f40e578e0f4e9fa4b96cc4e33c5057fda04da6f499d54d86607"
+
+[[entry]]
+path = "symbols/bold-hill.12.toml"
+sha256 = "8182f90d87d9c88feb88ee5eff4171e2f8e7a2260880033dc00e2d7c5fd3e8eb"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 168, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 12, version = 1 }
+params_sha256 = "e5afc45005a19f40e578e0f4e9fa4b96cc4e33c5057fda04da6f499d54d86607"
+
+[[entry]]
+path = "symbols/bold-hill.9.toml"
+sha256 = "458c704f2f79b980fa1bba4c20b1ebd3f3d3b1e597bbcb6aa86a65cf0c13dfe1"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 165, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 9, version = 1 }
+params_sha256 = "e5afc45005a19f40e578e0f4e9fa4b96cc4e33c5057fda04da6f499d54d86607"
+
+[[entry]]
+path = "symbols/boulder.5.toml"
+sha256 = "b3c69dbeeacf36f766c0e611a3707a9f96dc49c109e031293c8f891469a6420b"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 157, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 5, version = 1 }
+params_sha256 = "19988d16c8f8235b40f4ff0bebd83af9b3c194142d2f166f92dd967763cbb7e5"
+
+[[entry]]
+path = "symbols/boulder.6.toml"
+sha256 = "514df2ef232861fd61696adadf39787da4fbc4e3b90b2ac57c48ad95bd05ea1d"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 158, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 6, version = 1 }
+params_sha256 = "19988d16c8f8235b40f4ff0bebd83af9b3c194142d2f166f92dd967763cbb7e5"
+
+[[entry]]
+path = "symbols/boulder.7.toml"
+sha256 = "fa3497a1b413460b4a6114945279aa2b0e0fc5aafafa3b364932c561df1aca41"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 159, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 7, version = 1 }
+params_sha256 = "19988d16c8f8235b40f4ff0bebd83af9b3c194142d2f166f92dd967763cbb7e5"
+
+[[entry]]
+path = "symbols/boulder.8.toml"
+sha256 = "35db10744d93c5fe0ee1a8fd07ceaaeb9dd78daf238d6c340f2b37948d15b175"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 160, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 8, version = 1 }
+params_sha256 = "19988d16c8f8235b40f4ff0bebd83af9b3c194142d2f166f92dd967763cbb7e5"
+
+[[entry]]
+path = "symbols/bridge.1.toml"
+sha256 = "d3d368735cc681bd4572fd69de3d16b3fe0edb2b4b25af463760725945543f3d"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 9
+receipt = { id = 234, on = "2026-12-22" }
+generator = { id = "pencil.wayside", seed = 1, version = 1 }
+params_sha256 = "b55b6fa9aefe1c245442685c27ec004411b657b30d0593218f592c54c5fb3973"
+
+[[entry]]
+path = "symbols/bridge.2.toml"
+sha256 = "c3258714e74621c133252d2743d1cedad431073438d8de5d2d0433271e0f2d00"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 9
+receipt = { id = 235, on = "2026-12-22" }
+generator = { id = "pencil.wayside", seed = 2, version = 1 }
+params_sha256 = "b55b6fa9aefe1c245442685c27ec004411b657b30d0593218f592c54c5fb3973"
+
+[[entry]]
+path = "symbols/bridge.3.toml"
+sha256 = "52566d140040069701c304257ad748ba1e3c23f22032c67d00d00b784a3d50cd"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 9
+receipt = { id = 236, on = "2026-12-22" }
+generator = { id = "pencil.wayside", seed = 3, version = 1 }
+params_sha256 = "b55b6fa9aefe1c245442685c27ec004411b657b30d0593218f592c54c5fb3973"
+
+[[entry]]
+path = "symbols/bridge.4.toml"
+sha256 = "cc77f1309cc6d7ad25782032a944f474cd624e8561c96c542385c0bcf668c00c"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 9
+receipt = { id = 237, on = "2026-12-22" }
+generator = { id = "pencil.wayside", seed = 4, version = 1 }
+params_sha256 = "b55b6fa9aefe1c245442685c27ec004411b657b30d0593218f592c54c5fb3973"
+
+[[entry]]
+path = "symbols/broadleaf.1.toml"
+sha256 = "6a13893262dd7e9798840352cb133c55d38227a4cd75d0a0a11e1ac1dc0d4423"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 5
+receipt = { id = 53, on = "2026-11-29" }
+generator = { id = "pencil.broadleaf", seed = 1, version = 1 }
+params_sha256 = "1cd85f7f025f4051e5db36bb5e1dd6823b92c9fc5096148dd707ab37b177d32b"
+
+[[entry]]
+path = "symbols/broadleaf.2.toml"
+sha256 = "b707c59b576f21e1fa8015564a4cf49b3b428dc21294bb1287a6981f2f16ff75"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 5
+receipt = { id = 54, on = "2026-11-29" }
+generator = { id = "pencil.broadleaf", seed = 2, version = 1 }
+params_sha256 = "1cd85f7f025f4051e5db36bb5e1dd6823b92c9fc5096148dd707ab37b177d32b"
+
+[[entry]]
+path = "symbols/broadleaf.3.toml"
+sha256 = "5ec8b1d3427a3bcfc73ddd494b992c165c861e5417d6635485eb3a560cb3e99f"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 5
+receipt = { id = 55, on = "2026-11-29" }
+generator = { id = "pencil.broadleaf", seed = 3, version = 1 }
+params_sha256 = "1cd85f7f025f4051e5db36bb5e1dd6823b92c9fc5096148dd707ab37b177d32b"
+
+[[entry]]
+path = "symbols/broadleaf.4.toml"
+sha256 = "d6c8f8eef518e47bf62d46a455dff0873971b0dc47b056f07a8fa51c76154290"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 5
+receipt = { id = 56, on = "2026-11-29" }
+generator = { id = "pencil.broadleaf", seed = 4, version = 1 }
+params_sha256 = "1cd85f7f025f4051e5db36bb5e1dd6823b92c9fc5096148dd707ab37b177d32b"
+
+[[entry]]
+path = "symbols/castle.1.toml"
+sha256 = "fc3d1462c5263c6899cce8d2f1ce39658093a4386a540176bafed331c11869c6"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 1
+receipt = { id = 323, on = "2026-12-22" }
+generator = { id = "pencil.landmark", seed = 1, version = 1 }
+params_sha256 = "4fe743f3b0f02c4aa5dee627a20a936f80950b106a6402f51a0782fe76058194"
+
+[[entry]]
+path = "symbols/castle.2.toml"
+sha256 = "c972aaff9d982754c62f22490be95c074d95150f101aa663a3031e6864a9ec2d"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 1
+receipt = { id = 324, on = "2026-12-22" }
+generator = { id = "pencil.landmark", seed = 2, version = 1 }
+params_sha256 = "4fe743f3b0f02c4aa5dee627a20a936f80950b106a6402f51a0782fe76058194"
+
+[[entry]]
+path = "symbols/castle.3.toml"
+sha256 = "bcfbbb9be4a1f98af8c2bf14940a896ceea4ef165c92e9f6decca63468a5ea44"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 1
+receipt = { id = 325, on = "2026-12-22" }
+generator = { id = "pencil.landmark", seed = 3, version = 1 }
+params_sha256 = "4fe743f3b0f02c4aa5dee627a20a936f80950b106a6402f51a0782fe76058194"
+
+[[entry]]
+path = "symbols/castle.4.toml"
+sha256 = "7b39bdc48c7d2181447027391d6fcc417de47f48dd244391ced72f1f46aba06c"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 1
+receipt = { id = 326, on = "2026-12-22" }
+generator = { id = "pencil.landmark", seed = 4, version = 1 }
+params_sha256 = "4fe743f3b0f02c4aa5dee627a20a936f80950b106a6402f51a0782fe76058194"
+
+[[entry]]
+path = "symbols/cave.1.toml"
+sha256 = "b09e65d63150ec35788cb09dde2db21d08f1d3f80aea407ae3adc1d296e20b64"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 1
+receipt = { id = 9, on = "2026-11-29" }
+generator = { id = "pencil.landmark", seed = 1, version = 1 }
+params_sha256 = "33690083fc972c2c66abe5e21da2a2251c8b6c29a0b8752c3fa1ed20390d00fa"
+
+[[entry]]
+path = "symbols/cave.2.toml"
+sha256 = "c6cc24c4a3c5c86c0848d850094ec82aa602747b6bf2ffe734da6eac29171850"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 1
+receipt = { id = 10, on = "2026-11-29" }
+generator = { id = "pencil.landmark", seed = 2, version = 1 }
+params_sha256 = "33690083fc972c2c66abe5e21da2a2251c8b6c29a0b8752c3fa1ed20390d00fa"
+
+[[entry]]
+path = "symbols/cave.3.toml"
+sha256 = "42e43d62149f683c26c028084ab7dad342f05706c320c5c7937b96c0b6956ce7"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 1
+receipt = { id = 11, on = "2026-11-29" }
+generator = { id = "pencil.landmark", seed = 3, version = 1 }
+params_sha256 = "33690083fc972c2c66abe5e21da2a2251c8b6c29a0b8752c3fa1ed20390d00fa"
+
+[[entry]]
+path = "symbols/cave.4.toml"
+sha256 = "e960ab542eee9112578988ddc09453eef359e324b759fbafa6a2360016773198"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 1
+receipt = { id = 12, on = "2026-11-29" }
+generator = { id = "pencil.landmark", seed = 4, version = 1 }
+params_sha256 = "33690083fc972c2c66abe5e21da2a2251c8b6c29a0b8752c3fa1ed20390d00fa"
+
+[[entry]]
+path = "symbols/city.1.toml"
+sha256 = "ee70377e5d13ed2596b439aad4c8de7e47a035767ff08f8756cbc60b2c780110"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 1
+receipt = { id = 339, on = "2026-12-22" }
+generator = { id = "pencil.settlement", seed = 1, version = 1 }
+params_sha256 = "4a11b9a01390e60486f43d69b9c88ef990f006f7d2927db5d28eeb4ddddcdca4"
+
+[[entry]]
+path = "symbols/city.2.toml"
+sha256 = "78fc3ef06766d37d855358719b3847a69a75022d017a497001cbed9e769966e6"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 1
+receipt = { id = 340, on = "2026-12-22" }
+generator = { id = "pencil.settlement", seed = 2, version = 1 }
+params_sha256 = "4a11b9a01390e60486f43d69b9c88ef990f006f7d2927db5d28eeb4ddddcdca4"
+
+[[entry]]
+path = "symbols/city.3.toml"
+sha256 = "c8b124b0a21074b448759bfe7d10eb55bad6b2febd8003c18eaf36f89986fb36"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 1
+receipt = { id = 341, on = "2026-12-22" }
+generator = { id = "pencil.settlement", seed = 3, version = 1 }
+params_sha256 = "4a11b9a01390e60486f43d69b9c88ef990f006f7d2927db5d28eeb4ddddcdca4"
+
+[[entry]]
+path = "symbols/city.4.toml"
+sha256 = "c88ad74d1778bcef590da250ba3fe071c9fa1642259b091610aa9c8a85864a54"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 1
+receipt = { id = 342, on = "2026-12-22" }
+generator = { id = "pencil.settlement", seed = 4, version = 1 }
+params_sha256 = "4a11b9a01390e60486f43d69b9c88ef990f006f7d2927db5d28eeb4ddddcdca4"
+
+[[entry]]
+path = "symbols/close-town.1.toml"
+sha256 = "e1489075ff20e049dc6f7d03f50fc879b96b5fa654b4e387361dc55bb7b5a517"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 378, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "996a276c91b8e4a5927c124d2f32e8c619ff7c4174d3ecc3c9a68e2966c6d406"
+
+[[entry]]
+path = "symbols/close-town.2.toml"
+sha256 = "8ab18ebf22b6a6bf684b56b72fd35cac2883f142910c46881b53cece4f277832"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 379, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "996a276c91b8e4a5927c124d2f32e8c619ff7c4174d3ecc3c9a68e2966c6d406"
+
+[[entry]]
+path = "symbols/close-town.3.toml"
+sha256 = "7cc2380aaa90091715819df86f6558c492cc81bb7dd8568c61a6142cacdcfdd1"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 380, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "996a276c91b8e4a5927c124d2f32e8c619ff7c4174d3ecc3c9a68e2966c6d406"
+
+[[entry]]
+path = "symbols/close-town.4.toml"
+sha256 = "07e49ecc00ef5e1ee3ce419e74dd368f7c2c078a32ed1856370a9c7dc2540f6b"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 381, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "996a276c91b8e4a5927c124d2f32e8c619ff7c4174d3ecc3c9a68e2966c6d406"
+
+[[entry]]
+path = "symbols/close-village.1.toml"
+sha256 = "a5281c2769345a2de31374daf15f43b159e2f6d021c4fc58c53c4d0ef0945a78"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 382, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "bd10dd35f78bcf317daf0f069e4d0c280ef50caba3c1468c0eeb9151543f5b18"
+
+[[entry]]
+path = "symbols/close-village.2.toml"
+sha256 = "c84c424d5b4849501c647dcc309028d807c7648cb6608d00b8db4816be10337e"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 383, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "bd10dd35f78bcf317daf0f069e4d0c280ef50caba3c1468c0eeb9151543f5b18"
+
+[[entry]]
+path = "symbols/close-village.3.toml"
+sha256 = "101550e671fbb80a962915338bac5264287553202e5bdd6a102112c1b6f3d31d"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 384, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "bd10dd35f78bcf317daf0f069e4d0c280ef50caba3c1468c0eeb9151543f5b18"
+
+[[entry]]
+path = "symbols/close-village.4.toml"
+sha256 = "5ff543278b4e4b9153488c111333bffa3338e133a7496dc862030384264913e0"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 385, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "bd10dd35f78bcf317daf0f069e4d0c280ef50caba3c1468c0eeb9151543f5b18"
+
+[[entry]]
+path = "symbols/clustered-hamlet.1.toml"
+sha256 = "a7b7e9f249c6d1168f8bf30548d4cccd1d9ab12df695489839af344a53915d5d"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 11
+receipt = { id = 184, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "fcc56b67acbb8da48c3d5d138d609289c3960a1b4963aba0b4f101275b7e3026"
+
+[[entry]]
+path = "symbols/clustered-hamlet.2.toml"
+sha256 = "e864febfc8bacbf802c58e35017437a71dc93b66c661fa2b8d80dc51c4883919"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 11
+receipt = { id = 185, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "fcc56b67acbb8da48c3d5d138d609289c3960a1b4963aba0b4f101275b7e3026"
+
+[[entry]]
+path = "symbols/clustered-hamlet.3.toml"
+sha256 = "22d23c7afbadda0c064a3c92fa6ae080e720bd0257ec76ff8cec4c08d3dd1cc7"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 11
+receipt = { id = 186, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "fcc56b67acbb8da48c3d5d138d609289c3960a1b4963aba0b4f101275b7e3026"
+
+[[entry]]
+path = "symbols/clustered-hamlet.4.toml"
+sha256 = "a21c41cd6e249dc6b9aea844dfabee9bd248e6bb6763e1db36e00a859d46110b"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 11
+receipt = { id = 187, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "fcc56b67acbb8da48c3d5d138d609289c3960a1b4963aba0b4f101275b7e3026"
+
+[[entry]]
+path = "symbols/clustered-town.1.toml"
+sha256 = "3f298e841b70dcc5446d10776eb2a2e9346c27892a4184f853ab10c7e9a22e94"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 11
+receipt = { id = 188, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "b32d39b29bf59244fc48d2c16c24184efc66aeac86dde858080dc7474b02ec36"
+
+[[entry]]
+path = "symbols/clustered-town.2.toml"
+sha256 = "5e82228c17ac60e4e28121c74de615d111df2f13c0c072ca99d63de1c07fd9f1"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 11
+receipt = { id = 189, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "b32d39b29bf59244fc48d2c16c24184efc66aeac86dde858080dc7474b02ec36"
+
+[[entry]]
+path = "symbols/clustered-town.3.toml"
+sha256 = "317b0a0129108a62c91592dee1b9154eae4a9a2637d7eea79f2fc3f8b0e917c7"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 11
+receipt = { id = 190, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "b32d39b29bf59244fc48d2c16c24184efc66aeac86dde858080dc7474b02ec36"
+
+[[entry]]
+path = "symbols/clustered-town.4.toml"
+sha256 = "eb350df51320f145cde368564d7f563fb3223839c5bfd4ed53c0471d65d38b14"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 11
+receipt = { id = 191, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "b32d39b29bf59244fc48d2c16c24184efc66aeac86dde858080dc7474b02ec36"
+
+[[entry]]
+path = "symbols/clustered-village.1.toml"
+sha256 = "01e11988cc046eb58a0e6dc61ecfb13cd3cccd4c617e3a12d3b6c07760973740"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 11
+receipt = { id = 192, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "848802b2c5b397156f8286df11b3050bd13807a946cf7f3e91c391b6fea6f518"
+
+[[entry]]
+path = "symbols/clustered-village.2.toml"
+sha256 = "282fe9cd4ec62ed31236396e9648928f124e383f763597793022e2589b0d8402"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 11
+receipt = { id = 193, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "848802b2c5b397156f8286df11b3050bd13807a946cf7f3e91c391b6fea6f518"
+
+[[entry]]
+path = "symbols/clustered-village.3.toml"
+sha256 = "ed866a5fe5f45c472ac886e1b49ca0fe48dfa07d4f73964c266eb50f8e66996a"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 11
+receipt = { id = 194, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "848802b2c5b397156f8286df11b3050bd13807a946cf7f3e91c391b6fea6f518"
+
+[[entry]]
+path = "symbols/clustered-village.4.toml"
+sha256 = "a1b856edbacfd7fd2b66a163e049453d73874987a7f018c9621ff61c140aa5b2"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 11
+receipt = { id = 195, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "848802b2c5b397156f8286df11b3050bd13807a946cf7f3e91c391b6fea6f518"
+
+[[entry]]
+path = "symbols/compass-lettered.1.toml"
+sha256 = "5fc9bcc10c596b4932fb07897d74a58ca68860b9ed3a0cd6cf65ad5bed75469d"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 11
+receipt = { id = 176, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "919037d4f941d7997d01fa8a9d4bc79a2374c448397e3e8a8ad257a89f22d19a"
+
+[[entry]]
+path = "symbols/compass-lettered.2.toml"
+sha256 = "34f1ff59ac3bc1d314b966f63591523a59bfa3a97004b585cfa3bed020153533"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 11
+receipt = { id = 177, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "919037d4f941d7997d01fa8a9d4bc79a2374c448397e3e8a8ad257a89f22d19a"
+
+[[entry]]
+path = "symbols/compass-lettered.3.toml"
+sha256 = "38632d78408f717aa9210287c242f50f243373c646fc7bb22673c1f5a79bf785"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 11
+receipt = { id = 178, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "919037d4f941d7997d01fa8a9d4bc79a2374c448397e3e8a8ad257a89f22d19a"
+
+[[entry]]
+path = "symbols/compass-lettered.4.toml"
+sha256 = "a08fb1a32bf8854ccfd56e651b757b0d2b67ce5d32842ac9c5a0e5d2db3e0509"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 11
+receipt = { id = 179, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "919037d4f941d7997d01fa8a9d4bc79a2374c448397e3e8a8ad257a89f22d19a"
+
+[[entry]]
+path = "symbols/compass-star.1.toml"
+sha256 = "b1ef0aef16699c75ed1b09d8f7fc9d3651b54d1c3ed817e982ba50595d81c736"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 372, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "0a02667f8027ecbfa3b8daec84e5d6c9c22178e96c7178b6f198e1afc2333f13"
+
+[[entry]]
+path = "symbols/compass-star.2.toml"
+sha256 = "c37d77ef0475d22f5426fa8bd8014f2b86aa6036cbbe8640c4f2dbe0ab61eaf1"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 373, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "0a02667f8027ecbfa3b8daec84e5d6c9c22178e96c7178b6f198e1afc2333f13"
+
+[[entry]]
+path = "symbols/compass.1.toml"
+sha256 = "33c1f1fcf7f5fe0f5809aca5a64e86de55505cb1b9bc63d3da37034017739494"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 1
+receipt = { id = 1, on = "2026-11-29" }
+generator = { id = "pencil.compass", seed = 1, version = 1 }
+params_sha256 = "ed68edc6a227c42fceddf4efd8f38e1efdb628daa5ab3f1d01dc6593b84d7592"
+
+[[entry]]
+path = "symbols/compass.2.toml"
+sha256 = "b94cfb2ab3b65beba8dbd833465c7d9e30c067cfc95053c82085b23540cddde1"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 1
+receipt = { id = 2, on = "2026-11-29" }
+generator = { id = "pencil.compass", seed = 2, version = 1 }
+params_sha256 = "ed68edc6a227c42fceddf4efd8f38e1efdb628daa5ab3f1d01dc6593b84d7592"
+
+[[entry]]
+path = "symbols/compass.3.toml"
+sha256 = "9ca7bb1d2ad79ddd1fe48c63cecd9d7ace687f68def45aa748f514b5753bc1d4"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 1
+receipt = { id = 3, on = "2026-11-29" }
+generator = { id = "pencil.compass", seed = 3, version = 1 }
+params_sha256 = "ed68edc6a227c42fceddf4efd8f38e1efdb628daa5ab3f1d01dc6593b84d7592"
+
+[[entry]]
+path = "symbols/compass.4.toml"
+sha256 = "3ba91ab275c0e1fca240f0b85fcbdb3e7f7f026e3068e220e9355189b5e2e7ff"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 1
+receipt = { id = 4, on = "2026-11-29" }
+generator = { id = "pencil.compass", seed = 4, version = 1 }
+params_sha256 = "ed68edc6a227c42fceddf4efd8f38e1efdb628daa5ab3f1d01dc6593b84d7592"
+
+[[entry]]
+path = "symbols/conifer.1.toml"
+sha256 = "3e065ac6b92a3a8093b344fc8927088b91c3c8cab73d97b1d8ca9eab264ec6b5"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 5
+receipt = { id = 57, on = "2026-11-29" }
+generator = { id = "pencil.conifer", seed = 1, version = 1 }
+params_sha256 = "2aa550989f8bc2c6d5ed08bc64abeca9a2b71c213a45254b430a647a4f12b143"
+
+[[entry]]
+path = "symbols/conifer.2.toml"
+sha256 = "5eba7f557ae1bc739587419b2673c97f9b57752b3badd665e900199de04cc56e"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 5
+receipt = { id = 58, on = "2026-11-29" }
+generator = { id = "pencil.conifer", seed = 2, version = 1 }
+params_sha256 = "2aa550989f8bc2c6d5ed08bc64abeca9a2b71c213a45254b430a647a4f12b143"
+
+[[entry]]
+path = "symbols/conifer.3.toml"
+sha256 = "744bd7d3f0301bc5b4d064db75d6f98c69c2460b50c6b7c13b1bba115a432cd1"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 5
+receipt = { id = 59, on = "2026-11-29" }
+generator = { id = "pencil.conifer", seed = 3, version = 1 }
+params_sha256 = "2aa550989f8bc2c6d5ed08bc64abeca9a2b71c213a45254b430a647a4f12b143"
+
+[[entry]]
+path = "symbols/conifer.4.toml"
+sha256 = "a58b0ccb42d904eee6b12fa116af3129f77c61e041ede49c68f96e409150fced"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 5
+receipt = { id = 60, on = "2026-11-29" }
+generator = { id = "pencil.conifer", seed = 4, version = 1 }
+params_sha256 = "2aa550989f8bc2c6d5ed08bc64abeca9a2b71c213a45254b430a647a4f12b143"
+
+[[entry]]
+path = "symbols/corner-stepped-double.3.toml"
+sha256 = "22fc251891a5c36b72fe69fcc0d2ef2aca7ef95688b35c63b73017fccee9d0f9"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 376, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "ad6d02eb18a61f13627758982291afb32580c591a68ca020a6d0a5cfae90943d"
+
+[[entry]]
+path = "symbols/corner-stepped-double.4.toml"
+sha256 = "e2967277608e4a18ad39135d620c584966c7dd77cb2bc307c10625bfb202bf9a"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 377, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "ad6d02eb18a61f13627758982291afb32580c591a68ca020a6d0a5cfae90943d"
+
+[[entry]]
+path = "symbols/corner-stepped.1.toml"
+sha256 = "ae6c43b582f27ffce59008c7dc329f13b133727731a1953b7fbd0814ea998514"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 374, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "42753989413f76cfdf55475e8ce0cfb1c75b5bd91e25027d267501d3276f19e7"
+
+[[entry]]
+path = "symbols/corner-stepped.2.toml"
+sha256 = "b4cdb382117907b357223fda2bd90a56c2e50ec03e63629d55069536781a01a8"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 375, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "42753989413f76cfdf55475e8ce0cfb1c75b5bd91e25027d267501d3276f19e7"
+
+[[entry]]
+path = "symbols/corner.1.toml"
+sha256 = "e8249bb8cd096504a81168881677f321b29570c7687142f8527cb03081485a33"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 11
+receipt = { id = 180, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "dad2a5619a103a3ec91ace0a68a9433f9ea3d8d77e2e96c0c09ef77e37de955d"
+
+[[entry]]
+path = "symbols/corner.2.toml"
+sha256 = "dbaab7a94bc2f5f3620ffd75eba3e0a0a3e28ee3eb228443bc314be2724790c1"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 11
+receipt = { id = 181, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "dad2a5619a103a3ec91ace0a68a9433f9ea3d8d77e2e96c0c09ef77e37de955d"
+
+[[entry]]
+path = "symbols/corner.3.toml"
+sha256 = "3875c2dd03e64488e8664267c94df388f7ef9993b698d0a2a8b441cdab50931f"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 11
+receipt = { id = 182, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "dad2a5619a103a3ec91ace0a68a9433f9ea3d8d77e2e96c0c09ef77e37de955d"
+
+[[entry]]
+path = "symbols/corner.4.toml"
+sha256 = "a365bbce702d7302ed657ee1ebfb4e5b6a88e5e8fe22f3dd3ae472aa98ff6872"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 11
+receipt = { id = 183, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "dad2a5619a103a3ec91ace0a68a9433f9ea3d8d77e2e96c0c09ef77e37de955d"
+
+[[entry]]
+path = "symbols/creature-centaur.1.toml"
+sha256 = "a2f0d067d534c17ab115f50282e2b70a0c5a1622c1c7d7ebd21e7b30b2494dae"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 295, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "deac2915b164085a6f472b0f546bbb3b1f316a48004b139fd2ef6f451f62ba49"
+
+[[entry]]
+path = "symbols/creature-centaur.2.toml"
+sha256 = "e476e942960400f11e555c0d291943d2735992529ed6c729a86b751b4ed2897e"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 296, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "deac2915b164085a6f472b0f546bbb3b1f316a48004b139fd2ef6f451f62ba49"
+
+[[entry]]
+path = "symbols/creature-centaur.3.toml"
+sha256 = "c39352572dec3a606a7d788fca8a16cccdc34f10285089da1f268b71909b06be"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 297, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "deac2915b164085a6f472b0f546bbb3b1f316a48004b139fd2ef6f451f62ba49"
+
+[[entry]]
+path = "symbols/creature-centaur.4.toml"
+sha256 = "f15f6bdcd1f4d661eb69ef1236ddb9a4b28642ea35de7b976f47beae26250d86"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 298, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "deac2915b164085a6f472b0f546bbb3b1f316a48004b139fd2ef6f451f62ba49"
+
+[[entry]]
+path = "symbols/creature-cyclops.1.toml"
+sha256 = "2895d6d3657f4292135d80937c4b45b1af1c7fcbe9cc80882f0e70b4ab295153"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 299, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "3360392667a9adc4e2a0646b83e3b85329cd2e5455e83e1069f325813e1ecbb8"
+
+[[entry]]
+path = "symbols/creature-cyclops.2.toml"
+sha256 = "dc296f7c9d9423a409c8948344edb99bcb2bc0ad86639c8dfba7459873d0cca4"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 300, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "3360392667a9adc4e2a0646b83e3b85329cd2e5455e83e1069f325813e1ecbb8"
+
+[[entry]]
+path = "symbols/creature-cyclops.3.toml"
+sha256 = "7e898d5a83ee3c5f8a01c75983c71b995890183332f1a7a7f61f13aa16c05af0"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 301, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "3360392667a9adc4e2a0646b83e3b85329cd2e5455e83e1069f325813e1ecbb8"
+
+[[entry]]
+path = "symbols/creature-cyclops.4.toml"
+sha256 = "efd5e5dc523ce6bd07f5aac19946caf4097559f86e7df184743d298bd1b1c9b2"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 302, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "3360392667a9adc4e2a0646b83e3b85329cd2e5455e83e1069f325813e1ecbb8"
+
+[[entry]]
+path = "symbols/creature-dragon.1.toml"
+sha256 = "9fbb19e2fb8a2391e5873a4328bcfaa007f5fc1d76cdfb60cc0415b5db23b1f0"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 303, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "2527eb56dcba6a4c5cf21babe8771970045ab20c587dd56bc776e90bb1b81185"
+
+[[entry]]
+path = "symbols/creature-dragon.2.toml"
+sha256 = "3fb60853b5b2de6cca96697aff0af306b2d75419c703657d2c9e957fc8fbf7b0"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 304, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "2527eb56dcba6a4c5cf21babe8771970045ab20c587dd56bc776e90bb1b81185"
+
+[[entry]]
+path = "symbols/creature-dragon.3.toml"
+sha256 = "2c75823e382dc6c65e9e824c6e851c4da6b22f473b2b67751c2e42ee3b8c3fae"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 305, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "2527eb56dcba6a4c5cf21babe8771970045ab20c587dd56bc776e90bb1b81185"
+
+[[entry]]
+path = "symbols/creature-dragon.4.toml"
+sha256 = "64d0cdc01ff3279466aa992acef2104f55b17d417c3afa5a4b43143cf2260e90"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 306, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "2527eb56dcba6a4c5cf21babe8771970045ab20c587dd56bc776e90bb1b81185"
+
+[[entry]]
+path = "symbols/creature-golem.1.toml"
+sha256 = "9ba430ecb9b02a9c8b3d9f2f51f118295b66dbb43b416acf85d88c8a32a15470"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 307, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "2cc600b90fda2e6390c0c7fbf54740663fe5ac58b4d680be55410fb9a0b2c8e0"
+
+[[entry]]
+path = "symbols/creature-golem.2.toml"
+sha256 = "394fd30ba3cd138bebc89f3e390ba5a253cd035b5ddda2ed6ca05364c79c869a"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 308, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "2cc600b90fda2e6390c0c7fbf54740663fe5ac58b4d680be55410fb9a0b2c8e0"
+
+[[entry]]
+path = "symbols/creature-golem.3.toml"
+sha256 = "17406c83257088af14e652c8db850c80ef180e3f8efa4eaaa6507d42762b7ce5"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 309, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "2cc600b90fda2e6390c0c7fbf54740663fe5ac58b4d680be55410fb9a0b2c8e0"
+
+[[entry]]
+path = "symbols/creature-golem.4.toml"
+sha256 = "ac82ec140a1aa333c22944a99badc5abd5bf34ca196dfaf88ba0863cfc0a0bed"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 310, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "2cc600b90fda2e6390c0c7fbf54740663fe5ac58b4d680be55410fb9a0b2c8e0"
+
+[[entry]]
+path = "symbols/creature-mimic.1.toml"
+sha256 = "89261c6c1c7eaa7078ea45944f4f4523147e383d447dfb31d3465ab3e7fcfc04"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 311, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "b0d3404e38121e2c534ec94086f458d633f1d6ba85031bfc6cae0a117ab15eb7"
+
+[[entry]]
+path = "symbols/creature-mimic.2.toml"
+sha256 = "d7fee50f38fe9164e5aed354cdce5a2b602a357a9130d4fd11df8638e6a0972a"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 312, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "b0d3404e38121e2c534ec94086f458d633f1d6ba85031bfc6cae0a117ab15eb7"
+
+[[entry]]
+path = "symbols/creature-mimic.3.toml"
+sha256 = "d18bf6e6cdaa33345c7910d2bf03a4fada7fd53cce70b418a87ce88e268bf660"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 313, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "b0d3404e38121e2c534ec94086f458d633f1d6ba85031bfc6cae0a117ab15eb7"
+
+[[entry]]
+path = "symbols/creature-mimic.4.toml"
+sha256 = "e46065469454bb51c1fc80fbca21cb3a7e0979558660ab9cf65bd36ba5e57648"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 314, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "b0d3404e38121e2c534ec94086f458d633f1d6ba85031bfc6cae0a117ab15eb7"
+
+[[entry]]
+path = "symbols/creature-warg.1.toml"
+sha256 = "0d960895a76190334a295b44d612c16e74e42d163fa040ca0c39cbb13abb648e"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 315, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "b8e035f186ca904c8a55a091b0852eeb493ed6df0abba50c36b0d5d17cb7209f"
+
+[[entry]]
+path = "symbols/creature-warg.2.toml"
+sha256 = "8bd01720a07482666e3cf9cb745156dcfdb8d4267120bc4eb5bf9a67e6cccbc8"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 316, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "b8e035f186ca904c8a55a091b0852eeb493ed6df0abba50c36b0d5d17cb7209f"
+
+[[entry]]
+path = "symbols/creature-warg.3.toml"
+sha256 = "13e15dd7871b38a475d96b75e5f6e12494ce942e2c1472dd6545fe09519ed0b3"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 317, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "b8e035f186ca904c8a55a091b0852eeb493ed6df0abba50c36b0d5d17cb7209f"
+
+[[entry]]
+path = "symbols/creature-warg.4.toml"
+sha256 = "05cf262d6d26dd0f16ac5c8664efdb124df13104065cd27f0f2abf92898dd816"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 318, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "b8e035f186ca904c8a55a091b0852eeb493ed6df0abba50c36b0d5d17cb7209f"
+
+[[entry]]
+path = "symbols/creature-watcher.1.toml"
+sha256 = "7aa6d1475290805130397122a7ba9d88d70b0f9832d3ba387bbb7204a3f68837"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 319, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "ea28f2881099e352f5d2eceefa50177bcd660c2719809c35f6fc079405caf024"
+
+[[entry]]
+path = "symbols/creature-watcher.2.toml"
+sha256 = "5f5f8dd135f0e45770c8c6bc0431ec5bb2bf9b4d39a97de0a4a3b9550c398e58"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 320, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "ea28f2881099e352f5d2eceefa50177bcd660c2719809c35f6fc079405caf024"
+
+[[entry]]
+path = "symbols/creature-watcher.3.toml"
+sha256 = "f26c182a70c871f5d5ae2e96054ab0c38ec6887845d605d0612a1cc82971ad30"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 321, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "ea28f2881099e352f5d2eceefa50177bcd660c2719809c35f6fc079405caf024"
+
+[[entry]]
+path = "symbols/creature-watcher.4.toml"
+sha256 = "a6db160d9355c68c0aa07b089b8fe7a28d9f95ea28fa6aab4582d6f932c2371f"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 322, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "ea28f2881099e352f5d2eceefa50177bcd660c2719809c35f6fc079405caf024"
+
+[[entry]]
+path = "symbols/dam.1.toml"
+sha256 = "574c24ec0614ea744ec8649a41ce5d53b86dad339849859aa78862b249b93422"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 364, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "0014096cb3a523c137faa99779fab56da12ad660df2d61824c76bff38ba23675"
+
+[[entry]]
+path = "symbols/dam.2.toml"
+sha256 = "ac0c20c0451e02a3708b7dd4dadb3c1068d1df0f2b9159b3e486d5b819cc4ba0"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 365, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "0014096cb3a523c137faa99779fab56da12ad660df2d61824c76bff38ba23675"
+
+[[entry]]
+path = "symbols/dam.3.toml"
+sha256 = "5948206a95d6a7acf3975c16c0a2d13a48f755aad4fd1c48a8727c32511a3d1d"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 366, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "0014096cb3a523c137faa99779fab56da12ad660df2d61824c76bff38ba23675"
+
+[[entry]]
+path = "symbols/dam.4.toml"
+sha256 = "71f11d6e1db2ecad421d672d0a684c79d90816d2a0d2218210804514c4daf12c"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 367, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "0014096cb3a523c137faa99779fab56da12ad660df2d61824c76bff38ba23675"
+
+[[entry]]
+path = "symbols/dry-tree.1.toml"
+sha256 = "38726aae31fe4eb218b25408c93894b8bb86e2d6616b169179bff28e6aaf7da9"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 11
+receipt = { id = 206, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "eda27fe1cd3ef44fdc53f7e5099687c75d7fe70d8ffbd9121e0aa495678b9d58"
+
+[[entry]]
+path = "symbols/dry-tree.2.toml"
+sha256 = "8aeb44e4128796c5fd7d8e4116b2ed0b2f2aa39a4d6c948b849c76f30d6ca4ea"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 11
+receipt = { id = 207, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "eda27fe1cd3ef44fdc53f7e5099687c75d7fe70d8ffbd9121e0aa495678b9d58"
+
+[[entry]]
+path = "symbols/dry-tree.3.toml"
+sha256 = "90ded73581033261e335adc0753fda2423ad023edb81f8a48ab425d7ec864ff9"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 11
+receipt = { id = 208, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "eda27fe1cd3ef44fdc53f7e5099687c75d7fe70d8ffbd9121e0aa495678b9d58"
+
+[[entry]]
+path = "symbols/dry-tree.4.toml"
+sha256 = "aaf2201c1ca1c0ae737a39b940e4250d030c8695efc5e29a4c2337ea3d7fb1a0"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 11
+receipt = { id = 209, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "eda27fe1cd3ef44fdc53f7e5099687c75d7fe70d8ffbd9121e0aa495678b9d58"
+
+[[entry]]
+path = "symbols/field.5.toml"
+sha256 = "dfced871e12eb52337b7ca9d7ca53cec042566ce0dc073e300c57d7dd2c2a032"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 161, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 5, version = 1 }
+params_sha256 = "ce8d29da2b00fbb1c6c2eeb0418ee284263a28416bcce3e00b67f2746bb38fd8"
+
+[[entry]]
+path = "symbols/field.6.toml"
+sha256 = "f9e241cb1317c4eb5cf175276629e9ec06a1b4cd5d16bcbcd27721ac4d89dc73"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 162, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 6, version = 1 }
+params_sha256 = "ce8d29da2b00fbb1c6c2eeb0418ee284263a28416bcce3e00b67f2746bb38fd8"
+
+[[entry]]
+path = "symbols/field.7.toml"
+sha256 = "4f8fe1dc04e63afac909ef1a2e931e205fca00c5c3336cc8c2f1b4f26956559a"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 163, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 7, version = 1 }
+params_sha256 = "ce8d29da2b00fbb1c6c2eeb0418ee284263a28416bcce3e00b67f2746bb38fd8"
+
+[[entry]]
+path = "symbols/field.8.toml"
+sha256 = "3935a74b4824b9b12cb64eb130e975992b1ba1a6861e0324232c3f90b87c2b11"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 164, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 8, version = 1 }
+params_sha256 = "ce8d29da2b00fbb1c6c2eeb0418ee284263a28416bcce3e00b67f2746bb38fd8"
+
+[[entry]]
+path = "symbols/hamlet.1.toml"
+sha256 = "d8244d878870e0083897bd79551f1fd28a8513ce1e34611852bfa8313682e98c"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 1
+receipt = { id = 343, on = "2026-12-22" }
+generator = { id = "pencil.settlement", seed = 1, version = 1 }
+params_sha256 = "c0069b091a6e18ebdddefba3174799b8be55e7f6b39245dc59559a7793d6a198"
+
+[[entry]]
+path = "symbols/hamlet.2.toml"
+sha256 = "5a6d57e21b78e4cee7aa0ef1a70884754415ce1680b8a91ea2d40f7b39503648"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 1
+receipt = { id = 344, on = "2026-12-22" }
+generator = { id = "pencil.settlement", seed = 2, version = 1 }
+params_sha256 = "c0069b091a6e18ebdddefba3174799b8be55e7f6b39245dc59559a7793d6a198"
+
+[[entry]]
+path = "symbols/hamlet.3.toml"
+sha256 = "23a55f37309c03692d1fdfce4ce7b5336c83ccff670cf0ca3cb1671048922c4a"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 1
+receipt = { id = 345, on = "2026-12-22" }
+generator = { id = "pencil.settlement", seed = 3, version = 1 }
+params_sha256 = "c0069b091a6e18ebdddefba3174799b8be55e7f6b39245dc59559a7793d6a198"
+
+[[entry]]
+path = "symbols/hamlet.4.toml"
+sha256 = "05be159aed9f307627fca89592e7c1d720e2b5fbcfd96e8272bce1ff82d5bbe1"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 1
+receipt = { id = 346, on = "2026-12-22" }
+generator = { id = "pencil.settlement", seed = 4, version = 1 }
+params_sha256 = "c0069b091a6e18ebdddefba3174799b8be55e7f6b39245dc59559a7793d6a198"
+
+[[entry]]
+path = "symbols/hill.1.toml"
+sha256 = "8f542f5f4cf5d5a0a2cd257b3f64495f5b979af2b79d1549c444bbecda5f9840"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 1
+receipt = { id = 33, on = "2026-11-29" }
+generator = { id = "pencil.hill", seed = 1, version = 1 }
+params_sha256 = "0be0573ed043c0b72c5d308ee6f314d65f7167e70c58212db7cd5256dc206726"
+
+[[entry]]
+path = "symbols/hill.2.toml"
+sha256 = "55bfe829b992677f8ab798771e4be8c2521bbfb83cd19557758389490a1ea021"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 1
+receipt = { id = 34, on = "2026-11-29" }
+generator = { id = "pencil.hill", seed = 2, version = 1 }
+params_sha256 = "0be0573ed043c0b72c5d308ee6f314d65f7167e70c58212db7cd5256dc206726"
+
+[[entry]]
+path = "symbols/hill.3.toml"
+sha256 = "78340663826e4b63485c17f456bc7b076bd9aa62ce0d060d0b7c67ba4b90bcab"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 1
+receipt = { id = 35, on = "2026-11-29" }
+generator = { id = "pencil.hill", seed = 3, version = 1 }
+params_sha256 = "0be0573ed043c0b72c5d308ee6f314d65f7167e70c58212db7cd5256dc206726"
+
+[[entry]]
+path = "symbols/hill.4.toml"
+sha256 = "4201639124e813fb39620852455be8af1e7bc5b3c3062baf10065aebfa428c49"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 1
+receipt = { id = 36, on = "2026-11-29" }
+generator = { id = "pencil.hill", seed = 4, version = 1 }
+params_sha256 = "0be0573ed043c0b72c5d308ee6f314d65f7167e70c58212db7cd5256dc206726"
+
+[[entry]]
+path = "symbols/keep.1.toml"
+sha256 = "4925e125a4696ece8131fbec8e7bf9bda8c109369c36150b92ce9114888e7f42"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 368, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "f6762c53583c22c6245f235f7bdfc2fd83b61d9ac20b92c098f75712f553a307"
+
+[[entry]]
+path = "symbols/keep.2.toml"
+sha256 = "1b094a6db8b25013031560b6aae6aa8f36e02012fe3cd0361d7bfd02ac43fa6a"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 369, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "f6762c53583c22c6245f235f7bdfc2fd83b61d9ac20b92c098f75712f553a307"
+
+[[entry]]
+path = "symbols/keep.3.toml"
+sha256 = "cc0c53b612f3c0dec46c5f138a847c592ed6f4cc43f64cfb3cebd365e5388ed7"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 370, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "f6762c53583c22c6245f235f7bdfc2fd83b61d9ac20b92c098f75712f553a307"
+
+[[entry]]
+path = "symbols/keep.4.toml"
+sha256 = "864c60a14e0510c58c82f4743a24db578a6fbfefa5edae90bc0af8b710974910"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 371, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "f6762c53583c22c6245f235f7bdfc2fd83b61d9ac20b92c098f75712f553a307"
+
+[[entry]]
+path = "symbols/land-bear.1.toml"
+sha256 = "92212efb2165dcf919ebb987be021ef433fcbcb8e35c5adeaefb942a857ea5ff"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 259, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "b33134e926e3194718b0f101492111efef29882632b11baff524cc1d7578dc8a"
+
+[[entry]]
+path = "symbols/land-bear.2.toml"
+sha256 = "b87485daacf17b1a141f945fe508918e44d2a25be2f0cc5ca32407429c62949d"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 260, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "b33134e926e3194718b0f101492111efef29882632b11baff524cc1d7578dc8a"
+
+[[entry]]
+path = "symbols/land-bear.3.toml"
+sha256 = "adcb738cb35ebbd33b6412871d5a797e363c5529e3c9d7b71b29c1f8811e9cf0"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 261, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "b33134e926e3194718b0f101492111efef29882632b11baff524cc1d7578dc8a"
+
+[[entry]]
+path = "symbols/land-bear.4.toml"
+sha256 = "98f0cab7efffa6674fb72e3b2928542ec253f2f1948fc089967a67d209fc8b39"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 262, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "b33134e926e3194718b0f101492111efef29882632b11baff524cc1d7578dc8a"
+
+[[entry]]
+path = "symbols/land-camel.1.toml"
+sha256 = "fde83410c00942794d429c69cdfe2078939c2a6af39756b4fa7a7a8643181a18"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 263, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "9f8b71f0c1d8cf6a92c9119d73b86b37a12a2cbb955af82c7f38fc121569697d"
+
+[[entry]]
+path = "symbols/land-camel.2.toml"
+sha256 = "02cfd0086f8d11243c060096ea55f0d28fea23c4ecc231e4eff1070e2c67c301"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 264, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "9f8b71f0c1d8cf6a92c9119d73b86b37a12a2cbb955af82c7f38fc121569697d"
+
+[[entry]]
+path = "symbols/land-camel.3.toml"
+sha256 = "43df0986df6809ec005f9ea6e7cdbab269df90c749a26225663369474aa9e05b"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 265, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "9f8b71f0c1d8cf6a92c9119d73b86b37a12a2cbb955af82c7f38fc121569697d"
+
+[[entry]]
+path = "symbols/land-camel.4.toml"
+sha256 = "e300852a9c5b61f93cc779514972ce71560ed8cde7405f57e96b54c951c28507"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 266, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "9f8b71f0c1d8cf6a92c9119d73b86b37a12a2cbb955af82c7f38fc121569697d"
+
+[[entry]]
+path = "symbols/land-elephant.1.toml"
+sha256 = "1ba4de39c1cc79efa49f6da11afdbc1399c6b6a3517c50b493c2e0f4811816af"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 267, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "c1330bf23bba178bdc95490bff8689bc9b133977106e183ca63f71bdc5349ea9"
+
+[[entry]]
+path = "symbols/land-elephant.2.toml"
+sha256 = "84ddc6b1bd6237fc70ce771a8b6f12bc4a543c0b7be18902477b130402ecd038"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 268, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "c1330bf23bba178bdc95490bff8689bc9b133977106e183ca63f71bdc5349ea9"
+
+[[entry]]
+path = "symbols/land-elephant.3.toml"
+sha256 = "c0070ac1cf8a477018c4025ad0fc6887f74321828b7ab484e2d179faccf09aff"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 269, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "c1330bf23bba178bdc95490bff8689bc9b133977106e183ca63f71bdc5349ea9"
+
+[[entry]]
+path = "symbols/land-elephant.4.toml"
+sha256 = "c7049da089567b35eb16435eabc18be302bb4dc822ad4a0431d273fd223bd6a3"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 270, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "c1330bf23bba178bdc95490bff8689bc9b133977106e183ca63f71bdc5349ea9"
+
+[[entry]]
+path = "symbols/land-elk.1.toml"
+sha256 = "da2d93e8065293fd49cd4ef148af398f6d69804b1685160f9d9e6282b4216395"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 271, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "c98f8d559c3be911ae9401da5564e9e952501b8342a3abf013e271b130fc8dbf"
+
+[[entry]]
+path = "symbols/land-elk.2.toml"
+sha256 = "cdbc7c3c02c4c3b8472512047117446be4f0e8793f7010a41162bf976a2166d3"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 272, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "c98f8d559c3be911ae9401da5564e9e952501b8342a3abf013e271b130fc8dbf"
+
+[[entry]]
+path = "symbols/land-elk.3.toml"
+sha256 = "7f8c8f55dd0a3aa6ddd2befb44f330be2aeeeaa3d413059fc7167f567d14fe24"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 273, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "c98f8d559c3be911ae9401da5564e9e952501b8342a3abf013e271b130fc8dbf"
+
+[[entry]]
+path = "symbols/land-elk.4.toml"
+sha256 = "4a16cd8f18ba293221d352a456fa35ba453de0e7aad268772033855c633d9a5b"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 274, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "c98f8d559c3be911ae9401da5564e9e952501b8342a3abf013e271b130fc8dbf"
+
+[[entry]]
+path = "symbols/land-kangaroo.1.toml"
+sha256 = "944c796a0ea6485006b312783a75d3b593ba279c8e0c1ef08f317f0104bc0075"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 275, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "62ed206d54f830df1d92f12211fe8f9c196a618dac338856dcaa78ee6a85528c"
+
+[[entry]]
+path = "symbols/land-kangaroo.2.toml"
+sha256 = "2a3a93031858630568265c041f3b712d3367cdf6c0428b81752befac32ba62b0"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 276, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "62ed206d54f830df1d92f12211fe8f9c196a618dac338856dcaa78ee6a85528c"
+
+[[entry]]
+path = "symbols/land-kangaroo.3.toml"
+sha256 = "e727aad907b6f62a1c957aa5e2fa13fbe9316c88695de9ce3df653cc04a5ca9f"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 277, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "62ed206d54f830df1d92f12211fe8f9c196a618dac338856dcaa78ee6a85528c"
+
+[[entry]]
+path = "symbols/land-kangaroo.4.toml"
+sha256 = "d61f8a529bc390062fdd7a26970bbf734efdf3fc03438803fc073e4628ecd988"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 278, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "62ed206d54f830df1d92f12211fe8f9c196a618dac338856dcaa78ee6a85528c"
+
+[[entry]]
+path = "symbols/land-lion.1.toml"
+sha256 = "934448cad09c9361b252cd021ee599380952f0163d4df7f62eeac89127fe6e63"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 279, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "210cf79e3a070001c0348fd7614eca5ff21626c4797c6d036099f0b459e816aa"
+
+[[entry]]
+path = "symbols/land-lion.2.toml"
+sha256 = "997c16b3508dad72d04b5ac1db1c41f19a026b3a18c4262ed86bc813980f3b23"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 280, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "210cf79e3a070001c0348fd7614eca5ff21626c4797c6d036099f0b459e816aa"
+
+[[entry]]
+path = "symbols/land-lion.3.toml"
+sha256 = "916b422d5cd4b3c80319525018018830e19044d2edeb1f484fe5a2404554726b"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 281, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "210cf79e3a070001c0348fd7614eca5ff21626c4797c6d036099f0b459e816aa"
+
+[[entry]]
+path = "symbols/land-lion.4.toml"
+sha256 = "616cc5bbdfb1291403648460614d21aea39b519c6d6306e8d97fb94c926ab84f"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 282, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "210cf79e3a070001c0348fd7614eca5ff21626c4797c6d036099f0b459e816aa"
+
+[[entry]]
+path = "symbols/land-llama.1.toml"
+sha256 = "ab352c174ade75fb012c23cd7ddd4c4bc6180b7d7974a0aa8624c5bcaee22f70"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 283, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "571da1dbeb40cbd4ef455f9dcafe8d9ce389a439bf06a4fac6a229d37b2b3520"
+
+[[entry]]
+path = "symbols/land-llama.2.toml"
+sha256 = "2c1206c2895e4a1479017004106ea903269bae80979b9816ed6df3fa3d9e6383"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 284, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "571da1dbeb40cbd4ef455f9dcafe8d9ce389a439bf06a4fac6a229d37b2b3520"
+
+[[entry]]
+path = "symbols/land-llama.3.toml"
+sha256 = "7c7346ce98e7e5d17ab2c92d6bb22cbc5482fba81ed2aa6ff273493804c7a98b"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 285, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "571da1dbeb40cbd4ef455f9dcafe8d9ce389a439bf06a4fac6a229d37b2b3520"
+
+[[entry]]
+path = "symbols/land-llama.4.toml"
+sha256 = "fb1e27ff67fa33a3c80417026f6393ef147ba74742f3cf5f718f05103978dc6f"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 286, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "571da1dbeb40cbd4ef455f9dcafe8d9ce389a439bf06a4fac6a229d37b2b3520"
+
+[[entry]]
+path = "symbols/land-penguin.1.toml"
+sha256 = "ea5db3df2d082655fd5f8183ee59265b479bd99bc6d8b2e6c5ae3475bcc7172e"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 287, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "0033bd1e5e6cc8133e38d3baaa2f59d3e0db9b1675f0c45f3d89155506aa9aed"
+
+[[entry]]
+path = "symbols/land-penguin.2.toml"
+sha256 = "7f092691ef64a982e58c3fb02be15bbc489c5b8fb58a84eb85c9a0d1c1c87d6a"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 288, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "0033bd1e5e6cc8133e38d3baaa2f59d3e0db9b1675f0c45f3d89155506aa9aed"
+
+[[entry]]
+path = "symbols/land-penguin.3.toml"
+sha256 = "f33ec319beaad423e9bf66c36c6a2466d6727791fc247ff8016688316d02517d"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 289, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "0033bd1e5e6cc8133e38d3baaa2f59d3e0db9b1675f0c45f3d89155506aa9aed"
+
+[[entry]]
+path = "symbols/land-penguin.4.toml"
+sha256 = "019d695930edb8a81817dfc68c8a4f098b0ca072f7658a4235f09f2e18f3131c"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 290, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "0033bd1e5e6cc8133e38d3baaa2f59d3e0db9b1675f0c45f3d89155506aa9aed"
+
+[[entry]]
+path = "symbols/land-stag.1.toml"
+sha256 = "be8145ff9082d1cffc6023555acaaeb11290c1de4143adda30788339e5fdeec0"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 291, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "dd067da51ef17f3660db8325e7b634f9b67de1754a8ab38d82bd4087eba28adb"
+
+[[entry]]
+path = "symbols/land-stag.2.toml"
+sha256 = "ee797c5a6d004dcbd93d0ed40984ec4502c2a1d3c7399976c8d007126794d189"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 292, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "dd067da51ef17f3660db8325e7b634f9b67de1754a8ab38d82bd4087eba28adb"
+
+[[entry]]
+path = "symbols/land-stag.3.toml"
+sha256 = "4e52be2dad0fc73b687fb910513b8d80857bd24b350dafbc53eac5f49d6f66bc"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 293, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "dd067da51ef17f3660db8325e7b634f9b67de1754a8ab38d82bd4087eba28adb"
+
+[[entry]]
+path = "symbols/land-stag.4.toml"
+sha256 = "bd3b276c20aaa0d8d48963f045e0155eed64332f77d15457765380d05a80ec0a"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 294, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "dd067da51ef17f3660db8325e7b634f9b67de1754a8ab38d82bd4087eba28adb"
+
+[[entry]]
+path = "symbols/lighthouse.1.toml"
+sha256 = "eeda3eade2ce27c625c1604f2a0756bafc3d3b3423825ca105b4a26399fe6415"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 247, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "d486f12f5d4590f9c840f31c83102dd8efb895993b96f4ad92199cc3860fadb8"
+
+[[entry]]
+path = "symbols/lighthouse.2.toml"
+sha256 = "dd671ee27585a0aa3cc3a244df83381c5ec9fdba20cdee9ec044bc9d0f69a027"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 248, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "d486f12f5d4590f9c840f31c83102dd8efb895993b96f4ad92199cc3860fadb8"
+
+[[entry]]
+path = "symbols/lighthouse.3.toml"
+sha256 = "749728d46cdf108a434384daa59fadae5ac524b067d4a21b1c9c19fc8780864b"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 249, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "d486f12f5d4590f9c840f31c83102dd8efb895993b96f4ad92199cc3860fadb8"
+
+[[entry]]
+path = "symbols/lighthouse.4.toml"
+sha256 = "dbe9f9d6712e0d4c98b893c2598681f087b1db0e140ebfaeffd1c75b602a1afe"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 250, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "d486f12f5d4590f9c840f31c83102dd8efb895993b96f4ad92199cc3860fadb8"
+
+[[entry]]
+path = "symbols/loose-hamlet.10.toml"
+sha256 = "10f0504e41a2c663fb97943248b1ed147aa8eba309c26b2e4270363b055656a9"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 148, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 10, version = 1 }
+params_sha256 = "87574e2d2ae7d192a07d9936bb3f13b3a5ce7cd7cfc6a92f89c560b63c03f034"
+
+[[entry]]
+path = "symbols/loose-hamlet.7.toml"
+sha256 = "bf94c5a3412b99029d2ff8e630755bf1d90ca09f4a3e8ce45973a61204ae40b2"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 145, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 7, version = 1 }
+params_sha256 = "87574e2d2ae7d192a07d9936bb3f13b3a5ce7cd7cfc6a92f89c560b63c03f034"
+
+[[entry]]
+path = "symbols/loose-hamlet.8.toml"
+sha256 = "5bd705d52846bf6558f9addc43e5d81810794cfab356a0c63caea26ae76b23f4"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 146, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 8, version = 1 }
+params_sha256 = "87574e2d2ae7d192a07d9936bb3f13b3a5ce7cd7cfc6a92f89c560b63c03f034"
+
+[[entry]]
+path = "symbols/loose-hamlet.9.toml"
+sha256 = "68b8adceef347f4153f79bd116bbc063e7d38ef8b9ac58a792fc56e0e1e44df7"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 147, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 9, version = 1 }
+params_sha256 = "87574e2d2ae7d192a07d9936bb3f13b3a5ce7cd7cfc6a92f89c560b63c03f034"
+
+[[entry]]
+path = "symbols/loose-town.1.toml"
+sha256 = "02526b8cde8063602c92fac4bf2092882ff4ea1cebd97bc5e770bb9d58e49760"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 149, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "6449586e6507ba1b4f5403d0fb337bb283f41bbb94d5da9b4b799ae8be9ba896"
+
+[[entry]]
+path = "symbols/loose-town.2.toml"
+sha256 = "c7ae2d69760bf1993c5bc1b32391fefbe3f0d3b717a7eef8536eb82558495be0"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 150, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "6449586e6507ba1b4f5403d0fb337bb283f41bbb94d5da9b4b799ae8be9ba896"
+
+[[entry]]
+path = "symbols/loose-town.3.toml"
+sha256 = "c0b4b09505fe27607448b8e63517ae787d39a5325cf5f9fb5df9de2e0d44c448"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 151, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "6449586e6507ba1b4f5403d0fb337bb283f41bbb94d5da9b4b799ae8be9ba896"
+
+[[entry]]
+path = "symbols/loose-town.4.toml"
+sha256 = "415730f075d3424fa3ba3b4ce9d9c659b088cd535fd74549fce5c17afabc3aad"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 152, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "6449586e6507ba1b4f5403d0fb337bb283f41bbb94d5da9b4b799ae8be9ba896"
+
+[[entry]]
+path = "symbols/loose-village.4.toml"
+sha256 = "ba68f485f871cdf4111ad2e9e692221b8c40ccdf4c994f1d193db77200c65af4"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 153, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "15cb77afe6b1c50394b88245cc872da9ea547c16e55334a9b89636155020b093"
+
+[[entry]]
+path = "symbols/loose-village.5.toml"
+sha256 = "09365ecf132c4d0273030e647ed4e8a785a1391e6d54bee0af0627f9dfffaa97"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 154, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 5, version = 1 }
+params_sha256 = "15cb77afe6b1c50394b88245cc872da9ea547c16e55334a9b89636155020b093"
+
+[[entry]]
+path = "symbols/loose-village.6.toml"
+sha256 = "637ab74afb82b2dc9c6479085402083b7d19f32e49ee04e8148b5499ad9035c0"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 155, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 6, version = 1 }
+params_sha256 = "15cb77afe6b1c50394b88245cc872da9ea547c16e55334a9b89636155020b093"
+
+[[entry]]
+path = "symbols/loose-village.7.toml"
+sha256 = "2657cdcf967a560b1a5f2b923333f94afe35a9514f3f51145f4af585bc719d60"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 156, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 7, version = 1 }
+params_sha256 = "15cb77afe6b1c50394b88245cc872da9ea547c16e55334a9b89636155020b093"
+
+[[entry]]
+path = "symbols/low-mountain-fine.1.toml"
+sha256 = "4aab1e836c250cdf1ba3eb0ed15a2e85edd77993a3141c0706233106d6f6b7af"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 386, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "8cbb8238df69980f474f3b3ef3602d53aa3c6a0030e7a979b55259157369bdde"
+
+[[entry]]
+path = "symbols/low-mountain-fine.2.toml"
+sha256 = "5ffbb4adca26109a3b7dbc93753ea1e8d76c59a741095ca68e7a3f7e0cf96b44"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 387, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "8cbb8238df69980f474f3b3ef3602d53aa3c6a0030e7a979b55259157369bdde"
+
+[[entry]]
+path = "symbols/low-mountain-fine.3.toml"
+sha256 = "81d4fd763c625ed00e4c00df30670b6070aba3d4f5888c02d148ba4b864bfaa2"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 388, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "8cbb8238df69980f474f3b3ef3602d53aa3c6a0030e7a979b55259157369bdde"
+
+[[entry]]
+path = "symbols/low-mountain-fine.4.toml"
+sha256 = "74176f9d8b48e6f68235fa1bb47475c48ae5ad1d475da236c7972f130d54bc51"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 389, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "8cbb8238df69980f474f3b3ef3602d53aa3c6a0030e7a979b55259157369bdde"
+
+[[entry]]
+path = "symbols/low-mountain-fine.5.toml"
+sha256 = "6f4d525bd2b5e1b9eb3ea3f13026618d129572a12013d82adf81abc5e417e5ed"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 390, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 5, version = 1 }
+params_sha256 = "8cbb8238df69980f474f3b3ef3602d53aa3c6a0030e7a979b55259157369bdde"
+
+[[entry]]
+path = "symbols/low-mountain-fine.6.toml"
+sha256 = "17a5eae61387e2989522aa44053d9fdc6f4cbcaeaca66cef9dc225666b2d563e"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 391, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 6, version = 1 }
+params_sha256 = "8cbb8238df69980f474f3b3ef3602d53aa3c6a0030e7a979b55259157369bdde"
+
+[[entry]]
+path = "symbols/low-mountain-hatched.1.toml"
+sha256 = "e972a0882d9d5b74cdb685b3b1d2405201687031b67ee365df42f3c325705f42"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 224, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "5127e2a2c22aeeb3942e4b78463e8291e8e2a768332a8e94f857d9e6cef29dc1"
+
+[[entry]]
+path = "symbols/low-mountain-hatched.2.toml"
+sha256 = "9904021a2872f4110a31246095acd273c74900ab0c85bb7b100c451c35b7a721"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 225, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "5127e2a2c22aeeb3942e4b78463e8291e8e2a768332a8e94f857d9e6cef29dc1"
+
+[[entry]]
+path = "symbols/low-mountain-hatched.3.toml"
+sha256 = "cb02bf3dbcfa27507863440c0e3b4db76a5da480d22f8acc334e361b25309e73"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 226, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "5127e2a2c22aeeb3942e4b78463e8291e8e2a768332a8e94f857d9e6cef29dc1"
+
+[[entry]]
+path = "symbols/low-mountain-hatched.4.toml"
+sha256 = "96e9261bbade64d6aa389e6ea26550d9f621af2816da31c2e4e87e8b5ae92b35"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 227, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "5127e2a2c22aeeb3942e4b78463e8291e8e2a768332a8e94f857d9e6cef29dc1"
+
+[[entry]]
+path = "symbols/low-mountain-hatched.5.toml"
+sha256 = "31dd925df85b50d4d9c992527ec2635f7eee09a0b5097ba598b8cf76dace89de"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 228, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 5, version = 1 }
+params_sha256 = "5127e2a2c22aeeb3942e4b78463e8291e8e2a768332a8e94f857d9e6cef29dc1"
+
+[[entry]]
+path = "symbols/low-mountain-hatched.6.toml"
+sha256 = "222497ca5bfa3d6c21f35b4e9465afab6484c276e66ccea9acc66ea9cb20322d"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 229, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 6, version = 1 }
+params_sha256 = "5127e2a2c22aeeb3942e4b78463e8291e8e2a768332a8e94f857d9e6cef29dc1"
+
+[[entry]]
+path = "symbols/low-mountain-more.1.toml"
+sha256 = "b0e1b2b444290ea2f0d1232d6b31321b47852c6104af1d0cec10edf149ac8940"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 11
+receipt = { id = 196, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "951e40ceddfef37f7590ad1ad61a6cfc29143a1cc4504e1c20246792ab5e5e59"
+
+[[entry]]
+path = "symbols/low-mountain-more.2.toml"
+sha256 = "773eb23cbac72f6986818fd4cbb2b010497ad48f8d5122a77c47b37ab1e16245"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 11
+receipt = { id = 197, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "951e40ceddfef37f7590ad1ad61a6cfc29143a1cc4504e1c20246792ab5e5e59"
+
+[[entry]]
+path = "symbols/low-mountain-more.3.toml"
+sha256 = "e25e51cd652d20e0e9a6f1b8a6ca7ae0ef802dbc5390234140d553e4687360d6"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 11
+receipt = { id = 198, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "951e40ceddfef37f7590ad1ad61a6cfc29143a1cc4504e1c20246792ab5e5e59"
+
+[[entry]]
+path = "symbols/low-mountain-more.4.toml"
+sha256 = "edbb5fe604a0a82afd0b0978389d7fa40077719c869594d968df90afd668b08b"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 11
+receipt = { id = 199, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "951e40ceddfef37f7590ad1ad61a6cfc29143a1cc4504e1c20246792ab5e5e59"
+
+[[entry]]
+path = "symbols/low-mountain-more.5.toml"
+sha256 = "2aee77d732fbd42906a4f9e707332d2a634fe76ed47e283e57d86b606046fa06"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 11
+receipt = { id = 200, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 5, version = 1 }
+params_sha256 = "951e40ceddfef37f7590ad1ad61a6cfc29143a1cc4504e1c20246792ab5e5e59"
+
+[[entry]]
+path = "symbols/low-mountain-more.6.toml"
+sha256 = "aa6a891e2d06efa9645704fabf14010ecacb54073ff9bd62351b752ad220b029"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 11
+receipt = { id = 201, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 6, version = 1 }
+params_sha256 = "951e40ceddfef37f7590ad1ad61a6cfc29143a1cc4504e1c20246792ab5e5e59"
+
+[[entry]]
+path = "symbols/low-mountain-short.1.toml"
+sha256 = "6f6bf19c70395cfd2603da594a25c4207b88dbb1cab221db9c1cf90b3c4253ab"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+receipt = { id = 397, on = "2026-12-25" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "78ffc177f609aa70460aace619f289974e16d3500b4286011d97a68189268027"
+
+[[entry]]
+path = "symbols/low-mountain-short.2.toml"
+sha256 = "842e1a47d54282ff24efe80f57183a9638651a535f836c576c83b0d759a8ef0c"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+receipt = { id = 398, on = "2026-12-25" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "78ffc177f609aa70460aace619f289974e16d3500b4286011d97a68189268027"
+
+[[entry]]
+path = "symbols/low-mountain-short.3.toml"
+sha256 = "fd771c5dbec441f857e5f91ba925b889bf4dffa9bac73b1024f6a605ef9cf4fe"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+receipt = { id = 399, on = "2026-12-25" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "78ffc177f609aa70460aace619f289974e16d3500b4286011d97a68189268027"
+
+[[entry]]
+path = "symbols/low-mountain-short.4.toml"
+sha256 = "15854f6c533165b911ce857e3c98fd0e29277cbc1feea523ab9fc90434916fdf"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+receipt = { id = 400, on = "2026-12-25" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "78ffc177f609aa70460aace619f289974e16d3500b4286011d97a68189268027"
+
+[[entry]]
+path = "symbols/low-mountain-short.6.toml"
+sha256 = "d3aad846a4eca14296a0b1feeee1c4371a86c2a98f2e86eefcdd66a041938298"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+receipt = { id = 401, on = "2026-12-25" }
+generator = { id = "pencil.vale", seed = 6, version = 1 }
+params_sha256 = "78ffc177f609aa70460aace619f289974e16d3500b4286011d97a68189268027"
+
+[[entry]]
+path = "symbols/low-mountain-short.8.toml"
+sha256 = "63d9b4258307bb88f85d6ece0dff23c843be92efb60e65faf5427f34f45bcd7e"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+receipt = { id = 402, on = "2026-12-25" }
+generator = { id = "pencil.vale", seed = 8, version = 1 }
+params_sha256 = "78ffc177f609aa70460aace619f289974e16d3500b4286011d97a68189268027"
+
+[[entry]]
+path = "symbols/low-mountain.1.toml"
+sha256 = "aefc594da83ffd2aa02591c9472041bc6207dd3886d5fff42ad51ab4d683045f"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 9
+receipt = { id = 132, on = "2026-12-21" }
+generator = { id = "pencil.massif", seed = 1, version = 1 }
+params_sha256 = "d05bde86a790ac2274bd14fc699e7b8e28948e143dd2896534a51a65ab265bf6"
+
+[[entry]]
+path = "symbols/low-mountain.2.toml"
+sha256 = "8bf9a7dadc1e57e93314439cba4bf34ef9ddbd609b579759dd20453f18e527d4"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 9
+receipt = { id = 133, on = "2026-12-21" }
+generator = { id = "pencil.massif", seed = 2, version = 1 }
+params_sha256 = "d05bde86a790ac2274bd14fc699e7b8e28948e143dd2896534a51a65ab265bf6"
+
+[[entry]]
+path = "symbols/low-mountain.3.toml"
+sha256 = "21e7c73f5da6b7d5e95ee2d390ec1a50c78cfdb1c3f619fd402fc3bd4bf186c2"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 9
+receipt = { id = 134, on = "2026-12-21" }
+generator = { id = "pencil.massif", seed = 3, version = 1 }
+params_sha256 = "d05bde86a790ac2274bd14fc699e7b8e28948e143dd2896534a51a65ab265bf6"
+
+[[entry]]
+path = "symbols/low-mountain.4.toml"
+sha256 = "b9bd4e6af4413be4e89084e73a757cea5be9f5908f7fa9ed0636feecfb9f102a"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 9
+receipt = { id = 135, on = "2026-12-21" }
+generator = { id = "pencil.massif", seed = 4, version = 1 }
+params_sha256 = "d05bde86a790ac2274bd14fc699e7b8e28948e143dd2896534a51a65ab265bf6"
+
+[[entry]]
+path = "symbols/marsh.1.toml"
+sha256 = "0cc6b559720e7db536db5ffae7d8ab36ed7875ebf06f585ad07d433602ffa7ba"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 9
+receipt = { id = 112, on = "2026-12-21" }
+generator = { id = "pencil.wayside", seed = 1, version = 1 }
+params_sha256 = "8abb09cddd3139c04ae817473c7cc25d588ecd546f330468b4b17bbd5f9a97a3"
+
+[[entry]]
+path = "symbols/marsh.2.toml"
+sha256 = "e0045206cce8c8b2ac9f53fe6bc735118433e6d2055749561e32239dcc07ac7d"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 9
+receipt = { id = 113, on = "2026-12-21" }
+generator = { id = "pencil.wayside", seed = 2, version = 1 }
+params_sha256 = "8abb09cddd3139c04ae817473c7cc25d588ecd546f330468b4b17bbd5f9a97a3"
+
+[[entry]]
+path = "symbols/marsh.3.toml"
+sha256 = "9ccee7913facdad63efd2b4b182233c03bb3758a171fc211d853bd05dce497f1"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 9
+receipt = { id = 114, on = "2026-12-21" }
+generator = { id = "pencil.wayside", seed = 3, version = 1 }
+params_sha256 = "8abb09cddd3139c04ae817473c7cc25d588ecd546f330468b4b17bbd5f9a97a3"
+
+[[entry]]
+path = "symbols/marsh.4.toml"
+sha256 = "451bc63c20833e39af6c154f555a0beee2960e34f4569acebfed6cdbb34567c9"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 9
+receipt = { id = 115, on = "2026-12-21" }
+generator = { id = "pencil.wayside", seed = 4, version = 1 }
+params_sha256 = "8abb09cddd3139c04ae817473c7cc25d588ecd546f330468b4b17bbd5f9a97a3"
+
+[[entry]]
+path = "symbols/marsh.5.toml"
+sha256 = "c6b2cbdb7659ed863f6a79e35767ea67f4d2dfd37f5c59d2bd68822ba23bfd5e"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 9
+receipt = { id = 116, on = "2026-12-21" }
+generator = { id = "pencil.wayside", seed = 5, version = 1 }
+params_sha256 = "8abb09cddd3139c04ae817473c7cc25d588ecd546f330468b4b17bbd5f9a97a3"
+
+[[entry]]
+path = "symbols/marsh.6.toml"
+sha256 = "7a95497657807c0e850ac45ffca8ea424f150bfb227d569ee5909ff95b19c90f"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 9
+receipt = { id = 117, on = "2026-12-21" }
+generator = { id = "pencil.wayside", seed = 6, version = 1 }
+params_sha256 = "8abb09cddd3139c04ae817473c7cc25d588ecd546f330468b4b17bbd5f9a97a3"
+
+[[entry]]
+path = "symbols/mountain.1.toml"
+sha256 = "10cda6758f6dfb8023de4aedad7c04e87b0d31fac7b304be9292b5a1aa60edcd"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 1
+receipt = { id = 37, on = "2026-11-29" }
+generator = { id = "pencil.mountain", seed = 1, version = 1 }
+params_sha256 = "59d7ac09bed25fed7d0aa27a0acea3246498f1cd01e9044e1eda4bf29b0ef827"
+
+[[entry]]
+path = "symbols/mountain.2.toml"
+sha256 = "b17ccc3a03f772ca07e711ba990563cec4a925df97cd9cd1d342253c83b56e6d"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 1
+receipt = { id = 38, on = "2026-11-29" }
+generator = { id = "pencil.mountain", seed = 2, version = 1 }
+params_sha256 = "59d7ac09bed25fed7d0aa27a0acea3246498f1cd01e9044e1eda4bf29b0ef827"
+
+[[entry]]
+path = "symbols/mountain.3.toml"
+sha256 = "12b511ecdfe0a07e7645072756720913b37af4db05bf6ebe2b625a2c2f61b2b8"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 1
+receipt = { id = 39, on = "2026-11-29" }
+generator = { id = "pencil.mountain", seed = 3, version = 1 }
+params_sha256 = "59d7ac09bed25fed7d0aa27a0acea3246498f1cd01e9044e1eda4bf29b0ef827"
+
+[[entry]]
+path = "symbols/mountain.4.toml"
+sha256 = "ce795cb9e3719b6ec3ee6f2ebceea99c9c99fafb72ac85bd0704d48c5b89ae1e"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 1
+receipt = { id = 40, on = "2026-11-29" }
+generator = { id = "pencil.mountain", seed = 4, version = 1 }
+params_sha256 = "59d7ac09bed25fed7d0aa27a0acea3246498f1cd01e9044e1eda4bf29b0ef827"
+
+[[entry]]
+path = "symbols/open-broadleaf.1.toml"
+sha256 = "5754d0129d427a9518c4befeac9985b365e834bf8aaea07a1233ee202d10d76e"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 169, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "cd7cf0cb9680f0b413cfa9c6ef76706f1cf5ee9a55ff08ac101aeaf00b48f168"
+
+[[entry]]
+path = "symbols/open-broadleaf.2.toml"
+sha256 = "6f6746442145b84dc69685be3500ed7d8ecc8174fb6eed3ca8dc456f71ebacaa"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 170, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "cd7cf0cb9680f0b413cfa9c6ef76706f1cf5ee9a55ff08ac101aeaf00b48f168"
+
+[[entry]]
+path = "symbols/open-broadleaf.3.toml"
+sha256 = "275a128e83dc155e5e100a691d2f44fa4b90de7d3178d1386e80dd3f0b28ea36"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 171, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "cd7cf0cb9680f0b413cfa9c6ef76706f1cf5ee9a55ff08ac101aeaf00b48f168"
+
+[[entry]]
+path = "symbols/open-broadleaf.4.toml"
+sha256 = "a43252523ea0b45e795de710f48d3b17ffc3863c6be7a772cbbda78e9a84f506"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 172, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "cd7cf0cb9680f0b413cfa9c6ef76706f1cf5ee9a55ff08ac101aeaf00b48f168"
+
+[[entry]]
+path = "symbols/pine.1.toml"
+sha256 = "0902750ed376dff6ee26f2957d7acf6576bc9fb2283eec087f0d49143cfcfb22"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 392, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "9b311ac3287fae013d11e982aedb1d1b4c636c813d36d5fe8bfe6bd1e8afb310"
+
+[[entry]]
+path = "symbols/pine.2.toml"
+sha256 = "1c6944660e62a72a6d68fb4e8ef391f25eb1372a0d232e05d7ac79bbd6a59229"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 393, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "9b311ac3287fae013d11e982aedb1d1b4c636c813d36d5fe8bfe6bd1e8afb310"
+
+[[entry]]
+path = "symbols/pine.3.toml"
+sha256 = "301adfe8e43f472498cf3aecc1808ec6c4c6af9914d72566bb90015b8b57721b"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 394, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "9b311ac3287fae013d11e982aedb1d1b4c636c813d36d5fe8bfe6bd1e8afb310"
+
+[[entry]]
+path = "symbols/pine.4.toml"
+sha256 = "fa3c53562a5a3b8c10cfe83195443c3c1cd8ac94af39d276183c51b896774d6c"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 13
+receipt = { id = 395, on = "2026-12-23" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "9b311ac3287fae013d11e982aedb1d1b4c636c813d36d5fe8bfe6bd1e8afb310"
+
+[[entry]]
+path = "symbols/plain.1.toml"
+sha256 = "98ca9e3ed4068ca7858cafa4f7056d495c51a6e48f4e95b8b2768ad0e9d79572"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 9
+receipt = { id = 118, on = "2026-12-21" }
+generator = { id = "pencil.wayside", seed = 1, version = 1 }
+params_sha256 = "6dd926ddc36636b7c18c0d5525396dc772b49b8052008243c680911d04e61f9e"
+
+[[entry]]
+path = "symbols/plain.2.toml"
+sha256 = "d4558d0043c0ed4496ca389009eac67dd49ed3cb4e030f3eebe733c2c9a54313"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 9
+receipt = { id = 119, on = "2026-12-21" }
+generator = { id = "pencil.wayside", seed = 2, version = 1 }
+params_sha256 = "6dd926ddc36636b7c18c0d5525396dc772b49b8052008243c680911d04e61f9e"
+
+[[entry]]
+path = "symbols/plain.3.toml"
+sha256 = "363aa49870a287e7967d14231fb7871a508cdf1ce5c08cc8da6ef7b0af46b6b3"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 9
+receipt = { id = 120, on = "2026-12-21" }
+generator = { id = "pencil.wayside", seed = 3, version = 1 }
+params_sha256 = "6dd926ddc36636b7c18c0d5525396dc772b49b8052008243c680911d04e61f9e"
+
+[[entry]]
+path = "symbols/plain.4.toml"
+sha256 = "640ba95424588f03add0cdd1b9c26ad7edf625d35c8e67605455ee0a20a9c50b"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 9
+receipt = { id = 121, on = "2026-12-21" }
+generator = { id = "pencil.wayside", seed = 4, version = 1 }
+params_sha256 = "6dd926ddc36636b7c18c0d5525396dc772b49b8052008243c680911d04e61f9e"
+
+[[entry]]
+path = "symbols/plain.5.toml"
+sha256 = "f7ac06f14634c39b1b0ff1e081529b1e03d3d3d61efb12869e12910ac4a36b45"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 9
+receipt = { id = 122, on = "2026-12-21" }
+generator = { id = "pencil.wayside", seed = 5, version = 1 }
+params_sha256 = "6dd926ddc36636b7c18c0d5525396dc772b49b8052008243c680911d04e61f9e"
+
+[[entry]]
+path = "symbols/plain.6.toml"
+sha256 = "9114a80f23106fca68e13735a1ed86e8d03adc657d7d632446dd2958caf7d678"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 9
+receipt = { id = 123, on = "2026-12-21" }
+generator = { id = "pencil.wayside", seed = 6, version = 1 }
+params_sha256 = "6dd926ddc36636b7c18c0d5525396dc772b49b8052008243c680911d04e61f9e"
+
+[[entry]]
+path = "symbols/port.1.toml"
+sha256 = "c552c6cec1238c95cde480b94b867e50678e7255425edd72695f10611de453ee"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 5
+receipt = { id = 71, on = "2026-12-17" }
+generator = { id = "pencil.landmark", seed = 1, version = 1 }
+params_sha256 = "521ff029394930e64290093405347ef0dcbb4afe5a8fcf146ed1e739e4c15aed"
+
+[[entry]]
+path = "symbols/port.2.toml"
+sha256 = "00f7a1909e9a2e1edeccf46ea154f64a8089b5765c01bad99dc56d73b2cd8b7f"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 5
+receipt = { id = 72, on = "2026-12-17" }
+generator = { id = "pencil.landmark", seed = 2, version = 1 }
+params_sha256 = "521ff029394930e64290093405347ef0dcbb4afe5a8fcf146ed1e739e4c15aed"
+
+[[entry]]
+path = "symbols/port.3.toml"
+sha256 = "64ec30b66fcbb6ee5924ec98773aa878359cdd3518d534b1348f2b276768c790"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 5
+receipt = { id = 73, on = "2026-12-17" }
+generator = { id = "pencil.landmark", seed = 3, version = 1 }
+params_sha256 = "521ff029394930e64290093405347ef0dcbb4afe5a8fcf146ed1e739e4c15aed"
+
+[[entry]]
+path = "symbols/port.4.toml"
+sha256 = "e177885a50fd632dea4edb9e7f984e25edb952c6b5c26d3609d9ae025e61ee86"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 5
+receipt = { id = 74, on = "2026-12-17" }
+generator = { id = "pencil.landmark", seed = 4, version = 1 }
+params_sha256 = "521ff029394930e64290093405347ef0dcbb4afe5a8fcf146ed1e739e4c15aed"
+
+[[entry]]
+path = "symbols/pyramid.1.toml"
+sha256 = "a16d50232aef56527ab94b151aa0e96e1727f450b93ef2c6374735964262294f"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 251, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "1fa1e1d706a7a4bcc18e18202f38bd79f058cca274dbee418fdeb1524b7a6cc4"
+
+[[entry]]
+path = "symbols/pyramid.2.toml"
+sha256 = "2584753a199d8180c6310e7f15f2bc61cc72e38766531c4a607d95ea36cff209"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 252, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "1fa1e1d706a7a4bcc18e18202f38bd79f058cca274dbee418fdeb1524b7a6cc4"
+
+[[entry]]
+path = "symbols/pyramid.3.toml"
+sha256 = "1bf1c57574b240751b3b63b31428adda5f5946d1715a4ff045e5ef94a0fb284f"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 253, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "1fa1e1d706a7a4bcc18e18202f38bd79f058cca274dbee418fdeb1524b7a6cc4"
+
+[[entry]]
+path = "symbols/pyramid.4.toml"
+sha256 = "9d81406f1fae4c31355ad533c3ee9ed537bdd644c1ab418ce12ce97a3186b190"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 254, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "1fa1e1d706a7a4bcc18e18202f38bd79f058cca274dbee418fdeb1524b7a6cc4"
+
+[[entry]]
+path = "symbols/range-left.1.toml"
+sha256 = "dbb358898dae628510dfc6951603015ed315b683a7a9f554dee73051d9fd7215"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 1
+receipt = { id = 41, on = "2026-11-29" }
+generator = { id = "pencil.range", seed = 1, version = 1 }
+params_sha256 = "9d1a423cba960582d8cb2929daea37fd53a97bbc92f1e92b52c383057cdcb978"
+
+[[entry]]
+path = "symbols/range-left.2.toml"
+sha256 = "ae221b52e119770db54b1786861c49e5fe2d1041f09dfa30b8223af00b02d555"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 1
+receipt = { id = 42, on = "2026-11-29" }
+generator = { id = "pencil.range", seed = 2, version = 1 }
+params_sha256 = "9d1a423cba960582d8cb2929daea37fd53a97bbc92f1e92b52c383057cdcb978"
+
+[[entry]]
+path = "symbols/range-left.3.toml"
+sha256 = "63591b43eb1860ea7a7757eeb95c71189f26f0ec9b293de76891db40a83dcabe"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 1
+receipt = { id = 43, on = "2026-11-29" }
+generator = { id = "pencil.range", seed = 3, version = 1 }
+params_sha256 = "9d1a423cba960582d8cb2929daea37fd53a97bbc92f1e92b52c383057cdcb978"
+
+[[entry]]
+path = "symbols/range-left.4.toml"
+sha256 = "4cf28be2d1f93909a7fc601656575a662569e9f625861962b003655f8e2c4b79"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 1
+receipt = { id = 44, on = "2026-11-29" }
+generator = { id = "pencil.range", seed = 4, version = 1 }
+params_sha256 = "9d1a423cba960582d8cb2929daea37fd53a97bbc92f1e92b52c383057cdcb978"
+
+[[entry]]
+path = "symbols/range-middle.1.toml"
+sha256 = "fa87b602151601810044b8ee976fc03f2c34df10cc634985834643652597f0de"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 1
+receipt = { id = 45, on = "2026-11-29" }
+generator = { id = "pencil.range", seed = 1, version = 1 }
+params_sha256 = "cdf4a9454244864e9b8a39be1f56ed5fa3df56ddab3b3e26d1bd217f585e8c02"
+
+[[entry]]
+path = "symbols/range-middle.2.toml"
+sha256 = "cbac201c56b5b34b658d912736c15abc7decc47ce21abecfa2855e2ba8f13a3e"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 1
+receipt = { id = 46, on = "2026-11-29" }
+generator = { id = "pencil.range", seed = 2, version = 1 }
+params_sha256 = "cdf4a9454244864e9b8a39be1f56ed5fa3df56ddab3b3e26d1bd217f585e8c02"
+
+[[entry]]
+path = "symbols/range-middle.3.toml"
+sha256 = "4132112c653e7b291462557a5fe4ad1118878d084ae3cb1ac435b5a626836668"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 1
+receipt = { id = 47, on = "2026-11-29" }
+generator = { id = "pencil.range", seed = 3, version = 1 }
+params_sha256 = "cdf4a9454244864e9b8a39be1f56ed5fa3df56ddab3b3e26d1bd217f585e8c02"
+
+[[entry]]
+path = "symbols/range-middle.4.toml"
+sha256 = "f61e56b1b4b51d12641873c24df0a0d15b50a637d4b8ee1f657ce02158df34d6"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 1
+receipt = { id = 48, on = "2026-11-29" }
+generator = { id = "pencil.range", seed = 4, version = 1 }
+params_sha256 = "cdf4a9454244864e9b8a39be1f56ed5fa3df56ddab3b3e26d1bd217f585e8c02"
+
+[[entry]]
+path = "symbols/range-right.1.toml"
+sha256 = "7924b3bb8ae3d2f38cea14e0b044f071ac9eec00c66f788b6391187bf33834ca"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 1
+receipt = { id = 49, on = "2026-11-29" }
+generator = { id = "pencil.range", seed = 1, version = 1 }
+params_sha256 = "4d47b3e823b8d349d6c251deb3f37fa746a9caa23a88ccbbaec773b0b5bd0ad7"
+
+[[entry]]
+path = "symbols/range-right.2.toml"
+sha256 = "377fd2561ba3cd765757a6a7066c5ec159bbd7fcb3873f5b15fe1236f0184e29"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 1
+receipt = { id = 50, on = "2026-11-29" }
+generator = { id = "pencil.range", seed = 2, version = 1 }
+params_sha256 = "4d47b3e823b8d349d6c251deb3f37fa746a9caa23a88ccbbaec773b0b5bd0ad7"
+
+[[entry]]
+path = "symbols/range-right.3.toml"
+sha256 = "ca65efd8e572fcae0622b7d86f552fb9e37c15c5daa6ae1305ac2180b0d59bce"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 1
+receipt = { id = 51, on = "2026-11-29" }
+generator = { id = "pencil.range", seed = 3, version = 1 }
+params_sha256 = "4d47b3e823b8d349d6c251deb3f37fa746a9caa23a88ccbbaec773b0b5bd0ad7"
+
+[[entry]]
+path = "symbols/range-right.4.toml"
+sha256 = "ad174a05747bc105cd23b7870d74e81afa02fa1b598a96dd52d3ee628c90940e"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 1
+receipt = { id = 52, on = "2026-11-29" }
+generator = { id = "pencil.range", seed = 4, version = 1 }
+params_sha256 = "4d47b3e823b8d349d6c251deb3f37fa746a9caa23a88ccbbaec773b0b5bd0ad7"
+
+[[entry]]
+path = "symbols/ruin.1.toml"
+sha256 = "8c16eec5a9aa423b2f490a76a847058a6f5e8f6a3ed727ae2c9291addf167acb"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 1
+receipt = { id = 327, on = "2026-12-22" }
+generator = { id = "pencil.landmark", seed = 1, version = 1 }
+params_sha256 = "d1480673682adb9ab4884f8fe833775f0610c8925293596f897b069aea5b4254"
+
+[[entry]]
+path = "symbols/ruin.2.toml"
+sha256 = "4bb61234122f3c39baad67011246980fb88ca79c5bb85fefe5dcf15e276291b2"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 1
+receipt = { id = 328, on = "2026-12-22" }
+generator = { id = "pencil.landmark", seed = 2, version = 1 }
+params_sha256 = "d1480673682adb9ab4884f8fe833775f0610c8925293596f897b069aea5b4254"
+
+[[entry]]
+path = "symbols/ruin.3.toml"
+sha256 = "ee535bd16fe808e20a1b0abf241358c57d309d4313744a452878e4394194ce43"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 1
+receipt = { id = 329, on = "2026-12-22" }
+generator = { id = "pencil.landmark", seed = 3, version = 1 }
+params_sha256 = "d1480673682adb9ab4884f8fe833775f0610c8925293596f897b069aea5b4254"
+
+[[entry]]
+path = "symbols/ruin.4.toml"
+sha256 = "21a115ed2a1adf610a63f4edf72c210dc1b692fa3d708911dca6a59d3965f679"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 1
+receipt = { id = 330, on = "2026-12-22" }
+generator = { id = "pencil.landmark", seed = 4, version = 1 }
+params_sha256 = "d1480673682adb9ab4884f8fe833775f0610c8925293596f897b069aea5b4254"
+
+[[entry]]
+path = "symbols/sea-kraken.1.toml"
+sha256 = "1b3a8a0eb1f65da0ed101263f55fd670ad501d93d88f3ae67ba7e366707d1a26"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 212, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "8d9872eefd8a2f9056b04d55f4eaffcc22edafbe33e338eb402063c7688fefdd"
+
+[[entry]]
+path = "symbols/sea-kraken.2.toml"
+sha256 = "7277a818dfffa9cff3449f359867c814b66ceea18466fc6fb200064d4469ff01"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 213, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "8d9872eefd8a2f9056b04d55f4eaffcc22edafbe33e338eb402063c7688fefdd"
+
+[[entry]]
+path = "symbols/sea-kraken.3.toml"
+sha256 = "9f9666ed76cbf4c0b1d77a43d08b0e1b164f97b5a34d46b8bacb601bc2081d03"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 214, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "8d9872eefd8a2f9056b04d55f4eaffcc22edafbe33e338eb402063c7688fefdd"
+
+[[entry]]
+path = "symbols/sea-kraken.4.toml"
+sha256 = "ebe5e341aa04238befb7c90b7112ce7109ed3892319c318689bfd9564a3b6d6e"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 215, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "8d9872eefd8a2f9056b04d55f4eaffcc22edafbe33e338eb402063c7688fefdd"
+
+[[entry]]
+path = "symbols/sea-leviathan.1.toml"
+sha256 = "7e6501449f1dd1572feb5f940833ae3ae15306b78af184eb0db79ec994b4b018"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 216, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "c2cec2cd3ac2cad560f13738d404a3acc01bf4a2aa1e4c55c2b7e4aa64866243"
+
+[[entry]]
+path = "symbols/sea-leviathan.2.toml"
+sha256 = "95af18c8f1bd316482ac4137cf205cf1868506c460bb7e6374d16902495d28bb"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 217, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "c2cec2cd3ac2cad560f13738d404a3acc01bf4a2aa1e4c55c2b7e4aa64866243"
+
+[[entry]]
+path = "symbols/sea-leviathan.3.toml"
+sha256 = "6b7468bb068f7e9eda3a95eb21faa39b1a7915600f2e7c822a76dc932bc551db"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 218, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "c2cec2cd3ac2cad560f13738d404a3acc01bf4a2aa1e4c55c2b7e4aa64866243"
+
+[[entry]]
+path = "symbols/sea-leviathan.4.toml"
+sha256 = "b11ef6cd9abf59f6841c48ca4acac2f7441ba3aea8622344c5b6f2cea2c4d6d8"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 219, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "c2cec2cd3ac2cad560f13738d404a3acc01bf4a2aa1e4c55c2b7e4aa64866243"
+
+[[entry]]
+path = "symbols/sea-serpent.1.toml"
+sha256 = "abc01f36dbb972680379c26a2b0e65c6627fc321aebf39bff25af7e6c032af39"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 220, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "c9636565c7586ae65428dab4a020643a93f7699570fb87c1b759b09fddead074"
+
+[[entry]]
+path = "symbols/sea-serpent.2.toml"
+sha256 = "c53cf6c7f097024d05ce4770978bbf79dd799e4e3547cec4ec4f306b3ddae84b"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 221, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "c9636565c7586ae65428dab4a020643a93f7699570fb87c1b759b09fddead074"
+
+[[entry]]
+path = "symbols/sea-serpent.3.toml"
+sha256 = "7b5464a13c72c44fc2a8d40fc4276288d793a98c2370457ec1f9660e45c8b39f"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 222, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "c9636565c7586ae65428dab4a020643a93f7699570fb87c1b759b09fddead074"
+
+[[entry]]
+path = "symbols/sea-serpent.4.toml"
+sha256 = "2f4455cf4a168c4fe561f6835db54d66ee41d5b00922e3d76bd8f4e3596a67c4"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 223, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "c9636565c7586ae65428dab4a020643a93f7699570fb87c1b759b09fddead074"
+
+[[entry]]
+path = "symbols/slender-conifer.1.toml"
+sha256 = "afc6bf742465e32addb6622c9153d4a1a7a4e71dc7a68eb46d72c035e232bce7"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 230, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "9d8402efedadee510af8e06f6adef2ba10de8b3c3cec5f0fe81ab4ea1c511747"
+
+[[entry]]
+path = "symbols/slender-conifer.2.toml"
+sha256 = "319a7591a09d9cb7596df450bfb58038c67da83005e599796c4b3bb91e0dacb3"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 231, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "9d8402efedadee510af8e06f6adef2ba10de8b3c3cec5f0fe81ab4ea1c511747"
+
+[[entry]]
+path = "symbols/slender-conifer.3.toml"
+sha256 = "9afe66da5709742425b92d0a6e476e7363575803f5e5b06a886afa7fbece59d3"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 232, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "9d8402efedadee510af8e06f6adef2ba10de8b3c3cec5f0fe81ab4ea1c511747"
+
+[[entry]]
+path = "symbols/slender-conifer.4.toml"
+sha256 = "cdaa87dad9708ab4ec38dca52369242b42d29725b04afb8969b98cf13100b63f"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 233, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "9d8402efedadee510af8e06f6adef2ba10de8b3c3cec5f0fe81ab4ea1c511747"
+
+[[entry]]
+path = "symbols/soft-hill.1.toml"
+sha256 = "0b9b5f9e471d08abafca44997c537ce579074eec1edb855c118b3bfa73f565ab"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 9
+receipt = { id = 128, on = "2026-12-21" }
+generator = { id = "pencil.mound", seed = 1, version = 1 }
+params_sha256 = "7ab3205b2df9b1a6db2373d0de14728031364f4000ec153ea6b261c379b1f09f"
+
+[[entry]]
+path = "symbols/soft-hill.2.toml"
+sha256 = "f7dc0886364084defd8baaa76f663ed731c89e72eaa08a24d3b7cae5e8ebd4be"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 9
+receipt = { id = 129, on = "2026-12-21" }
+generator = { id = "pencil.mound", seed = 2, version = 1 }
+params_sha256 = "7ab3205b2df9b1a6db2373d0de14728031364f4000ec153ea6b261c379b1f09f"
+
+[[entry]]
+path = "symbols/soft-hill.3.toml"
+sha256 = "0aeba6e57770055a9b5f714bc22ef1a4d968d57a961cd41025c47d4514f18fbd"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 9
+receipt = { id = 130, on = "2026-12-21" }
+generator = { id = "pencil.mound", seed = 3, version = 1 }
+params_sha256 = "7ab3205b2df9b1a6db2373d0de14728031364f4000ec153ea6b261c379b1f09f"
+
+[[entry]]
+path = "symbols/soft-hill.4.toml"
+sha256 = "4f828ca04ce6a3757c59de9729a04e1b3bfb4b3ffbc55fda9723111cefc8ef04"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 9
+receipt = { id = 131, on = "2026-12-21" }
+generator = { id = "pencil.mound", seed = 4, version = 1 }
+params_sha256 = "7ab3205b2df9b1a6db2373d0de14728031364f4000ec153ea6b261c379b1f09f"
+
+[[entry]]
+path = "symbols/stone-ring.1.toml"
+sha256 = "91828734eddc3fee3259fbfbfa2f76fbc2644951cb8f12fb0bc7c0946da3d499"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 137, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "e1855031988898db262c0ad5ff68abf48f6cc09e591d49806369816209ed8544"
+
+[[entry]]
+path = "symbols/stone-ring.2.toml"
+sha256 = "43fec2d7219646873eae0ef64ebd0d969b3542b8f4f6cb256807ea5b7443cf2d"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 138, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "e1855031988898db262c0ad5ff68abf48f6cc09e591d49806369816209ed8544"
+
+[[entry]]
+path = "symbols/stone-ring.3.toml"
+sha256 = "de725c49c488d6c6e575b41c5495e8d299c52e8108c71a2da451182ec7cff859"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 139, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "e1855031988898db262c0ad5ff68abf48f6cc09e591d49806369816209ed8544"
+
+[[entry]]
+path = "symbols/stone-ring.4.toml"
+sha256 = "7fbcffd8e8d6ea1515f021b501d996465437c2a7acc12569613b9622d09ee417"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 140, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "e1855031988898db262c0ad5ff68abf48f6cc09e591d49806369816209ed8544"
+
+[[entry]]
+path = "symbols/stones.1.toml"
+sha256 = "7863e0f494609a0d682aa5de33c116a6cdf3d651bfa2ad03130d8e10411d2fe2"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 9
+receipt = { id = 100, on = "2026-12-21" }
+generator = { id = "pencil.wayside", seed = 1, version = 1 }
+params_sha256 = "a49295757c4307d3f0d98c99e477e6e41e8ab06946097b2e95a1b76e7b13c5ff"
+
+[[entry]]
+path = "symbols/stones.2.toml"
+sha256 = "8d6c4a46d593f85c08a4501a350631bd867a75c1f18503536d5e910aea69e109"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 9
+receipt = { id = 101, on = "2026-12-21" }
+generator = { id = "pencil.wayside", seed = 2, version = 1 }
+params_sha256 = "a49295757c4307d3f0d98c99e477e6e41e8ab06946097b2e95a1b76e7b13c5ff"
+
+[[entry]]
+path = "symbols/stones.3.toml"
+sha256 = "c06ae4c4460900d2253a2b96397e10eacc9c098e46f88d070802b92e63cd6b2c"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 9
+receipt = { id = 102, on = "2026-12-21" }
+generator = { id = "pencil.wayside", seed = 3, version = 1 }
+params_sha256 = "a49295757c4307d3f0d98c99e477e6e41e8ab06946097b2e95a1b76e7b13c5ff"
+
+[[entry]]
+path = "symbols/stones.4.toml"
+sha256 = "a6fd0e05966b6ce1aea4259df8337fd396bd22736ef9cc26c6e9a70dcfd405de"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 9
+receipt = { id = 103, on = "2026-12-21" }
+generator = { id = "pencil.wayside", seed = 4, version = 1 }
+params_sha256 = "a49295757c4307d3f0d98c99e477e6e41e8ab06946097b2e95a1b76e7b13c5ff"
+
+[[entry]]
+path = "symbols/temple-columns.1.toml"
+sha256 = "16ae1faa44aed20b3d4c6e5fa3c772e839531916f2d725f7996f9d434310abd5"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 255, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 1, version = 1 }
+params_sha256 = "255fa5815149f9ff9e7b9cbba8a6fe23177d6ad34dde270643daa1493664012a"
+
+[[entry]]
+path = "symbols/temple-columns.2.toml"
+sha256 = "5ab301519339f11a117cc5b15fedb05949022394fda6cd0a95e5e4be30df15a5"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 256, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 2, version = 1 }
+params_sha256 = "255fa5815149f9ff9e7b9cbba8a6fe23177d6ad34dde270643daa1493664012a"
+
+[[entry]]
+path = "symbols/temple-columns.3.toml"
+sha256 = "3b9ce5736dbdc6cc219fc5fcf4a35cf2be8e1c761bdf27a1b8a74e93c21415d3"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 257, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 3, version = 1 }
+params_sha256 = "255fa5815149f9ff9e7b9cbba8a6fe23177d6ad34dde270643daa1493664012a"
+
+[[entry]]
+path = "symbols/temple-columns.4.toml"
+sha256 = "851122431a9b449e1cd7d25cc0d3c9739a2840dfdfa6eb68268163cfb1edaeab"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 12
+receipt = { id = 258, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 4, version = 1 }
+params_sha256 = "255fa5815149f9ff9e7b9cbba8a6fe23177d6ad34dde270643daa1493664012a"
+
+[[entry]]
+path = "symbols/temple.1.toml"
+sha256 = "e2d85f9dddf8b8924f8ba64fb264e4e8c8cbeafe7f403f764c9ae2672ea6caf0"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 5
+receipt = { id = 335, on = "2026-12-22" }
+generator = { id = "pencil.landmark", seed = 1, version = 1 }
+params_sha256 = "51e67a1d7db2160b008aecaf2477f29c05416f163f40a5cced25e4450f5d2e99"
+
+[[entry]]
+path = "symbols/temple.2.toml"
+sha256 = "eb85ead7f989735c61f80473ff4c8556e85b1814792b127e597ec29eb80379a4"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 5
+receipt = { id = 336, on = "2026-12-22" }
+generator = { id = "pencil.landmark", seed = 2, version = 1 }
+params_sha256 = "51e67a1d7db2160b008aecaf2477f29c05416f163f40a5cced25e4450f5d2e99"
+
+[[entry]]
+path = "symbols/temple.3.toml"
+sha256 = "b49c3d7adf9b52a4e80e4670a79020a8038a73fce69ffefc8772458f9f76e195"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 5
+receipt = { id = 337, on = "2026-12-22" }
+generator = { id = "pencil.landmark", seed = 3, version = 1 }
+params_sha256 = "51e67a1d7db2160b008aecaf2477f29c05416f163f40a5cced25e4450f5d2e99"
+
+[[entry]]
+path = "symbols/temple.4.toml"
+sha256 = "090931c9cf6031e78923ae2c4c1d93cfe491b48b4e5b8f714ade8defe84f6ede"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 5
+receipt = { id = 338, on = "2026-12-22" }
+generator = { id = "pencil.landmark", seed = 4, version = 1 }
+params_sha256 = "51e67a1d7db2160b008aecaf2477f29c05416f163f40a5cced25e4450f5d2e99"
+
+[[entry]]
+path = "symbols/tents.10.toml"
+sha256 = "212465e1f665f7dd4436e0bbc1284a43471287cd8160ce22b0de92ab7ca07525"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 141, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 10, version = 1 }
+params_sha256 = "6f21f0c4f48de15489f5e6919b44c87bcc945f26ad4353ea94911782bf8ec8ef"
+
+[[entry]]
+path = "symbols/tents.11.toml"
+sha256 = "66f0f93849e80421143ade80469fbca1a186d78f2dd57f0276c3b401a6b6a6b0"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 142, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 11, version = 1 }
+params_sha256 = "6f21f0c4f48de15489f5e6919b44c87bcc945f26ad4353ea94911782bf8ec8ef"
+
+[[entry]]
+path = "symbols/tents.12.toml"
+sha256 = "86282870d180e627cd5875471ffd719f570be5a0ac9f24b4d6d8901bafbaef7a"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 143, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 12, version = 1 }
+params_sha256 = "6f21f0c4f48de15489f5e6919b44c87bcc945f26ad4353ea94911782bf8ec8ef"
+
+[[entry]]
+path = "symbols/tents.13.toml"
+sha256 = "25ec59201fda16a269f7310a02e2e9b7c41c768273e6da6dd79bee6eccf3cf27"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 1
+since = 10
+receipt = { id = 144, on = "2026-12-22" }
+generator = { id = "pencil.vale", seed = 13, version = 1 }
+params_sha256 = "6f21f0c4f48de15489f5e6919b44c87bcc945f26ad4353ea94911782bf8ec8ef"
+
+[[entry]]
+path = "symbols/timber-bridge.1.toml"
+sha256 = "f3d5085eb4690a164fdc09ef20ca1bd2629b65e8b2fff5d6ee3e6c47a17afba3"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 9
+receipt = { id = 238, on = "2026-12-22" }
+generator = { id = "pencil.wayside", seed = 1, version = 1 }
+params_sha256 = "8d21b59261574f80e038e531d8176fbac28885fc20566b53c74af1f95302708d"
+
+[[entry]]
+path = "symbols/timber-bridge.2.toml"
+sha256 = "fa14c79e456a8e2ebe3d78c79e55e0386c0d7f2ddae44ed0e4991d916c93dca3"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 9
+receipt = { id = 239, on = "2026-12-22" }
+generator = { id = "pencil.wayside", seed = 2, version = 1 }
+params_sha256 = "8d21b59261574f80e038e531d8176fbac28885fc20566b53c74af1f95302708d"
+
+[[entry]]
+path = "symbols/timber-bridge.3.toml"
+sha256 = "d448c57bf5244fd4b9e06921ff73bd288254df8246fc3cd9df38cefbc8539ce9"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 9
+receipt = { id = 240, on = "2026-12-22" }
+generator = { id = "pencil.wayside", seed = 3, version = 1 }
+params_sha256 = "8d21b59261574f80e038e531d8176fbac28885fc20566b53c74af1f95302708d"
+
+[[entry]]
+path = "symbols/timber-bridge.4.toml"
+sha256 = "b0a117e669717af1f46e396a26d35e1d39296f99474ca9b81ed42af623921c59"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 9
+receipt = { id = 241, on = "2026-12-22" }
+generator = { id = "pencil.wayside", seed = 4, version = 1 }
+params_sha256 = "8d21b59261574f80e038e531d8176fbac28885fc20566b53c74af1f95302708d"
+
+[[entry]]
+path = "symbols/tower.1.toml"
+sha256 = "dc01f50c2a1d266c25d2ead3a683476e57618751793d1248cbd72f21b889f4b1"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 5
+receipt = { id = 331, on = "2026-12-22" }
+generator = { id = "pencil.landmark", seed = 1, version = 1 }
+params_sha256 = "c7cc6751e4e22b48a738da1640177d29f50679d26dd4553a3fd72a4451186e03"
+
+[[entry]]
+path = "symbols/tower.2.toml"
+sha256 = "df2d3b489512a4356d2a402bf6175dce63c3534eabc4ab919c12fd013fdbfab2"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 5
+receipt = { id = 332, on = "2026-12-22" }
+generator = { id = "pencil.landmark", seed = 2, version = 1 }
+params_sha256 = "c7cc6751e4e22b48a738da1640177d29f50679d26dd4553a3fd72a4451186e03"
+
+[[entry]]
+path = "symbols/tower.3.toml"
+sha256 = "3b798982b0ab84fd86ffb97cdb67e4f0aabae82e8ce74171b5388e520fad0f37"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 5
+receipt = { id = 333, on = "2026-12-22" }
+generator = { id = "pencil.landmark", seed = 3, version = 1 }
+params_sha256 = "c7cc6751e4e22b48a738da1640177d29f50679d26dd4553a3fd72a4451186e03"
+
+[[entry]]
+path = "symbols/tower.4.toml"
+sha256 = "ab18e2f3a6fe283f02af8ff6f18acd6a48b50f46b7932b53783127e4e82bd802"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 5
+receipt = { id = 334, on = "2026-12-22" }
+generator = { id = "pencil.landmark", seed = 4, version = 1 }
+params_sha256 = "c7cc6751e4e22b48a738da1640177d29f50679d26dd4553a3fd72a4451186e03"
+
+[[entry]]
+path = "symbols/town.1.toml"
+sha256 = "4b23e3c78130498d6f0bd3b439f494a5e6ccb35b47c3323cdc2803d7ed8fcbba"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 1
+receipt = { id = 347, on = "2026-12-22" }
+generator = { id = "pencil.settlement", seed = 1, version = 1 }
+params_sha256 = "9f902cc7c576950e8bb60dbcb32f127966b24670a725be25bd63ef1460662763"
+
+[[entry]]
+path = "symbols/town.2.toml"
+sha256 = "42156360706a8f193b10a339e51dc496bf52bdf923bbdd214e35a2b35d7157e3"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 1
+receipt = { id = 348, on = "2026-12-22" }
+generator = { id = "pencil.settlement", seed = 2, version = 1 }
+params_sha256 = "9f902cc7c576950e8bb60dbcb32f127966b24670a725be25bd63ef1460662763"
+
+[[entry]]
+path = "symbols/town.3.toml"
+sha256 = "e045a05a941def206b8f755203be1ac4cda3382f0c9dfbdd3a0b5dcef949ecd7"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 1
+receipt = { id = 349, on = "2026-12-22" }
+generator = { id = "pencil.settlement", seed = 3, version = 1 }
+params_sha256 = "9f902cc7c576950e8bb60dbcb32f127966b24670a725be25bd63ef1460662763"
+
+[[entry]]
+path = "symbols/town.4.toml"
+sha256 = "35c7f063c28a3412b404fe5988eb273229a01f4fdd86ced4a9031a35697915be"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 1
+receipt = { id = 350, on = "2026-12-22" }
+generator = { id = "pencil.settlement", seed = 4, version = 1 }
+params_sha256 = "9f902cc7c576950e8bb60dbcb32f127966b24670a725be25bd63ef1460662763"
+
+[[entry]]
+path = "symbols/village.1.toml"
+sha256 = "5adf9db2cf798c121186fde85c9de851c7abba70ee69ec2c0cfe33527d22e6c2"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 1
+receipt = { id = 351, on = "2026-12-22" }
+generator = { id = "pencil.settlement", seed = 1, version = 1 }
+params_sha256 = "84853d8f26d8c67b870bed4977546b303e7b83ad2de3b17dd4ce4c723a83b774"
+
+[[entry]]
+path = "symbols/village.2.toml"
+sha256 = "eb09021bc1c7d6c37276a5ed26ac7af3020f2181c23d9a44796f86cedec0cbdb"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 1
+receipt = { id = 352, on = "2026-12-22" }
+generator = { id = "pencil.settlement", seed = 2, version = 1 }
+params_sha256 = "84853d8f26d8c67b870bed4977546b303e7b83ad2de3b17dd4ce4c723a83b774"
+
+[[entry]]
+path = "symbols/village.3.toml"
+sha256 = "ecc88cb53f8b492ef18b8ab6c6cbff87075e81b6145fd2925d1ea64f4ccf0336"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 1
+receipt = { id = 353, on = "2026-12-22" }
+generator = { id = "pencil.settlement", seed = 3, version = 1 }
+params_sha256 = "84853d8f26d8c67b870bed4977546b303e7b83ad2de3b17dd4ce4c723a83b774"
+
+[[entry]]
+path = "symbols/village.4.toml"
+sha256 = "9bde1f3fa3f8d3f9d2d22fe268b38fe048ec989327d8a05680d1c16d50cbc291"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 1
+receipt = { id = 354, on = "2026-12-22" }
+generator = { id = "pencil.settlement", seed = 4, version = 1 }
+params_sha256 = "84853d8f26d8c67b870bed4977546b303e7b83ad2de3b17dd4ce4c723a83b774"
+
+[[entry]]
+path = "symbols/walled.1.toml"
+sha256 = "8e290e0e81d365aedd6a70cd684e0e70cea3a9345189874d6f436498711443f8"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 5
+receipt = { id = 355, on = "2026-12-22" }
+generator = { id = "pencil.settlement", seed = 1, version = 1 }
+params_sha256 = "dbe77c3da8282d8865940cb296fa2b5514a8a70f8db90446deb8fb7b242a6e43"
+
+[[entry]]
+path = "symbols/walled.2.toml"
+sha256 = "6d0fb3baa557b7b59f14744bac149a8554ebb8bfd74dccf3fdd582836783948b"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 5
+receipt = { id = 356, on = "2026-12-22" }
+generator = { id = "pencil.settlement", seed = 2, version = 1 }
+params_sha256 = "dbe77c3da8282d8865940cb296fa2b5514a8a70f8db90446deb8fb7b242a6e43"
+
+[[entry]]
+path = "symbols/walled.3.toml"
+sha256 = "82b8e35fa697ecf741f2b9e6a6362f78be71802329263894e7b3d06712f77b7d"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 5
+receipt = { id = 357, on = "2026-12-22" }
+generator = { id = "pencil.settlement", seed = 3, version = 1 }
+params_sha256 = "dbe77c3da8282d8865940cb296fa2b5514a8a70f8db90446deb8fb7b242a6e43"
+
+[[entry]]
+path = "symbols/walled.4.toml"
+sha256 = "07e47026ca0b66786d46a92d7b0b3dba2bf373eae4f69657cb744b636a7373be"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 5
+receipt = { id = 358, on = "2026-12-22" }
+generator = { id = "pencil.settlement", seed = 4, version = 1 }
+params_sha256 = "dbe77c3da8282d8865940cb296fa2b5514a8a70f8db90446deb8fb7b242a6e43"
+
+[[entry]]
+path = "symbols/windmill.1.toml"
+sha256 = "e12b94a8e1ae5a5a402fedf34496bf04bb27e427b253ea53a68d6f731db39f41"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 9
+receipt = { id = 242, on = "2026-12-22" }
+generator = { id = "pencil.wayside", seed = 1, version = 1 }
+params_sha256 = "af74bc38e2aa2d98010d3680b72e9ae09b4da23b2d3ae1fd117a1b63949233d0"
+
+[[entry]]
+path = "symbols/windmill.2.toml"
+sha256 = "65310700bafc6921ba51e730c6f90032cafec67becd30b052bbfd10bf96d5065"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 9
+receipt = { id = 243, on = "2026-12-22" }
+generator = { id = "pencil.wayside", seed = 2, version = 1 }
+params_sha256 = "af74bc38e2aa2d98010d3680b72e9ae09b4da23b2d3ae1fd117a1b63949233d0"
+
+[[entry]]
+path = "symbols/windmill.3.toml"
+sha256 = "02ca8b26455937068eae13388f477b01725963e2220903bd21cb95019aa229cd"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 9
+receipt = { id = 244, on = "2026-12-22" }
+generator = { id = "pencil.wayside", seed = 3, version = 1 }
+params_sha256 = "af74bc38e2aa2d98010d3680b72e9ae09b4da23b2d3ae1fd117a1b63949233d0"
+
+[[entry]]
+path = "symbols/windmill.4.toml"
+sha256 = "e3845a4ddc385b9e41062ec63417dbb2a4ae9ca5d658a3abd7c252b3223a7073"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "generated"
+revision = 2
+since = 12
+replaces = 9
+receipt = { id = 245, on = "2026-12-22" }
+generator = { id = "pencil.wayside", seed = 4, version = 1 }
+params_sha256 = "af74bc38e2aa2d98010d3680b72e9ae09b4da23b2d3ae1fd117a1b63949233d0"
+
+[[entry]]
+path = "themes/pencil.toml"
+sha256 = "dd31f9121c9e7b6bbf6a71b17edd30fefd1d8bdea312c2c7df5d7322183c4f82"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "authored"
+revision = 5
+receipt = { id = 246, on = "2026-12-22" }
+method = "Written by hand: the outline round water names is a third as wide, halo_width 4.0 to 1.3 (D301)"
+

@@ -1,0 +1,33 @@
+generator = "ink.vale"
+version = 1
+
+[params]
+slot = "landmark.tents"
+
+[params.hand]
+hatch_angle = 0.02
+hatch_spacing = 420.0
+light = [-1.0, -1.0]
+step = 128.0
+stipple = 448.0
+taper = 0.3
+tolerance = 0.02
+variation = 0.35
+view = "oblique"
+wavelength = 3072.0
+weight = 300.0
+wobble = 64.0
+
+[params.placed]
+base_y = 5120
+footprint = 448
+name = "tents"
+size = [11264, 5632]
+
+[params.shape]
+count = [1, 3]
+extra = 0.4
+height = [0.82, 0.9]
+kind = "tents"
+size = [2700.0, 3200.0]
+width = [0.88, 0.92]

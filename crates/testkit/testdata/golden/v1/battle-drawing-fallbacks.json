@@ -1,0 +1,23 @@
+{"meta.json": {"format":"fantasymapcraft.map","version":1,"app_version":"fantasymapcraft/0.2.0-rc.1","created":0,"modified":0,"map_id":"05f2f1821fd224a274e6a136b2f80d63","kind":"battle","title":"Future drawings","packs":[{"id":"battle-stone-and-timber","version":8,"content_hash":[135,85,52,174,221,65,22,44,68,14,70,18,83,25,120,244,85,185,172,47,114,193,141,135,204,168,192,144,107,82,216,170]},{"id":"community.test-pack","version":1,"content_hash":[217,103,148,37,133,181,15,206,118,157,18,162,108,36,43,65,111,180,27,112,237,201,237,116,121,130,15,227,64,145,148,32]}],"seq_high_water":3,"id_floor":49163},
+"document.json": {
+"layers": [
+{"insert_into":1,"kind":"battle.ground","locked":false,"nodes":[{"group":false,"id":1,"locked":false,"name":"Ground","visible":true}],"visible":true},
+{"insert_into":2,"kind":"battle.floors","locked":false,"nodes":[{"group":false,"id":2,"locked":false,"name":"Floors","visible":true}],"visible":true},
+{"insert_into":3,"kind":"battle.walls","locked":false,"nodes":[{"group":false,"id":3,"locked":false,"name":"Walls","visible":true}],"visible":true},
+{"insert_into":4,"kind":"battle.openings","locked":false,"nodes":[{"group":false,"id":4,"locked":false,"name":"Openings","visible":true}],"visible":true},
+{"insert_into":5,"kind":"battle.props","locked":false,"nodes":[{"group":false,"id":5,"locked":false,"name":"Props","visible":true}],"visible":true},
+{"insert_into":6,"kind":"battle.notes","locked":false,"nodes":[{"group":false,"id":6,"locked":false,"name":"Notes","visible":true}],"visible":true},
+{"insert_into":7,"kind":"battle.grid","locked":false,"nodes":[{"group":false,"id":7,"locked":false,"name":"Grid","visible":true}],"visible":true}
+],
+"map_look": {"colours":{"id":"stone-and-timber","pack":"battle-stone-and-timber"},"edges":{"id":"stone-and-timber","pack":"battle-stone-and-timber"},"filled_from":["battle-stone-and-timber"],"lines":{"id":"stone-and-timber","pack":"battle-stone-and-timber"},"paper_frame":{"id":"stone-and-timber","pack":"battle-stone-and-timber"},"symbols":{"id":"stone-and-timber","pack":"battle-stone-and-timber"},"text":{"id":"stone-and-timber","pack":"battle-stone-and-timber"}},
+"meta": {"extent":[-393216,-262144,393216,262144],"id":"05f2f1821fd224a274e6a136b2f80d63","kind":"battle","limits":{"max_extent_mu":1000000},"min_feature_mu":0.5,"seed":53,"title":"Future drawings"},
+"objects": [
+{"content":{"locked":false,"name":"Earth","payload":{"surface":{"area":[{"outer":[[229376,-65536],[229376,65536],[327680,65536],[327680,-65536]]}],"drawn_as":{"id":"surface.later","pack":"community.test-pack"},"kind":"dirt"}}},"id":32777,"layer":1},
+{"content":{"locked":false,"name":"Rooms and walls","payload":{"wall_plan":{"cell_log2":16,"next_opening":1,"next_room":2,"next_wall":5,"openings":[],"rooms":[{"drawn_as":{"id":"floor.later","pack":"community.test-pack"},"floor":"flagstone","id":1}],"walls":[{"a":[-48,-32],"b":[48,-32],"blocks":true,"drawn_as":{"id":"wall.later","pack":"community.test-pack"},"free":false,"id":1,"left":1,"material":"stone","support":[[-48,-32],[48,-32]]},{"a":[48,-32],"b":[48,32],"blocks":true,"free":false,"id":2,"left":1,"material":"stone","support":[[48,-32],[48,32]]},{"a":[48,32],"b":[-48,32],"blocks":true,"free":false,"id":3,"left":1,"material":"stone","support":[[48,32],[-48,32]]},{"a":[-48,32],"b":[-48,-32],"blocks":true,"free":false,"id":4,"left":1,"material":"stone","support":[[-48,32],[-48,-32]]}]}}},"id":16392,"layer":3}
+],
+"packs": [
+{"content_hash":[135,85,52,174,221,65,22,44,68,14,70,18,83,25,120,244,85,185,172,47,114,193,141,135,204,168,192,144,107,82,216,170],"id":"battle-stone-and-timber","version":8},
+{"content_hash":[217,103,148,37,133,181,15,206,118,157,18,162,108,36,43,65,111,180,27,112,237,201,237,116,121,130,15,227,64,145,148,32],"id":"community.test-pack","version":1}
+],
+"settings": {"cell_sized":true,"clip_to_paper":true,"content_scale":64.0,"ground":"grass","ground_drawn_as":{"id":"ground.later","pack":"community.test-pack"},"raised_rocks":true}
+}}

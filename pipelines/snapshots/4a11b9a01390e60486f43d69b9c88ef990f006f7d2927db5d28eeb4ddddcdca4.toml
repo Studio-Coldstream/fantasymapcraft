@@ -1,0 +1,39 @@
+generator = "pencil.settlement"
+version = 1
+
+[params]
+house = [0.07, 0.09]
+houses = [4, 7]
+rank = "city"
+slot = "place.city"
+spread = [0.3, 0.38]
+walls = "paper"
+
+[params.hand]
+hatch_angle = 0.03
+hatch_spacing = 380.0
+light = [-1.0, -1.0]
+step = 112.0
+stipple = 400.0
+taper = 0.35
+tolerance = 0.02
+variation = 0.55
+view = "oblique"
+wavelength = 2000.0
+weight = 280.0
+wobble = 40.0
+
+[params.placed]
+base_y = 13824
+footprint = 512
+name = "city"
+size = [24576, 14336]
+
+[params.touch]
+bands = [4, 6]
+offset = [0.7, 1.5]
+overshoot = [1.0, 3.0]
+press = 1.9
+reach = [0.6, 0.85]
+restate = 0.7
+span = [0.35, 0.7]

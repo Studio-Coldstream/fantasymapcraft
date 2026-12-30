@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <!-- FantasyMapCraft map icon "mountains": our own drawing on a 24-unit grid; MIT OR Apache-2.0 -->
+  <path d="M2.5 19.5 9.5 6l7 13.5"/>
+  <path d="M13.6 13.9 16 9.5l5.5 10"/>
+  <path d="M9.5 6l1.2 5.2M16 9.5l.9 3.8"/>
+</svg>

@@ -1,0 +1,7 @@
+format = 1
+id = "city-market-town"
+version = 4
+name = "Market Town"
+licence = "CC0-1.0"
+modes = ["city"]
+area_slots = ["town.tree"]

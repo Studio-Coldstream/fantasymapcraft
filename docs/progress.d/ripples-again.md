@@ -1,0 +1,3 @@
+# Ripples after an edit are worked out near it, from the ones before
+
+#513, second step. The canvas keeps an edited land's coast treatment until its new one arrives, and works the new one out only near the edit, joined to the old one, with `derive::GivenCoast::again_flat_within` (from #744's `region::treat_again`). The result is the same treatment as working out the whole. Where that can't be promised or wouldn't be quicker, it still works out the whole. `region::changed_areas` no longer reports an edge joining two shared runs when both versions have it, which a small edit of a long coast reported all along it. Crates: `region`, `derive`, `ui-egui`. No roadmap box moves.

@@ -1,0 +1,9 @@
+format = 1
+id = "battle-stone-and-timber"
+version = 8
+name = "Stone and Timber"
+licence = "CC0-1.0"
+modes = ["battle"]
+# Loose things that are strewn or stored in numbers (D315), and what grows and lies outdoors (D344, D348, D349); no furniture, and
+# nothing that belongs to a wall.
+area_slots = ["prop.barrel", "prop.boulder", "prop.crate", "prop.rubble", "prop.sacks", "terrain.marsh", "terrain.rocks", "tree.bare", "tree.broadleaf", "tree.bush", "tree.conifer"]

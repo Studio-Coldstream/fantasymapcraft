@@ -1,0 +1,3 @@
+# Brush size steps are said in whole sentences; the context bar's brush icon is left out of the accessibility tree
+
+#319, the accessibility and translation item. `[` and `]` say "Brush bigger. Size: … map units." or "Brush smaller. …", and at a limit "…: the brush is as big as it goes." or "… as small as it goes.". Each sentence is translated whole, without the readout lowercased or a translated "big" or "small" fitted into another sentence. The brush's icon beside its name on the context bar no longer shows in the accessibility tree as a nameless image. Crates: `ui-egui`. Test: `ui-egui/it::brush_size::land_keeps_its_map_size_when_zooming`.

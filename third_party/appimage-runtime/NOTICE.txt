@@ -1,0 +1,61 @@
+What starts this AppImage, and its licences
+===========================================
+
+An AppImage is a small program, the runtime, with the application's files behind it. The runtime is not part of FantasyMapCraft: the
+AppImage project makes it, and it is passed on here unchanged. FantasyMapCraft's own licences and notices are in the folder above this
+one in the AppImage (usr/share/doc/fantasymapcraft).
+
+THE RUNTIME USES THE LIBRARY LIBFUSE, AND LIBFUSE AND ITS USE ARE COVERED BY THE GNU LESSER GENERAL PUBLIC LICENSE, VERSION 2.1.
+The text of that licence is in LGPL-2.1.txt beside this file. You may change libfuse, build the runtime again with your own version
+and put it in the place of this one (below). Nothing in the terms of the runtime or of FantasyMapCraft forbids you to change them for
+your own use, or to take them apart to find faults in what you changed.
+
+The runtime: AppImage type2-runtime, release 20251108, commit dd6cebedcbddde9c82f89b011e8e1d40b6e43868
+  https://github.com/AppImage/type2-runtime/releases/tag/20251108
+  runtime-x86_64   SHA-256 2fca8b443c92510f1483a883f60061ad09b46b978b2631c807cd873a47ec260d
+  runtime-aarch64  SHA-256 00cbdfcf917cc6c0ff6d3347d59e0ca1f7f45a6df1a428a0d6d8a78664d87444
+
+What is in it, linked into one program
+--------------------------------------
+
+  Part           Version           Licence        Text beside this file
+  type2-runtime  20251108          MIT            LICENSE-type2-runtime
+  libfuse        3.15.0, changed   LGPL-2.1       LGPL-2.1.txt, LICENSE-libfuse
+  squashfuse     0.5.2             BSD-2-Clause   LICENSE-squashfuse
+  zlib           1.3.1             Zlib           LICENSE-zlib
+  zstd           1.5.6             BSD-3-Clause   LICENSE-zstd
+  mimalloc       2.1.7             MIT            LICENSE-mimalloc
+  musl           1.2.5, changed    MIT            COPYRIGHT-musl
+
+and small parts of the compiler GCC 14.2.0 (libgcc), under the GPL, version 3 or later, with the GCC Runtime Library Exception 3.1,
+which lets a program that holds them be passed on under its own terms (https://www.gnu.org/licenses/gcc-exception-3.1.html).
+
+The AppImage project changed libfuse with one patch, patches/libfuse/mount.c.diff in the runtime's source. zlib, zstd, mimalloc and
+musl are those of Alpine Linux 3.21; musl has Alpine's patches. The versions of musl and mimalloc are not written in the runtime: they
+are those Alpine 3.21 had on the day the runtime was released.
+
+The source
+----------
+
+The source of all the parts in the table, with the patches and the scripts that build the runtime, is given out at the same place as
+the AppImage, in the file that has the AppImage's name with ".runtime-source.tar" behind it. Where each part came from is in
+sources.txt. Whoever passes the AppImage on to others must see to it that they can get that file in the same way.
+
+To build the runtime again with a changed libfuse, and use it
+-------------------------------------------------------------
+
+1. Unpack type2-runtime-20251108.tar.gz. BUILD.md in it says how it is built: in a container of Alpine Linux 3.21, with
+   scripts/docker/build-with-docker.sh.
+2. scripts/common/install-dependencies.sh in it fetches libfuse, applies the patch and builds it. Put your libfuse there: change the
+   address and the sum it is checked against, or add a patch of your own.
+3. Alpine 3.21 has newer versions of zlib, zstd and musl by now, and the build takes those. To have the same ones, build them first from
+   the archives given out with this. Alpine's recipes, with the options it builds them with:
+     https://gitlab.alpinelinux.org/alpine/aports/-/tree/efd4d5df7be0ea48d98512671f676fc5ceb14899/main/musl
+     https://gitlab.alpinelinux.org/alpine/aports/-/tree/4c2722e7ecc1c5e3ba882429044a101497121223/main/zlib
+     https://gitlab.alpinelinux.org/alpine/aports/-/tree/5c2ddf18f193dafdd25ae7391d96c7e30766eecd/main/zstd
+     https://gitlab.alpinelinux.org/alpine/aports/-/tree/5a1a5dc3216a69e3cd66a57ee07cb5ef01b8be39/community/mimalloc2
+4. Put your runtime in front of the application's files (the offset is a number of bytes):
+     offset=$(./FantasyMapCraft.AppImage --appimage-offset)
+     tail -c +$((offset + 1)) FantasyMapCraft.AppImage >files.squashfs
+     cat your-runtime files.squashfs >Changed.AppImage
+     chmod +x Changed.AppImage

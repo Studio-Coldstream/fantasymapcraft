@@ -1,0 +1,30 @@
+generator = "ink.landmark"
+version = 1
+
+[params]
+annex = 0.5
+cap = 0.0
+height = [0.62, 0.85]
+kind = "ruin"
+slot = "landmark.ruin"
+width = [0.62, 0.8]
+
+[params.hand]
+hatch_angle = 0.02
+hatch_spacing = 420.0
+light = [-1.0, -1.0]
+step = 128.0
+stipple = 448.0
+taper = 0.3
+tolerance = 0.02
+variation = 0.35
+view = "oblique"
+wavelength = 3072.0
+weight = 300.0
+wobble = 64.0
+
+[params.placed]
+base_y = 5632
+footprint = 384
+name = "ruin"
+size = [8192, 6144]

@@ -1,0 +1,4 @@
+# marks: card corrections and the tests the audit asked for (#567)
+
+- `marks`: the card corrected to the code (the `brush` contract and its golden hashes, refusals before the work with the dry vertex refusal after it, what is live in `derive`, the `ready` invariant and its `SwapView` caller duties, and the delete equality's conditions), with the tests the audit marked (T) added in `marks/it`: unite runs broken independently by threshold, strictness or tone, and by an eraser, `tiles_reading` against `pages_read` over varied pitches, a stored-sample oracle that mirrors the closed-form formulas, complemented by independent 3-4-5 analytic pass-selection and interpolation checks, purpose seeding over all purpose pairs, and `delete_entry` index and length refusals. No production code changed.
+- No roadmap item changed.

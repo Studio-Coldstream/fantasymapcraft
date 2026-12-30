@@ -1,0 +1,28 @@
+generator = "marker.draw"
+version = 1
+
+[params]
+height = [0.68, 0.86]
+kind = "port"
+slot = "landmark.port"
+width = [0.62, 0.8]
+
+[params.hand]
+hatch_angle = 0.0
+hatch_spacing = 400.0
+light = [1.0, -1.0]
+step = 160.0
+stipple = 400.0
+taper = 0.0
+tolerance = 0.02
+variation = 0.12
+view = "oblique"
+wavelength = 3600.0
+weight = 1100.0
+wobble = 130.0
+
+[params.placed]
+base_y = 12096
+footprint = 640
+name = "port"
+size = [11264, 12800]

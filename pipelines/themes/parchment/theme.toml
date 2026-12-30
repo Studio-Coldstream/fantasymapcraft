@@ -1,0 +1,1174 @@
+# Parchment, the v1 World look (plan 05-themes §4.1): iron-gall ink on warm vellum, the trusted
+# atlas page, with a Print look that turns the same map into black ink on white in one action.
+#
+# The palette is authored in Oklab ([L, a, b]: lightness 0 to 1, then green-red and blue-yellow);
+# `packtool check palette parchment` turns it into sRGB, derives the Print palette and holds both
+# to the label, mark, colour-vision and print relations (pipelines/packtool/src/palette.rs). The
+# trailing comment on each role is the sRGB it gives; `described` is the colour 05 §4.1 asked for,
+# kept when it held and moved (with the reason here) when it did not.
+
+id = "parchment"
+name = "Parchment"
+mode = "world"
+
+[palette]
+id = "parchment"
+name = "Parchment"
+# The Print look's palette, derived from this one by `palette.print`.
+print_look = "parchment-print"
+
+[palette.roles]
+# Warm vellum outside the land and under the margins; also the labels' halo (05 §4.1),
+# which is why it is the lightest role: every label colour reads on it.
+paper = { oklab = [0.9179, 0.0013, 0.0404], described = "#efe3c6" }  # #efe3c6
+
+# Land: a deeper parchment than the paper so the coast reads even before it is inked.
+# Ink labels on it reach 10.5:1.
+ground = { oklab = [0.8266, 0.0048, 0.06], described = "#d8c49a" }  # #d8c49a
+
+# A pale grey-green wash, cooler than the land and almost as light, so water names in
+# water ink still reach 4.7:1; the coast's ink line and water lines carry the edge.
+sea = { oklab = [0.8418, -0.0216, 0.0078], described = "#bfd0c6" }  # #bfd0c6
+
+# The hatched shade side of mountains and hills: a darker vellum, still light enough
+# for ink labels across a range (6.9:1).
+shade = { oklab = [0.7071, 0.0122, 0.0741], described = "#b99c6a" }  # #b99c6a
+
+# Tree crowns: a muted olive that sits with the vellum. Kept as described; the ink
+# was darkened instead so names crossing a forest reach 5.1:1 without a halo.
+forest = { oklab = [0.624, -0.0407, 0.0638], described = "#7f8f5b" }  # #7f8f5b
+
+# The shaded side of each crown: the forest olive a step darker (Oklab L − 0.10).
+# Not described in 05.
+forest_shade = { oklab = [0.525, -0.0434, 0.0647] }  # #61723e
+
+# Iron-gall ink for coasts, symbols and every name. Moved: 05 gives #3b2f22, on which names
+# over a forest were 3.70:1 (below 4.5 without a halo); lightening the forest instead would have
+# brought it within ΔE 0.013 of the mountain shade under protanopia. Names crossing a realm's
+# band over a tree crown's shade side need it a little darker again (4.65:1 now). So the ink is
+# darker by Oklab L 0.11 in all, the same brown hue.
+ink = { oklab = [0.2048, 0.0084, 0.0269], described = "#3b2f22" }  # #1f1508
+
+# Blue-grey ink for water lines and water names (italic): 4.7:1 on the sea.
+water_ink = { oklab = [0.4428, -0.0265, -0.0247], described = "#3d5862" }  # #3d5862
+
+# Town plan dots and walled-town fills: a dark madder, so a town reads as a red-brown
+# mark on the land (6.6:1) apart from the black-brown ink. Not described in 05.
+settlement = { oklab = [0.3604, 0.075, 0.0501] }  # #64281b
+
+# Realm colours, in the old atlas hand-colouring: light washes of vermilion (for 05 §4.1's
+# madder), cornflower, sage, lilac, ochre, sky, orchid and taupe (not described in 05).
+# The map draws a realm's area at 30 % and its band at 60 % over the area, over whatever lies
+# below it: land, forests, mountain shade, towns (derive's FILL_TONE and BAND_TONE; the
+# realms layer lies above terrain and places). So every colour is light enough that names in
+# ink reach 5.0:1 or more on each area and band over land, forest and shade, and 4.6:1 on each
+# band over a crown's shade side; towns under an area over land keep 3.6:1. The bands, where two realms
+# meet across their ink border, stay at least ΔE 0.053 apart, and from bare land, in normal
+# vision and under protanopia, deuteranopia and tritanopia (floor 0.05). Moved: 05's madder
+# #8f3a2c drawn as a band left names on it at 3.71:1 (2.88:1 over forest). Shown, not held: the
+# 30 % areas apart from one another (no eight colours manage it), towns over terrain or under a band, and names
+# on an area over a crown's shade side. Vermilion.
+realm_1 = { oklab = [0.6549, 0.0966, 0.0883], described = "#8f3a2c" }  # #d2734c
+
+# Cornflower.
+realm_2 = { oklab = [0.6667, -0.028, -0.1271] }  # #5f95e3
+
+# Sage.
+realm_3 = { oklab = [0.7244, -0.0626, 0.0499] }  # #8ab384
+
+# Lilac.
+realm_4 = { oklab = [0.7281, 0.0509, -0.0436] }  # #ba9ac2
+
+# Ochre.
+realm_5 = { oklab = [0.7282, 0.0289, 0.1165] }  # #d29c47
+
+# Sky.
+realm_6 = { oklab = [0.8098, -0.058, -0.0429] }  # #8acddf
+
+# Orchid.
+realm_7 = { oklab = [0.6575, 0.1072, -0.0647] }  # #bb74b7
+
+# Taupe.
+realm_8 = { oklab = [0.6489, 0.0068, 0.0188] }  # #978d82
+
+# Biomes (R5 BI1): soft washes of ground colour; our own choice.
+biome_grass = { oklab = [0.7831, -0.0374, 0.0940] }  # #babf71
+biome_forest = { oklab = [0.6968, -0.0549, 0.0793] }  # #90a864
+biome_farmland = { oklab = [0.8202, 0.0045, 0.1452] }  # #ebbe42
+biome_marsh = { oklab = [0.7383, -0.0447, 0.0062] }  # #8eb4a7
+biome_desert = { oklab = [0.8879, 0.0046, 0.0871] }  # #f3d797
+biome_highland = { oklab = [0.6515, 0.0324, 0.0447] }  # #ab8770
+biome_tundra = { oklab = [0.9477, -0.0020, 0.0105] }  # #efeee6
+biome_waste = { oklab = [0.6576, 0.0142, -0.0062] }  # #988e95
+
+# How each role prints without colour: a grey (0 black to 255 white) and, where greys alone
+# would not tell areas apart, a pattern (names only until the pack format has patterns, FL1).
+[palette.print]
+paper = { grey = 255 }
+ground = { grey = 255 }
+sea = { grey = 255, pattern = "water-lines" }
+shade = { grey = 214 }
+forest = { grey = 230, pattern = "stipple" }
+forest_shade = { grey = 200, pattern = "stipple" }
+ink = { grey = 26 }
+water_ink = { grey = 58 }
+settlement = { grey = 26 }
+realm_1 = { grey = 170, pattern = "border-dash" }
+realm_2 = { grey = 170, pattern = "border-dot" }
+realm_3 = { grey = 170, pattern = "border-dash-dot" }
+realm_4 = { grey = 170, pattern = "border-long-dash" }
+realm_5 = { grey = 170, pattern = "border-dash-dot-dot" }
+realm_6 = { grey = 170, pattern = "border-double" }
+realm_7 = { grey = 170, pattern = "border-tick" }
+realm_8 = { grey = 170, pattern = "border-cross" }
+biome_grass = { grey = 216 }
+biome_forest = { grey = 212, pattern = "stipple" }
+biome_farmland = { grey = 212, pattern = "hatch" }
+biome_marsh = { grey = 174, pattern = "hatch" }
+biome_desert = { grey = 250, pattern = "hatch" }
+biome_highland = { grey = 174, pattern = "stipple" }
+biome_tundra = { grey = 250, pattern = "stipple" }
+biome_waste = { grey = 178 }
+
+# Symbols (R4 W1): Parchment's terrain, drawn by the ink generators (pipelines/packtool/src/gen/ink/).
+# `packtool gen parchment` resolves each slot's parameters, with the hand below as its `hand` and
+# its id as its `slot`, into a parameter snapshot and draws the seeds from it; `sheet parchment`
+# lays the candidates out for review painted in the palette above; `check parchment` holds them
+# to E6. Every ink symbol's box is 4x its map size (its default size is its width / 4), so this
+# one hand draws one pen width on the map. Lengths are grid quanta of the box (1/1024 map unit);
+# shares and chances are 0 to 1. The look, in 05 §4.1's words: "single-weight ink contour with
+# pressure variation, shade side hatched, fill in the ground role so biome colour shows through;
+# trees as small clustered crowns".
+[symbols]
+seeds = [1, 6]
+# The sheet stands every candidate beside one of these approved terrain symbols in turn (R4 W2:
+# places are judged among the hills, peaks and trees they will stand with on a map).
+beside = [
+    { slot = "terrain.hill", seed = 2 },
+    { slot = "tree.broadleaf", seed = 1 },
+    { slot = "terrain.mountain", seed = 3 },
+    { slot = "tree.conifer", seed = 4 },
+    { slot = "terrain.hill", seed = 5 },
+]
+
+# The pen: 300 quanta wide where it presses (75 on the map), swelling and thinning by a third,
+# straying a little, thinning to a point over the last 30 % at each end. Hatch strokes are the
+# pen at 0.6 of its weight, 420 apart in their clusters. The light comes from the upper left:
+# the ink generators shade the face right of a spur or midline, so they refuse any other light.
+[symbols.hand]
+weight = 300.0
+variation = 0.35
+wobble = 64.0
+wavelength = 3072.0
+taper = 0.3
+hatch_angle = 0.02
+hatch_spacing = 420.0
+stipple = 448.0
+light = [-1.0, -1.0]
+view = "oblique"
+step = 128.0
+tolerance = 0.02
+
+# A lone peak: about as wide as it is tall, its summit leaning up to 45 % of its half-width, each
+# flank bent at a knee that may stand out or sink in, a lesser summit on the lit shoulder about
+# one time in two.
+[[symbols.slot]]
+id = "terrain.mountain"
+generator = "ink.mountain"
+
+[symbols.slot.params]
+width = [9500.0, 13500.0]
+height = [7500.0, 11000.0]
+lean = 0.45
+placed = { name = "mountain", group = "range", size = [16384, 14336], base_y = 13312, footprint = 512 }
+face = { knee = [0.3, 0.7], bulge = [-0.06, 0.16], jag = 0.07, twin = 0.45, spur = [0.15, 0.45], hatch = [0.1, 0.24] }
+
+# Range pieces: three overlapping peaks each, the taller further back (each step back lifts a
+# peak's base by 1.6 % of the box, so its base stays inside the footprint's band). A range laid
+# as left, middles and right rises, runs along and falls; the pieces and the lone peaks share
+# the variant group `range`.
+[[symbols.slot]]
+id = "terrain.range.left"
+generator = "ink.range"
+
+[symbols.slot.params]
+piece = "left"
+height = [8500.0, 11000.0]
+low = [0.5, 0.62]
+high = [0.65, 0.92]
+aspect = [0.95, 1.5]
+overlap = [0.25, 0.5]
+depth = 0.016
+lean = 0.25
+placed = { name = "range-left", group = "range", size = [28672, 14336], base_y = 13312, footprint = 512 }
+face = { knee = [0.4, 0.65], bulge = [0.0, 0.12], jag = 0.07, twin = 0.2, spur = [0.15, 0.45], hatch = [0.1, 0.24] }
+
+[[symbols.slot]]
+id = "terrain.range.middle"
+generator = "ink.range"
+
+[symbols.slot.params]
+piece = "middle"
+height = [8500.0, 11000.0]
+low = [0.5, 0.62]
+high = [0.65, 0.92]
+aspect = [0.95, 1.5]
+overlap = [0.25, 0.5]
+depth = 0.016
+lean = 0.25
+placed = { name = "range-middle", group = "range", size = [28672, 14336], base_y = 13312, footprint = 512 }
+face = { knee = [0.4, 0.65], bulge = [0.0, 0.12], jag = 0.07, twin = 0.2, spur = [0.15, 0.45], hatch = [0.1, 0.24] }
+
+[[symbols.slot]]
+id = "terrain.range.right"
+generator = "ink.range"
+
+[symbols.slot.params]
+piece = "right"
+height = [8500.0, 11000.0]
+low = [0.5, 0.62]
+high = [0.65, 0.92]
+aspect = [0.95, 1.5]
+overlap = [0.25, 0.5]
+depth = 0.016
+lean = 0.25
+placed = { name = "range-right", group = "range", size = [28672, 14336], base_y = 13312, footprint = 512 }
+face = { knee = [0.4, 0.65], bulge = [0.0, 0.12], jag = 0.07, twin = 0.2, spur = [0.15, 0.45], hatch = [0.1, 0.24] }
+
+# A hill: a dome from low and broad (a fifth as tall as wide) to steep (nearly two fifths), its
+# crest leaning up to half its half-width, each shoulder its own; a lesser hump behind it three
+# times in five, and then another on the other side two times in five.
+[[symbols.slot]]
+id = "terrain.hill"
+generator = "ink.hill"
+
+[symbols.slot.params]
+width = [6500.0, 10500.0]
+aspect = [0.2, 0.38]
+lean = 0.5
+shoulder = [0.1, 0.8]
+spur = [0.1, 0.4]
+hatch = [0.25, 0.5]
+twin = 0.6
+second = 0.4
+twin_size = [0.45, 0.7]
+twin_offset = [0.2, 0.38]
+twin_lift = 0.08
+placed = { name = "hill", group = "hills", size = [16384, 9216], base_y = 8704, footprint = 384 }
+
+# Beside the ones above (D274: the owner asked for flatter mountains and better hills). A broad, low mountain, its summit
+# among one to three lesser tops, the shaded side of each ridge hatched.
+[[symbols.slot]]
+id = "terrain.mountain.low"
+generator = "ink.massif"
+
+[symbols.slot.params]
+width = [16000.0, 22500.0]
+aspect = [0.27, 0.38]
+lean = 0.3
+lesser = [1, 3]
+shoulder = [0.55, 0.78]
+jag = 0.07
+hatch = [0.24, 0.46]
+ribs = [1, 3]
+placed = { name = "low-mountain", group = "low-mountain", size = [24576, 10240], base_y = 9216, footprint = 512 }
+
+# A rounded hill, a crescent of its far side in shade under strokes that follow the slope; a lesser one behind it one time
+# in two, and then another on the other side one time in three.
+[[symbols.slot]]
+id = "terrain.hill.soft"
+generator = "ink.mound"
+
+[symbols.slot.params]
+width = [8500.0, 12500.0]
+aspect = [0.24, 0.36]
+lean = 0.25
+twin = 0.5
+second = 0.35
+twin_size = [0.55, 0.8]
+twin_offset = [0.26, 0.38]
+strokes = [0.4, 0.75]
+placed = { name = "soft-hill", group = "soft-hills", size = [20480, 7168], base_y = 6144, footprint = 512 }
+
+# A broadleaf: a scalloped crown of five to eight lobes on a short trunk, leaning a little.
+[[symbols.slot]]
+id = "tree.broadleaf"
+generator = "ink.broadleaf"
+
+[symbols.slot.params]
+radius = [0.32, 0.38]
+lobes = [5, 8]
+centre = [0.48, 0.54]
+lean = 0.12
+trunk = 1.0
+shade = [0.18, 0.26]
+ticks = [1, 3]
+placed = { name = "broadleaf", group = "forest", size = [6144, 6656], base_y = 6272, footprint = 256 }
+
+# A conifer: two to five tiers of toothed boughs, slim to broad, each tier straying up to a
+# tenth of the widest half-width off the axis, the trunk light to heavy.
+[[symbols.slot]]
+id = "tree.conifer"
+generator = "ink.conifer"
+
+[symbols.slot.params]
+tiers = [2, 5]
+top = [0.78, 0.9]
+skirt = [0.05, 0.16]
+width = [0.26, 0.4]
+teeth = [2, 5]
+tooth = [0.08, 0.2]
+lean = 0.1
+trunk = [0.7, 1.4]
+placed = { name = "conifer", group = "forest", size = [5120, 8192], base_y = 7680, footprint = 256 }
+
+# Settlements (R4 W2): drawn side-on in the landmarks' hand, a cluster of houses (pale walls under
+# madder roofs, the side away from the light shaded) in rows that rise behind one another, spires
+# from the back rows. Hamlet < village < town < city; four variants a slot (seeds 1 to 4).
+
+# A hamlet: two or three houses, about two map units across.
+[[symbols.slot]]
+id = "settlement.hamlet"
+generator = "ink.settlement"
+seeds = [1, 4]
+
+[symbols.slot.params]
+houses = [2, 3]
+rows = 2
+spread = [0.55, 0.7]
+house = [1700.0, 2300.0]
+spires = [0, 0]
+spire = [0.3, 0.4]
+wall = 0.0
+towers = [2, 2]
+walls = "paper"
+placed = { name = "hamlet", size = [8192, 5120], base_y = 4864, footprint = 256 }
+
+# A village: four to six houses, a small spire one time in two.
+[[symbols.slot]]
+id = "settlement.village"
+generator = "ink.settlement"
+seeds = [1, 4]
+
+[symbols.slot.params]
+houses = [4, 6]
+rows = 2
+spread = [0.6, 0.75]
+house = [1700.0, 2300.0]
+spires = [0, 1]
+spire = [0.42, 0.55]
+wall = 0.0
+towers = [2, 2]
+walls = "paper"
+placed = { name = "village", size = [12288, 6656], base_y = 6400, footprint = 256 }
+
+# A town: eight to twelve houses in three rows, a church spire or two.
+[[symbols.slot]]
+id = "settlement.town"
+generator = "ink.settlement"
+seeds = [1, 4]
+
+[symbols.slot.params]
+houses = [8, 12]
+rows = 3
+spread = [0.65, 0.8]
+house = [1700.0, 2300.0]
+spires = [1, 2]
+spire = [0.42, 0.55]
+wall = 0.0
+towers = [2, 2]
+walls = "paper"
+placed = { name = "town", size = [18432, 8192], base_y = 7936, footprint = 256 }
+
+# A city: twenty to twenty-eight houses in four rows, roofs rising behind roofs, two or three
+# spires; about six and a half map units across.
+[[symbols.slot]]
+id = "settlement.city"
+generator = "ink.settlement"
+seeds = [1, 4]
+
+[symbols.slot.params]
+houses = [20, 28]
+rows = 4
+spread = [0.7, 0.85]
+house = [1700.0, 2300.0]
+spires = [2, 3]
+spire = [0.42, 0.52]
+wall = 0.0
+towers = [2, 2]
+walls = "paper"
+placed = { name = "city", size = [26624, 9216], base_y = 8960, footprint = 256 }
+
+# A walled town: a low battlemented wall across the front with its gate and two to four round
+# towers, ten to fourteen houses rising behind it.
+[[symbols.slot]]
+id = "settlement.walled"
+generator = "ink.settlement"
+seeds = [1, 4]
+
+[symbols.slot.params]
+houses = [10, 14]
+rows = 3
+spread = [0.7, 0.82]
+house = [1700.0, 2300.0]
+spires = [1, 2]
+spire = [0.42, 0.52]
+wall = 1.0
+towers = [2, 4]
+walls = "paper"
+placed = { name = "walled", size = [22528, 8704], base_y = 8448, footprint = 256 }
+
+# Landmarks (R4 W2): drawn as the terrain is, from the front and a little above, bodies in the
+# land's role, the side away from the light shaded and hatched, roofs in the settlement madder.
+# Four variants a slot (seeds 1 to 4).
+
+# A castle: two towers and a curtain wall with its gate; a keep behind them one time in two.
+[[symbols.slot]]
+id = "landmark.castle"
+generator = "ink.landmark"
+seeds = [1, 4]
+
+[symbols.slot.params]
+kind = "castle"
+width = [0.6, 0.82]
+height = [0.5, 0.68]
+cap = 0.35
+annex = 0.5
+walls = "paper"
+placed = { name = "castle", size = [10240, 9216], base_y = 8704, footprint = 384 }
+
+# A lone tower, battlemented or roofed; a lower turret against it two times in five.
+[[symbols.slot]]
+id = "landmark.tower"
+generator = "ink.landmark"
+seeds = [1, 4]
+
+[symbols.slot.params]
+kind = "tower"
+width = [0.45, 0.75]
+height = [0.5, 0.72]
+cap = 0.5
+annex = 0.4
+walls = "paper"
+placed = { name = "tower", size = [4096, 9216], base_y = 8704, footprint = 384 }
+
+# A ruin: a broken tower and a broken wall with an empty arch, rubble at its foot; a second
+# stump one time in two.
+[[symbols.slot]]
+id = "landmark.ruin"
+generator = "ink.landmark"
+seeds = [1, 4]
+
+[symbols.slot.params]
+kind = "ruin"
+width = [0.62, 0.8]
+height = [0.62, 0.85]
+cap = 0.0
+annex = 0.5
+walls = "paper"
+placed = { name = "ruin", size = [8192, 6144], base_y = 5632, footprint = 384 }
+
+# A temple: four to six columns on two (or three) steps under a low pediment, or a low dome
+# about one time in three.
+[[symbols.slot]]
+id = "landmark.temple"
+generator = "ink.landmark"
+seeds = [1, 4]
+
+[symbols.slot.params]
+kind = "temple"
+width = [0.56, 0.82]
+height = [0.45, 0.75]
+cap = 0.35
+annex = 0.4
+walls = "paper"
+placed = { name = "temple", size = [8192, 6144], base_y = 5632, footprint = 384 }
+
+# A port: an anchor, the old charts' mark for a haven; its stock ends in knobs one time in two.
+[[symbols.slot]]
+id = "landmark.port"
+generator = "ink.landmark"
+seeds = [1, 4]
+
+[symbols.slot.params]
+kind = "port"
+width = [0.6, 0.75]
+height = [0.75, 0.88]
+cap = 0.0
+annex = 0.5
+placed = { name = "port", size = [4096, 5120], base_y = 4864, footprint = 256 }
+
+# Compass roses (R4 W2): the map's finishing touch, seen from above; each point split into a lit
+# face and a face away from the light. Two variants a slot (seeds 1 and 2).
+
+# A plain rose: eight points, one ring (now and then none), all in ink and paper.
+[[symbols.slot]]
+id = "ornament.compass.plain"
+generator = "ink.compass"
+seeds = [1, 2]
+
+[symbols.slot.params]
+points = 8
+radius = [0.8, 0.86]
+ratio = [0.45, 0.7]
+width = [0.1, 0.19]
+rings = [0, 1]
+ring = [0.45, 0.6]
+ticks = 0
+fleur = 0.0
+accent = 0.0
+placed = { name = "compass-plain", size = [16384, 16384], base_y = 8192, footprint = 7680 }
+
+# An ornate rose: sixteen points, a ticked band between two rings (now and then a third), a
+# fleur-de-lis beyond north and the north point's lit face in madder.
+[[symbols.slot]]
+id = "ornament.compass.ornate"
+generator = "ink.compass"
+seeds = [1, 2]
+
+[symbols.slot.params]
+points = 16
+radius = [0.66, 0.7]
+ratio = [0.6, 0.72]
+width = [0.1, 0.14]
+rings = [2, 3]
+ring = [0.5, 0.6]
+ticks = 64
+fleur = 1.0
+accent = 1.0
+placed = { name = "compass-ornate", size = [24576, 24576], base_y = 12288, footprint = 11776 }
+
+# Along the ways, and the ground between (D272): drawn by `ink.wayside`.
+
+# A windmill, its sails turned a seeded way; a gallery round it two times in five.
+[[symbols.slot]]
+id = "landmark.windmill"
+generator = "ink.wayside"
+seeds = [1, 4]
+
+[symbols.slot.params]
+kind = "windmill"
+width = [0.78, 0.88]
+height = [0.88, 0.95]
+annex = 0.4
+walls = "paper"
+placed = { name = "windmill", size = [7680, 9216], base_y = 8704, footprint = 384 }
+
+# A stone bridge on one to three arches.
+[[symbols.slot]]
+id = "landmark.bridge"
+generator = "ink.wayside"
+seeds = [1, 4]
+
+[symbols.slot.params]
+kind = "bridge"
+width = [0.8, 0.92]
+height = [0.6, 0.8]
+annex = 0.0
+walls = "paper"
+placed = { name = "bridge", size = [10240, 4608], base_y = 4224, footprint = 320 }
+
+# A wooden bridge of planks on two or three trestles, with rails (D274).
+[[symbols.slot]]
+id = "landmark.bridge.timber"
+generator = "ink.wayside"
+seeds = [1, 4]
+
+[symbols.slot.params]
+kind = "timber"
+width = [0.84, 0.93]
+height = [0.72, 0.88]
+annex = 0.0
+walls = "paper"
+placed = { name = "timber-bridge", size = [13312, 6144], base_y = 5632, footprint = 448 }
+
+# A cave: a dark mouth in a rocky knoll, a second one three times in ten.
+[[symbols.slot]]
+id = "landmark.cave"
+generator = "ink.wayside"
+seeds = [1, 4]
+
+[symbols.slot.params]
+kind = "cave"
+width = [0.75, 0.9]
+height = [0.7, 0.9]
+annex = 0.3
+placed = { name = "cave", size = [8192, 5632], base_y = 5248, footprint = 320 }
+
+# A ring of standing stones, two of them under a lintel one time in two.
+[[symbols.slot]]
+id = "landmark.stones"
+generator = "ink.wayside"
+seeds = [1, 4]
+
+[symbols.slot.params]
+kind = "stones"
+width = [0.78, 0.9]
+height = [0.75, 0.88]
+annex = 0.5
+placed = { name = "stones", size = [9216, 6656], base_y = 6272, footprint = 320 }
+
+# Open ground: a few long light strokes.
+[[symbols.slot]]
+id = "terrain.plain"
+generator = "ink.wayside"
+seeds = [1, 6]
+
+[symbols.slot.params]
+kind = "plain"
+width = [0.8, 0.92]
+height = [0.6, 0.85]
+annex = 0.0
+placed = { name = "plain", size = [12288, 5120], base_y = 4608, footprint = 384 }
+
+# A marsh: level strokes of water and tufts of reed.
+[[symbols.slot]]
+id = "terrain.marsh"
+generator = "ink.wayside"
+seeds = [1, 6]
+
+[symbols.slot.params]
+kind = "marsh"
+width = [0.75, 0.9]
+height = [0.7, 0.88]
+annex = 0.0
+placed = { name = "marsh", size = [10240, 6144], base_y = 5632, footprint = 384 }
+
+# An arrow for a way that leaves the map, pointing right.
+[[symbols.slot]]
+id = "ornament.arrow"
+generator = "ink.wayside"
+seeds = [1, 4]
+
+[symbols.slot.params]
+kind = "arrow"
+width = [0.7, 0.85]
+height = [0.45, 0.6]
+annex = 0.0
+placed = { name = "arrow", size = [7168, 4096], base_y = 3584, footprint = 384 }
+
+# For valleys and farmland: drawn by `ink.vale`, the lit faces in the paper's tone so that they stand out on coloured ground.
+
+# A hamlet of loose houses: three to five, lying free of each other.
+[[symbols.slot]]
+id = "settlement.hamlet.loose"
+generator = "ink.vale"
+seeds = [6, 9]
+
+[symbols.slot.params]
+shape = { kind = "cottages", width = [0.84, 0.92], height = [0.84, 0.9], count = [3, 5], size = [1400.0, 1800.0], extra = 0.0 }
+placed = { name = "loose-hamlet", size = [9216, 6144], base_y = 5632, footprint = 512 }
+
+# A village of loose houses: six to nine, now and then with a lane through them.
+[[symbols.slot]]
+id = "settlement.village.loose"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "cottages", width = [0.82, 0.92], height = [0.82, 0.92], count = [6, 9], size = [1400.0, 1800.0], extra = 0.5 }
+placed = { name = "loose-village", size = [12288, 8192], base_y = 7680, footprint = 512 }
+
+# A town of loose houses: twelve to twenty, more often than not with a lane through them.
+[[symbols.slot]]
+id = "settlement.town.loose"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "cottages", width = [0.84, 0.92], height = [0.84, 0.92], count = [12, 20], size = [1400.0, 1800.0], extra = 0.75 }
+placed = { name = "loose-town", size = [17408, 11264], base_y = 10752, footprint = 512 }
+
+# Bold hills: one brush-like arc or two, heavy enough to read small on green ground.
+[[symbols.slot]]
+id = "terrain.hill.bold"
+generator = "ink.vale"
+seeds = [4, 7]
+
+[symbols.slot.params]
+shape = { kind = "hills", width = [0.6, 0.86], height = [0.62, 0.86], count = [1, 2], size = [740.0, 920.0], extra = 0.0 }
+placed = { name = "bold-hill", group = "bold-hills", size = [12288, 5120], base_y = 4608, footprint = 448 }
+
+# Tents: one to three, ridge tents and round ones.
+[[symbols.slot]]
+id = "landmark.tents"
+generator = "ink.vale"
+seeds = [5, 8]
+
+[symbols.slot.params]
+shape = { kind = "tents", width = [0.88, 0.92], height = [0.82, 0.9], count = [1, 3], size = [2700.0, 3200.0], extra = 0.4 }
+placed = { name = "tents", size = [11264, 5632], base_y = 5120, footprint = 448 }
+
+# A boulder, or two.
+[[symbols.slot]]
+id = "terrain.boulder"
+generator = "ink.vale"
+seeds = [5, 8]
+
+[symbols.slot.params]
+shape = { kind = "boulders", width = [0.8, 0.9], height = [0.8, 0.86], count = [1, 2], size = [3000.0, 3900.0], extra = 0.0 }
+placed = { name = "boulder", size = [8192, 4096], base_y = 3584, footprint = 384 }
+
+# A ploughed field, to lie beside a windmill or a village: furrows that close up as they run away from the viewer; two
+# times in five a second piece ploughed across the first.
+[[symbols.slot]]
+id = "terrain.field"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "field", width = [0.8, 0.92], height = [0.72, 0.88], count = [8, 11], size = [120.0, 160.0], extra = 0.4 }
+placed = { name = "field", size = [12288, 5120], base_y = 4608, footprint = 448 }
+
+# A second broadleaf, for woods and standing alone: loose clumps of leaves on a forked trunk that shows between them.
+[[symbols.slot]]
+id = "tree.broadleaf.open"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "tree", width = [0.84, 0.9], height = [0.86, 0.93], count = [4, 5], size = [900.0, 1200.0], extra = 0.0 }
+placed = { name = "open-broadleaf", group = "forest", size = [7168, 7680], base_y = 7168, footprint = 320 }
+
+# A ring of low stones on a worn circle: the ring reads at map size, where the taller standing stones stand as a cluster.
+[[symbols.slot]]
+id = "landmark.stones.ring"
+generator = "ink.vale"
+seeds = [5, 8]
+
+[symbols.slot.params]
+shape = { kind = "ring", width = [0.86, 0.92], height = [0.8, 0.9], count = [9, 11], size = [740.0, 920.0], extra = 0.4 }
+placed = { name = "stone-ring", size = [11264, 5632], base_y = 5120, footprint = 384 }
+
+# Settlements in clusters, low mountains that differ, withered trees and finishing touches: drawn by the same generator.
+
+# A hamlet of larger houses standing close, three to five.
+[[symbols.slot]]
+id = "settlement.hamlet.clustered"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "clustered", width = [0.84, 0.92], height = [0.84, 0.9], count = [3, 5], size = [2100.0, 2700.0], extra = 0.0 }
+placed = { name = "clustered-hamlet", size = [11264, 7168], base_y = 6656, footprint = 512 }
+
+# A village in one cluster or two, a house or two apart: six to nine.
+[[symbols.slot]]
+id = "settlement.village.clustered"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "clustered", width = [0.84, 0.92], height = [0.84, 0.92], count = [6, 9], size = [2100.0, 2700.0], extra = 0.0 }
+placed = { name = "clustered-village", size = [15360, 9216], base_y = 8704, footprint = 512 }
+
+# A town in two clusters with a lane between them: twelve to twenty.
+[[symbols.slot]]
+id = "settlement.town.clustered"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "clustered", width = [0.86, 0.92], height = [0.86, 0.92], count = [12, 20], size = [2100.0, 2700.0], extra = 0.0 }
+placed = { name = "clustered-town", size = [22528, 12800], base_y = 12288, footprint = 512 }
+
+# Low mountains in six shapes, to stand among the ones of `terrain.mountain.low` in one range: as high, with the same pen.
+[[symbols.slot]]
+id = "terrain.mountain.low.more"
+generator = "ink.vale"
+seeds = [1, 6]
+
+[symbols.slot.params]
+shape = { kind = "mountain", width = [0.88, 0.94], height = [0.72, 0.88], count = [6, 6], size = [1024.0, 1024.0], extra = 0.0 }
+placed = { name = "low-mountain-more", group = "low-mountain-more", size = [24576, 10240], base_y = 9216, footprint = 512 }
+
+# A tree gone dry, a few brown tufts left on it.
+[[symbols.slot]]
+id = "tree.dry"
+generator = "ink.vale"
+seeds = [7, 10]
+
+[symbols.slot.params]
+shape = { kind = "dry", width = [0.8, 0.9], height = [0.84, 0.92], count = [3, 5], size = [600.0, 900.0], extra = 0.0 }
+placed = { name = "dry-tree", group = "forest", size = [7168, 7680], base_y = 7168, footprint = 320 }
+
+# A bare tree.
+[[symbols.slot]]
+id = "tree.bare"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "bare", width = [0.8, 0.9], height = [0.84, 0.92], count = [3, 5], size = [460.0, 680.0], extra = 0.0 }
+placed = { name = "bare-tree", group = "forest", size = [7168, 7680], base_y = 7168, footprint = 320 }
+
+# A compass rose of eight points in a ticked ring, with its four letters.
+[[symbols.slot]]
+id = "ornament.compass.lettered"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "rose", width = [0.93, 0.93], height = [0.9, 0.9], count = [8, 8], size = [1500.0, 1800.0], extra = 0.0 }
+placed = { name = "compass-lettered", size = [22528, 22528], base_y = 11264, footprint = 10752 }
+
+# The ornament of a frame's lower left corner, anchored there: turned a quarter turn at a time for the others.
+[[symbols.slot]]
+id = "ornament.corner"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "corner", width = [0.88, 0.88], height = [0.88, 0.88], count = [3, 5], size = [1024.0, 1024.0], extra = 0.0 }
+placed = { name = "corner", size = [12288, 12288], base_y = 11520, footprint = 512 }
+
+# A sea serpent, its neck and its loops standing out of the water: four poses by turns. The three monsters mark danger at sea.
+[[symbols.slot]]
+id = "ornament.sea.serpent"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "serpent", width = [0.92, 0.92], height = [0.94, 0.94], count = [4, 4], size = [1024.0, 1024.0], extra = 0.0 }
+placed = { name = "sea-serpent", size = [30720, 27648], base_y = 24576, footprint = 3072 }
+
+# A leviathan, half out of the water.
+[[symbols.slot]]
+id = "ornament.sea.leviathan"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "leviathan", width = [0.92, 0.92], height = [0.94, 0.94], count = [4, 4], size = [1024.0, 1024.0], extra = 0.0 }
+placed = { name = "sea-leviathan", size = [30720, 27648], base_y = 24576, footprint = 3072 }
+
+# A kraken, its arms round it; two of its poses hold a ship.
+[[symbols.slot]]
+id = "ornament.sea.kraken"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "kraken", width = [0.9, 0.9], height = [0.94, 0.94], count = [4, 4], size = [1024.0, 1024.0], extra = 0.0 }
+placed = { name = "sea-kraken", size = [30720, 27648], base_y = 24576, footprint = 3072 }
+
+# A slender conifer for a dense wood, beside the broad fir: tall, narrow and light, in four habits by turns.
+[[symbols.slot]]
+id = "tree.conifer.slender"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "slender", width = [0.6, 0.74], height = [0.82, 0.94], count = [5, 7], size = [512.0, 512.0], extra = 0.0 }
+placed = { name = "slender-conifer", group = "forest", size = [3584, 9216], base_y = 8704, footprint = 256 }
+
+# Six more low mountains, each of another shape, its shaded side in loose strokes: kept for maps that have them (D346).
+[[symbols.slot]]
+id = "terrain.mountain.low.hatched"
+generator = "ink.vale"
+seeds = [1, 6]
+
+[symbols.slot.params]
+shape = { kind = "hatched", width = [0.88, 0.94], height = [0.72, 0.88], count = [6, 6], size = [1024.0, 1024.0], extra = 0.0 }
+placed = { name = "low-mountain-hatched", group = "low-mountain-hatched", size = [24576, 10240], base_y = 9216, footprint = 512 }
+
+# Six more low mountains, to stand among the others in one range: each of another shape, a short shade of fine strokes under
+# each of its tops (D345). Of the eight the fifth and the seventh were not taken.
+[[symbols.slot]]
+id = "terrain.mountain.low.hatched.short"
+generator = "ink.vale"
+seeds = [1, 8]
+
+[symbols.slot.params]
+shape = { kind = "gullied", width = [0.88, 0.94], height = [0.72, 0.88], count = [8, 8], size = [1024.0, 1024.0], extra = 0.0 }
+placed = { name = "low-mountain-short", group = "low-mountain-hatched", size = [24576, 10240], base_y = 9216, footprint = 512 }
+
+# A lighthouse, on a rock or a cape, light or smoke at its top.
+[[symbols.slot]]
+id = "landmark.lighthouse"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "lighthouse", width = [0.92, 0.92], height = [0.94, 0.94], count = [4, 4], size = [1024.0, 1024.0], extra = 0.0 }
+placed = { name = "lighthouse", size = [8192, 12800], base_y = 12288, footprint = 512 }
+
+# A temple site: a stepped floor and rows of columns, whole, roofless, half fallen, and seen from its corner.
+[[symbols.slot]]
+id = "landmark.temple.columns"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "columns", width = [0.92, 0.92], height = [0.94, 0.94], count = [4, 4], size = [1024.0, 1024.0], extra = 0.0 }
+placed = { name = "temple-columns", size = [13312, 8704], base_y = 8192, footprint = 512 }
+
+# A pyramid: smooth, stepped, three together, and a broken one half buried.
+[[symbols.slot]]
+id = "landmark.pyramid"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "pyramid", width = [0.92, 0.92], height = [0.94, 0.94], count = [4, 4], size = [1024.0, 1024.0], extra = 0.0 }
+placed = { name = "pyramid", size = [13312, 8192], base_y = 7680, footprint = 512 }
+
+# Animals of the land, four poses each, at least one from each part of the world. An elk, the broad-antlered one.
+[[symbols.slot]]
+id = "ornament.land.elk"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "elk", width = [0.92, 0.92], height = [0.94, 0.94], count = [4, 4], size = [1024.0, 1024.0], extra = 0.0 }
+placed = { name = "land-elk", size = [16384, 14848], base_y = 14080, footprint = 768 }
+
+# A camel: one hump or two, standing, walking under a load, lying down.
+[[symbols.slot]]
+id = "ornament.land.camel"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "camel", width = [0.92, 0.92], height = [0.94, 0.94], count = [4, 4], size = [1024.0, 1024.0], extra = 0.0 }
+placed = { name = "land-camel", size = [16384, 14848], base_y = 14080, footprint = 768 }
+
+# An elephant, of Africa and of Asia by turns.
+[[symbols.slot]]
+id = "ornament.land.elephant"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "elephant", width = [0.92, 0.92], height = [0.94, 0.94], count = [4, 4], size = [1024.0, 1024.0], extra = 0.0 }
+placed = { name = "land-elephant", size = [16384, 14848], base_y = 14080, footprint = 768 }
+
+# A bear.
+[[symbols.slot]]
+id = "ornament.land.bear"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "bear", width = [0.92, 0.92], height = [0.94, 0.94], count = [4, 4], size = [1024.0, 1024.0], extra = 0.0 }
+placed = { name = "land-bear", size = [16384, 14848], base_y = 14080, footprint = 768 }
+
+# A lion, and in one pose a lioness.
+[[symbols.slot]]
+id = "ornament.land.lion"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "lion", width = [0.92, 0.92], height = [0.94, 0.94], count = [4, 4], size = [1024.0, 1024.0], extra = 0.0 }
+placed = { name = "land-lion", size = [16384, 14848], base_y = 14080, footprint = 768 }
+
+# A kangaroo.
+[[symbols.slot]]
+id = "ornament.land.kangaroo"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "kangaroo", width = [0.92, 0.92], height = [0.94, 0.94], count = [4, 4], size = [1024.0, 1024.0], extra = 0.0 }
+placed = { name = "land-kangaroo", size = [16384, 14848], base_y = 14080, footprint = 768 }
+
+# A llama.
+[[symbols.slot]]
+id = "ornament.land.llama"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "llama", width = [0.92, 0.92], height = [0.94, 0.94], count = [4, 4], size = [1024.0, 1024.0], extra = 0.0 }
+placed = { name = "land-llama", size = [16384, 14848], base_y = 14080, footprint = 768 }
+
+# A penguin, and in one pose a small group on its floe.
+[[symbols.slot]]
+id = "ornament.land.penguin"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "penguin", width = [0.92, 0.92], height = [0.94, 0.94], count = [4, 4], size = [1024.0, 1024.0], extra = 0.0 }
+placed = { name = "land-penguin", size = [16384, 14848], base_y = 14080, footprint = 768 }
+
+# A stag, the deer with branching antlers and a mane.
+[[symbols.slot]]
+id = "ornament.land.stag"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "stag", width = [0.92, 0.92], height = [0.94, 0.94], count = [4, 4], size = [1024.0, 1024.0], extra = 0.0 }
+placed = { name = "land-stag", size = [16384, 14848], base_y = 14080, footprint = 768 }
+
+# A dragon of four legs and two wings: in flight, coiled round its hoard, breathing fire, asleep. Four poses by turns.
+[[symbols.slot]]
+id = "ornament.creature.dragon"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "dragon", width = [0.92, 0.92], height = [0.94, 0.94], count = [4, 4], size = [1024.0, 1024.0], extra = 0.0 }
+placed = { name = "creature-dragon", size = [34816, 31744], base_y = 28672, footprint = 3072 }
+
+# A centaur, always with a lance. Four poses by turns.
+[[symbols.slot]]
+id = "ornament.creature.centaur"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "centaur", width = [0.92, 0.92], height = [0.94, 0.94], count = [4, 4], size = [1024.0, 1024.0], extra = 0.0 }
+placed = { name = "creature-centaur", size = [27648, 27648], base_y = 24576, footprint = 3072 }
+
+# A golem of rough blocks, far taller than a tree. Four poses by turns.
+[[symbols.slot]]
+id = "ornament.creature.golem"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "golem", width = [0.92, 0.92], height = [0.94, 0.94], count = [4, 4], size = [1024.0, 1024.0], extra = 0.0 }
+placed = { name = "creature-golem", size = [32768, 36864], base_y = 33792, footprint = 3072 }
+
+# A warg, the great wolf of the northern tales. Four poses by turns.
+[[symbols.slot]]
+id = "ornament.creature.warg"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "warg", width = [0.92, 0.92], height = [0.94, 0.94], count = [4, 4], size = [1024.0, 1024.0], extra = 0.0 }
+placed = { name = "creature-warg", size = [27648, 23552], base_y = 20480, footprint = 3072 }
+
+# A cyclops, the one-eyed giant. Four poses by turns.
+[[symbols.slot]]
+id = "ornament.creature.cyclops"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "cyclops", width = [0.92, 0.92], height = [0.94, 0.94], count = [4, 4], size = [1024.0, 1024.0], extra = 0.0 }
+placed = { name = "creature-cyclops", size = [30720, 30720], base_y = 27648, footprint = 3072 }
+
+# A watcher: the wheel whose rims are full of eyes, of Ezekiel's vision, floating. Four poses by turns.
+[[symbols.slot]]
+id = "ornament.creature.watcher"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "watcher", width = [0.92, 0.92], height = [0.94, 0.94], count = [4, 4], size = [1024.0, 1024.0], extra = 0.0 }
+placed = { name = "creature-watcher", size = [30720, 30720], base_y = 27648, footprint = 3072 }
+
+# A mimic: a thing that is not what it seems. Four poses by turns.
+[[symbols.slot]]
+id = "ornament.creature.mimic"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "mimic", width = [0.92, 0.92], height = [0.94, 0.94], count = [4, 4], size = [1024.0, 1024.0], extra = 0.0 }
+placed = { name = "creature-mimic", size = [26624, 24576], base_y = 21504, footprint = 3072 }
+
+# A village of larger houses close together, each seen whole: six to nine.
+[[symbols.slot]]
+id = "settlement.village.close"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "close", width = [0.92, 0.94], height = [0.94, 0.96], count = [6, 9], size = [3200.0, 3700.0], extra = 0.0 }
+placed = { name = "close-village", size = [17920, 13312], base_y = 12800, footprint = 512 }
+
+# A town of the same houses: twelve to eighteen.
+[[symbols.slot]]
+id = "settlement.town.close"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "close", width = [0.92, 0.94], height = [0.94, 0.96], count = [12, 18], size = [3200.0, 3700.0], extra = 0.0 }
+placed = { name = "close-town", size = [25600, 17920], base_y = 17408, footprint = 512 }
+
+# Low mountains in a fine, sketched line, lightly shaded: six shapes that run on into one another in a range.
+[[symbols.slot]]
+id = "terrain.mountain.low.fine"
+generator = "ink.vale"
+seeds = [1, 6]
+
+[symbols.slot.params]
+shape = { kind = "fine", width = [0.9, 0.94], height = [0.74, 0.88], count = [6, 6], size = [1024.0, 1024.0], extra = 0.0 }
+placed = { name = "low-mountain-fine", group = "low-mountain-fine", size = [24576, 10240], base_y = 9216, footprint = 512 }
+
+# A tall pine: a bare trunk under a high flat crown, in four shapes by turns.
+[[symbols.slot]]
+id = "tree.pine"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "pine", width = [0.82, 0.89], height = [0.86, 0.95], count = [4, 4], size = [512.0, 512.0], extra = 0.0 }
+placed = { name = "pine", group = "forest", size = [7168, 11776], base_y = 11264, footprint = 320 }
+
+# A stone dam across a valley, seen a little from above: bowed, on buttresses, between two towers, and stepped.
+[[symbols.slot]]
+id = "landmark.dam"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "dam", width = [0.92, 0.92], height = [0.94, 0.94], count = [4, 4], size = [1024.0, 1024.0], extra = 0.0 }
+placed = { name = "dam", size = [18432, 11776], base_y = 11264, footprint = 512 }
+
+# A ruined row of arches: falling away, in two storeys, with a gap in it, and running away from the viewer.
+[[symbols.slot]]
+id = "landmark.arches"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "arches", width = [0.92, 0.92], height = [0.94, 0.94], count = [4, 4], size = [1024.0, 1024.0], extra = 0.0 }
+placed = { name = "arches", size = [18432, 9216], base_y = 8704, footprint = 512 }
+
+# A tall keep with two towers: round ones, turrets, on a crag, and behind its gate.
+[[symbols.slot]]
+id = "landmark.keep"
+generator = "ink.vale"
+seeds = [1, 4]
+
+[symbols.slot.params]
+shape = { kind = "keep", width = [0.92, 0.92], height = [0.94, 0.94], count = [4, 4], size = [1024.0, 1024.0], extra = 0.0 }
+placed = { name = "keep", size = [10752, 15360], base_y = 14848, footprint = 512 }
+
+# A plain solid star of eight points, long north and south, with its four letters and no ring: slender, and stout.
+[[symbols.slot]]
+id = "ornament.compass.star"
+generator = "ink.vale"
+seeds = [1, 2]
+
+[symbols.slot.params]
+shape = { kind = "star", width = [0.93, 0.93], height = [0.9, 0.9], count = [8, 8], size = [1700.0, 1950.0], extra = 0.0 }
+placed = { name = "compass-star", size = [22528, 22528], base_y = 11264, footprint = 10752 }
+
+# A frame's corner of straight lines, anchored and turned as the other, for a frame of one line: by steps, and by nested angles.
+[[symbols.slot]]
+id = "ornament.corner.stepped"
+generator = "ink.vale"
+seeds = [1, 2]
+
+[symbols.slot.params]
+shape = { kind = "stepped", width = [0.88, 0.88], height = [0.88, 0.88], count = [4, 4], size = [1024.0, 1024.0], extra = 0.0 }
+placed = { name = "corner-stepped", size = [12288, 12288], base_y = 11520, footprint = 512 }
+
+# And for a frame of two lines, a broad one and a fine one inside it: round a square block, and with a square of its own.
+[[symbols.slot]]
+id = "ornament.corner.stepped.double"
+generator = "ink.vale"
+seeds = [3, 4]
+
+[symbols.slot.params]
+shape = { kind = "stepped", width = [0.88, 0.88], height = [0.88, 0.88], count = [4, 4], size = [1024.0, 1024.0], extra = 0.0 }
+placed = { name = "corner-stepped-double", size = [12288, 12288], base_y = 11520, footprint = 512 }

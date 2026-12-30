@@ -1,0 +1,51 @@
+[package]
+name = "fantasymapcraft-tools"
+description = "FantasyMapCraft commands over the engine registry and transactions"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+fantasymapcraft-base.workspace = true
+# A Battle map's rooms, walls and openings (R7 §3): the plan's operations and its stored form.
+fantasymapcraft-battle.workspace = true
+# Stack entries, for generated land.
+fantasymapcraft-brush-model.workspace = true
+# Draws lines and realms (LI3); the one conversion of a stored line into `lines`' inputs.
+fantasymapcraft-derive.workspace = true
+fantasymapcraft-doc.workspace = true
+fantasymapcraft-engine.workspace = true
+fantasymapcraft-format.workspace = true
+fantasymapcraft-geom.workspace = true
+fantasymapcraft-lines.workspace = true
+fantasymapcraft-pack.workspace = true
+fantasymapcraft-paper.workspace = true
+fantasymapcraft-platform.workspace = true
+# Placement of fills and sprays (SC1), stored by the scatter commands (SC4).
+fantasymapcraft-render.workspace = true
+fantasymapcraft-scatter.workspace = true
+# Rows of houses along a town's streets (R6 C4).
+fantasymapcraft-city.workspace = true
+# The Hand, which conditions a spray's samples into its path.
+fantasymapcraft-stroke.workspace = true
+fantasymapcraft-worldgen.workspace = true
+schemars.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+# Derived names are cut at grapheme boundaries (#442).
+unicode-segmentation.workspace = true
+
+[dev-dependencies]
+craft-fonts.workspace = true
+png.workspace = true
+craft-testkit.workspace = true
+fantasymapcraft-testkit.workspace = true
+
+[[test]]
+name = "it"
+path = "tests/it/main.rs"

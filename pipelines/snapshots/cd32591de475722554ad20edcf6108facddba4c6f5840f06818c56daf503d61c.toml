@@ -1,0 +1,33 @@
+generator = "ink.vale"
+version = 1
+
+[params]
+slot = "ornament.creature.cyclops"
+
+[params.hand]
+hatch_angle = 0.02
+hatch_spacing = 420.0
+light = [-1.0, -1.0]
+step = 128.0
+stipple = 448.0
+taper = 0.3
+tolerance = 0.02
+variation = 0.35
+view = "oblique"
+wavelength = 3072.0
+weight = 300.0
+wobble = 64.0
+
+[params.placed]
+base_y = 27648
+footprint = 3072
+name = "creature-cyclops"
+size = [30720, 30720]
+
+[params.shape]
+count = [4, 4]
+extra = 0.0
+height = [0.94, 0.94]
+kind = "cyclops"
+size = [1024.0, 1024.0]
+width = [0.92, 0.92]

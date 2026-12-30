@@ -1,0 +1,37 @@
+[package]
+name = "fantasymapcraft-format"
+description = "FantasyMapCraft layer 5: format 0 (development only): the map bundle, the journal patch codec, the patches between versions (undo and redo) and checkpoint content, within hostile-input limits"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+crc32fast.workspace = true
+miniz_oxide.workspace = true
+fantasymapcraft-base.workspace = true
+# A Battle map's wall plan is checked whole on every read and every patch that writes one (`battle::stored::read`):
+# that its walls meet only at their ends is a check `doc` is below.
+fantasymapcraft-battle.workspace = true
+# Stack entries, for the patch that appends to a painted stack.
+fantasymapcraft-brush-model.workspace = true
+fantasymapcraft-city.workspace = true
+fantasymapcraft-doc.workspace = true
+# Grid points, for the vertices a painted edit carries.
+fantasymapcraft-geom.workspace = true
+fantasymapcraft-journal.workspace = true
+# A pack file's content (`.fmpack`).
+fantasymapcraft-pack.workspace = true
+schemars.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+# Hostile-input sweeps (`hostile::hammer`).
+craft-testkit.workspace = true
+# The in-memory file system, to store checkpoint content through the journal.
+fantasymapcraft-testkit.workspace = true

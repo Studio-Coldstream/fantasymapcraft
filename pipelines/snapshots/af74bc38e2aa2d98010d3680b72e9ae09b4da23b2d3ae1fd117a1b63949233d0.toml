@@ -1,0 +1,38 @@
+generator = "pencil.wayside"
+version = 1
+
+[params]
+height = [0.86, 0.92]
+kind = "windmill"
+slot = "landmark.windmill"
+walls = "paper"
+width = [0.74, 0.82]
+
+[params.hand]
+hatch_angle = 0.03
+hatch_spacing = 380.0
+light = [-1.0, -1.0]
+step = 112.0
+stipple = 400.0
+taper = 0.35
+tolerance = 0.02
+variation = 0.55
+view = "oblique"
+wavelength = 2000.0
+weight = 280.0
+wobble = 40.0
+
+[params.placed]
+base_y = 10752
+footprint = 512
+name = "windmill"
+size = [9216, 11264]
+
+[params.touch]
+bands = [4, 6]
+offset = [0.7, 1.5]
+overshoot = [1.0, 3.0]
+press = 1.9
+reach = [0.6, 0.85]
+restate = 0.7
+span = [0.35, 0.7]

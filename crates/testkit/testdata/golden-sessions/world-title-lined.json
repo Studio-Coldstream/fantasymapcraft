@@ -1,0 +1,32 @@
+[
+  {
+    "why": "A title in the other border of that package: lines, holes, a bottom edge of its own, and the ornament on it.",
+    "tool": "map.new",
+    "args": {
+      "kind": "world",
+      "seed": 54,
+      "title": "Lined Marches",
+      "half_extent_mu": 256
+    }
+  },
+  {
+    "tool": "look.apply",
+    "args": {
+      "pack": "world-pencil",
+      "look": "graphite"
+    }
+  },
+  {
+    "tool": "finish.title",
+    "args": {
+      "text": "The Lined Marches",
+      "x": 0,
+      "y": -100,
+      "size": 2,
+      "drawn_as": {
+        "pack": "community.test-pack",
+        "id": "lined"
+      }
+    }
+  }
+]

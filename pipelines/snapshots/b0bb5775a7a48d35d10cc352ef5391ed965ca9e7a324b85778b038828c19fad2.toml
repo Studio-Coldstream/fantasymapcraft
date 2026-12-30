@@ -1,0 +1,28 @@
+generator = "opening.arch"
+version = 1
+
+[params]
+band = [0.04, 0.07]
+gap = [0.9, 1.7]
+pier = [0.16, 0.26]
+slot = "opening.arch"
+stand = [0.05, 0.12]
+wall = 0.28
+
+[params.hand]
+hatch_angle = 0.02
+hatch_spacing = 115.0
+light = [-1.0, -1.0]
+step = 48.0
+stipple = 200.0
+taper = 0.04
+tolerance = 0.01
+variation = 0.2
+view = "top_down"
+wavelength = 1600.0
+weight = 130.0
+wobble = 14.0
+
+[params.placed]
+name = "arch"
+size = [12288, 8192]

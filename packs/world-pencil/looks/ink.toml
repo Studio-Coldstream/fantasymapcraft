@@ -1,0 +1,33 @@
+id = "ink"
+name = "Pencil, Ink"
+mode = "world"
+theme = "pencil"
+palette = "pencil-ink"
+
+[styles."world.paper"]
+fill = "#f8f6f0"
+
+# The land is the paper and the line along the shore draws it, as in Graphite; the three broken lines
+# out to sea are the same strokes in a pen.
+[styles."world.land"]
+fill = "#f8f6f0"
+ink = "#1c1c1e"
+water_line = { distance = 0.4, width = 0.8 }
+coast = { smoothing = 0.8, ripples = { count = 3, first = 4.0, spacing = 4.5, growth = 1.25, fade = 0.6, pen = { width = 0.55, swell = 0.5, wobble = 0.6, breaks = 0.3 } } }
+
+[styles."world.water"]
+fill = "#e1e4e7"
+ink = "#2b2d31"
+water_line = { distance = 0.4, width = 0.8 }
+
+# The terrain layer stands for the palette's shade, so a map's own shade changes both (#855).
+[styles."world.terrain"]
+fill = "#c8c8c8"
+ink = "#1c1c1e"
+
+[styles."world.places"]
+fill = "#f8f6f0"
+ink = "#1c1c1e"
+
+[styles."world.realms"]
+ink = "#1c1c1e"

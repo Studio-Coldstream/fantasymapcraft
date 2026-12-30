@@ -1,0 +1,11 @@
+{
+  "format": "fantasymapcraft-conformance-case",
+  "version": 1,
+  "what": "land strokes appended to the top shore of a synthetic coast within one 64-map-unit index cell area; the measured stroke checks the coast at every handoff",
+  "required_by": "P1b-O3 (E13)",
+  "stack": [
+    {"coast": {"centre": [600, 600], "radius": 300, "strokes": 8, "wobble": 12}},
+    {"append": [{"path": [[600, 295], [606, 293], [612, 294]], "ms": 600}]}
+  ],
+  "stroke": {"path": [[602, 295], [608, 291], [614, 289]], "ms": 900, "device": "pen"}
+}

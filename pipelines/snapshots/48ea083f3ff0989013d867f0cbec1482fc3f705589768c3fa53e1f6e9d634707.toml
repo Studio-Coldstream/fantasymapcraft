@@ -1,0 +1,28 @@
+generator = "prop.ladder"
+version = 1
+
+[params]
+length = [1.5, 2.0]
+missing = 0.12
+rope = 0.35
+rung = [0.22, 0.3]
+slot = "prop.ladder"
+width = [0.36, 0.42]
+
+[params.hand]
+hatch_angle = 0.02
+hatch_spacing = 115.0
+light = [-1.0, -1.0]
+step = 48.0
+stipple = 200.0
+taper = 0.04
+tolerance = 0.01
+variation = 0.2
+view = "top_down"
+wavelength = 1600.0
+weight = 130.0
+wobble = 14.0
+
+[params.placed]
+name = "ladder"
+size = [12288, 12288]

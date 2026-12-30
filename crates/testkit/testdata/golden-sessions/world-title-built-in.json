@@ -1,0 +1,5 @@
+[
+  {"why":"A built-in title border, unchanged when package borders became available.","tool":"map.new","args":{"kind":"world","seed":51,"title":"Old Marches","half_extent_mu":256}},
+  {"tool":"look.apply","args":{"pack":"world-parchment","look":"parchment"}},
+  {"tool":"finish.title","args":{"text":"Old Marches","subtitle":"In the west","border":"banner","x":0,"y":-100,"size":2}}
+]

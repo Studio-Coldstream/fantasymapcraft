@@ -1,0 +1,21 @@
+# Twin peaks with a saddle between them, in the same box as mountain-a.
+id = "mountain-b"
+mode = "world"
+slot = "terrain.mountain"
+variant_group = "mountains"
+weight = 2
+view = "oblique"
+size = [16384, 16384]
+anchor = [8192, 15360]
+default_size = 6144
+footprint = { outer = [[1024, 14336], [1024, 16384], [15360, 16384], [15360, 14336]] }
+
+[[parts]]
+role = "ground"
+kind = "fill"
+fill = [{ outer = [[1024, 15360], [15360, 15360], [11264, 3072], [8192, 8192], [5120, 1024]] }]
+
+[[parts]]
+role = "ink"
+kind = "ink"
+line = { points = [[1024, 15360], [5120, 1024], [8192, 8192], [11264, 3072], [15360, 15360]] }

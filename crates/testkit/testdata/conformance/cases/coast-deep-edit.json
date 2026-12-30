@@ -1,0 +1,12 @@
+{
+  "format": "fantasymapcraft-conformance-case",
+  "version": 1,
+  "what": "a land stroke across a synthetic coast's shore where a stroke under a later one was deleted: the stack replayed without it, its far coast's rounding included",
+  "required_by": "P1b-O5b",
+  "stack": [
+    { "coast": { "centre": [600, 600], "radius": 300, "strokes": 8, "wobble": 12 } },
+    { "append": [ { "path": [[420, 330], [560, 280], [700, 300]], "ms": 700 }, { "path": [[480, 360], [600, 250], [760, 330]], "ms": 800 } ] },
+    { "deep_edit": { "entry": 8, "edit": "delete" } }
+  ],
+  "stroke": { "path": [[520, 420], [580, 300], [650, 230]], "ms": 900, "device": "pen" }
+}

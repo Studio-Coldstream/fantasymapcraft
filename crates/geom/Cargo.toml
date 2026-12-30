@@ -1,0 +1,24 @@
+[package]
+name = "fantasymapcraft-geom"
+description = "FantasyMapCraft layer 1: integer-grid paths and rings, polygon booleans, spatial cells, canonical flattening"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+fantasymapcraft-base.workspace = true
+i_overlay.workspace = true
+# Not used directly: depended on only to pin the versions i_overlay uses, whose sizes the memory
+# bound counts (`src/budget.rs`).
+i_key_sort.workspace = true
+i_tree.workspace = true
+kurbo.workspace = true
+
+[dev-dependencies]
+# Hostile-input sweeps (`hostile::hammer`).
+craft-testkit.workspace = true

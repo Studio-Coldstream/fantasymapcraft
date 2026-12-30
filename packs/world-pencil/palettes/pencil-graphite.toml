@@ -1,0 +1,121 @@
+id = "pencil-graphite"
+name = "Pencil, Graphite"
+mode = "world"
+
+[roles]
+paper = "#f2efe7"
+ground = "#f2efe7"
+sea = "#dbdde0"
+shade = "#6e71774d"
+forest = "#f2efe7"
+forest_shade = "#cfd1d5"
+ink = "#3d3f44"
+water_ink = "#4d5056"
+settlement = "#2f3135"
+realm_1 = "#e7865e"
+realm_2 = "#71a8f7"
+realm_3 = "#9cc696"
+realm_4 = "#cdadd5"
+realm_5 = "#e6af5b"
+realm_6 = "#9de1f3"
+realm_7 = "#cf86ca"
+realm_8 = "#a99f94"
+biome_grass = "#cfdbaf"
+biome_forest = "#b6c490"
+biome_farmland = "#f6e192"
+biome_marsh = "#a3cfc7"
+biome_desert = "#efcb7d"
+biome_highland = "#c1a892"
+biome_tundra = "#d3e5fd"
+biome_waste = "#a9acb7"
+
+[print.paper]
+grey = 255
+
+[print.ground]
+grey = 255
+
+[print.sea]
+grey = 255
+pattern = "water-lines"
+
+[print.shade]
+grey = 200
+pattern = "stipple"
+
+[print.forest]
+grey = 255
+
+[print.forest_shade]
+grey = 225
+
+[print.ink]
+grey = 60
+
+[print.water_ink]
+grey = 90
+
+[print.settlement]
+grey = 30
+
+[print.realm_1]
+grey = 170
+pattern = "border-dash"
+
+[print.realm_2]
+grey = 170
+pattern = "border-dot"
+
+[print.realm_3]
+grey = 170
+pattern = "border-dash-dot"
+
+[print.realm_4]
+grey = 170
+pattern = "border-long-dash"
+
+[print.realm_5]
+grey = 170
+pattern = "border-dash-dot-dot"
+
+[print.realm_6]
+grey = 170
+pattern = "border-double"
+
+[print.realm_7]
+grey = 170
+pattern = "border-tick"
+
+[print.realm_8]
+grey = 170
+pattern = "border-cross"
+
+[print.biome_grass]
+grey = 216
+
+[print.biome_forest]
+grey = 212
+pattern = "stipple"
+
+[print.biome_farmland]
+grey = 212
+pattern = "hatch"
+
+[print.biome_marsh]
+grey = 174
+pattern = "hatch"
+
+[print.biome_desert]
+grey = 250
+pattern = "hatch"
+
+[print.biome_highland]
+grey = 174
+pattern = "stipple"
+
+[print.biome_tundra]
+grey = 250
+pattern = "stipple"
+
+[print.biome_waste]
+grey = 178

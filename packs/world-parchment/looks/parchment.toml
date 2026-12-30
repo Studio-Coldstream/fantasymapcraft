@@ -1,0 +1,31 @@
+id = "parchment"
+name = "Parchment"
+mode = "world"
+theme = "parchment"
+palette = "parchment"
+
+[styles."world.paper"]
+fill = "#efe3c6"
+
+[styles."world.land"]
+fill = "#d8c49a"
+ink = "#1f1508"
+water_line = { distance = 1.5, width = 0.15 }
+# Inked, three ripples (05-themes' World default, HP-02; D187): three lines stepping out to sea
+# on a smoothed copy of the coast, each wider apart and fainter, drawn with a swelling pen.
+coast = { smoothing = 0.5, ripples = { count = 3, first = 3.0, spacing = 3.0, growth = 1.2, fade = 0.5, pen = { width = 0.3, swell = 0.4, wobble = 0.3, breaks = 0.0 } } }
+
+[styles."world.water"]
+fill = "#bfd0c6"
+ink = "#3d5862"
+
+[styles."world.terrain"]
+fill = "#b99c6a"
+ink = "#1f1508"
+
+[styles."world.places"]
+fill = "#efe3c6"
+ink = "#1f1508"
+
+[styles."world.realms"]
+ink = "#1f1508"

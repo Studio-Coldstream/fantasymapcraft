@@ -1,0 +1,30 @@
+format = 1
+id = "land.fill"
+version = 1
+name = "Land"
+kind = "region"
+compose = "unite"
+
+[hand]
+dejitter = 0.2
+stabiliser = { pulled = { px = 8.0 } }
+prediction_ms = 12
+
+[hand.mouse]
+speed_to_pressure = { points = [[0.0, 1.0], [1.0, 0.25]] }
+taper_in = { px = 4.0 }
+taper_out = { px = 4.0 }
+
+[body]
+nib = "round"
+size = { px = 40.0 }
+min_size_ratio = 0.5
+end_taper = { length = { px = 0.0 } }
+
+[[edge]]
+rough = { amp = { map_units = 0.5 }, scale = { map_units = 4.0 }, octaves = 3, style = "rocky" }
+
+[budget]
+max_vertices_per_mu = 64
+max_cells = 1
+max_instances = 0

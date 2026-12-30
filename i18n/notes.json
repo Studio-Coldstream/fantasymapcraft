@@ -1,0 +1,132 @@
+{
+  "A fill holds at most {n} symbols.": {
+    "note": "n is the fixed mix limit (64), not the number placed. Use the noun form for that limit."
+  },
+  "Colours can be changed for at most {n} objects at a time.": {
+    "note": "n is the fixed per-command limit (16384), not a counted result."
+  },
+  "Edit": {
+    "max_characters": 24,
+    "note": "Menu for editing and history."
+  },
+  "File": {
+    "max_characters": 24,
+    "note": "Menu for map files, saving and export."
+  },
+  "Help": {
+    "max_characters": 24,
+    "note": "Menu for keyboard shortcuts and program information."
+  },
+  "Layers": {
+    "max_characters": 24,
+    "note": "Side-panel switch for the map content tree."
+  },
+  "Locked, {name}": {
+    "note": "Accessible control label: the visible control caption comes first, then the unchanged layer or group name as a separate field."
+  },
+  "Look": {
+    "note": "Coordinated map colours, symbols and lettering; distinct from the application theme."
+  },
+  "Name": {
+    "note": "Field or noun: the name written on a map. Context tool / Name is the action that writes one. Never translate names the person typed."
+  },
+  "Not kept: a name is at most {n} characters on one line.": {
+    "note": "n is the fixed maximum name length (64), not the length typed."
+  },
+  "Only the first {n} slots are listed.": {
+    "note": "n is the fixed listing cap (1024), not the number found."
+  },
+  "Opacity, {name}": {
+    "note": "Accessible control label: the visible control caption comes first, then the unchanged layer or group name as a separate field."
+  },
+  "Paper": {
+    "note": "The bottom surface of the map, including its edge, wear and tint."
+  },
+  "Properties": {
+    "max_characters": 24,
+    "note": "Side-panel switch for editing the selection or tool settings."
+  },
+  "Realm": {
+    "note": "A political area or territory, not a software domain."
+  },
+  "Size of all, {name}": {
+    "note": "Accessible control label: the visible control caption comes first, then the unchanged layer or group name as a separate field."
+  },
+  "The picture shows only the first {n} rows.": {
+    "note": "n is the fixed picture row cap (100), not the number found."
+  },
+  "View": {
+    "max_characters": 24,
+    "note": "Menu for window appearance and panel visibility."
+  },
+  "Visible, {name}": {
+    "note": "Accessible control label: the visible control caption comes first, then the unchanged layer or group name as a separate field."
+  },
+  "group · {n}": {
+    "note": "Layer-tree row: group is the item kind, followed by independent usage and object-count fields, not a counted noun phrase."
+  },
+  "group, {used} · {n}": {
+    "note": "Layer-tree row: group is the item kind, followed by independent usage and object-count fields, not a counted noun phrase."
+  },
+  "in_context": {
+    "date-month": {
+      "April": {
+        "note": "Month in a full date after a day number; use the grammatical date form, not a standalone month label."
+      },
+      "August": {
+        "note": "Month in a full date after a day number; use the grammatical date form, not a standalone month label."
+      },
+      "December": {
+        "note": "Month in a full date after a day number; use the grammatical date form, not a standalone month label."
+      },
+      "February": {
+        "note": "Month in a full date after a day number; use the grammatical date form, not a standalone month label."
+      },
+      "January": {
+        "note": "Month in a full date after a day number; use the grammatical date form, not a standalone month label."
+      },
+      "July": {
+        "note": "Month in a full date after a day number; use the grammatical date form, not a standalone month label."
+      },
+      "June": {
+        "note": "Month in a full date after a day number; use the grammatical date form, not a standalone month label."
+      },
+      "March": {
+        "note": "Month in a full date after a day number; use the grammatical date form, not a standalone month label."
+      },
+      "May": {
+        "note": "Month in a full date after a day number; use the grammatical date form, not a standalone month label."
+      },
+      "November": {
+        "note": "Month in a full date after a day number; use the grammatical date form, not a standalone month label."
+      },
+      "October": {
+        "note": "Month in a full date after a day number; use the grammatical date form, not a standalone month label."
+      },
+      "September": {
+        "note": "Month in a full date after a day number; use the grammatical date form, not a standalone month label."
+      }
+    },
+    "tool": {
+      "Name": {
+        "max_characters": 16,
+        "note": "Tool action: writes a name on the map. A short toolbar caption."
+      }
+    }
+  },
+  "there are {n} already. Remove some first.": {
+    "note": "n is the fixed arrangement-file limit (200). Shown after that limit has been reached."
+  },
+  "{name}, {colour}": {
+    "note": "Colour swatch accessible label: name and hexadecimal colour are independent fields; preserve the name as typed."
+  },
+  "{name}, {kind}": {
+    "note": "History item label: unchanged object name, then its kind as a separate field, not a sentence."
+  },
+  "{n}, realm colour": {
+    "note": "Realm-colour choice: n is the one-based palette index, not a quantity."
+  },
+  "{ornament}, no. {n}": {
+    "note": "Corner ornament variation: n is its one-based variation number, not a quantity of ornaments."
+  }
+}

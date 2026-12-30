@@ -1,0 +1,27 @@
+[package]
+name = "fantasymapcraft-city"
+description = "FantasyMapCraft layer 4: rows of houses along streets, keyed so each house keeps its identity when the streets are edited"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+fantasymapcraft-base.workspace = true
+# A house's transform, slot key and hand changes are `doc`'s types, so the commands store them as they are.
+fantasymapcraft-doc.workspace = true
+fantasymapcraft-geom.workspace = true
+
+[dev-dependencies]
+# Hostile-input sweeps (`hostile::hammer`).
+craft-testkit.workspace = true
+# The clock of the `edit_timing` example.
+fantasymapcraft-platform.workspace = true
+
+[[test]]
+name = "it"
+path = "tests/it/main.rs"

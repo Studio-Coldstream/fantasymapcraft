@@ -1,0 +1,24 @@
+# The pack pipeline's policy (R4 plan §3.1 and §3.5), read by `packtool accept`, `build` and
+# `check packs/<id>`. Changing it changes what the record rules allow: review it as such.
+
+# The licences a pack file may be given under. Pack art is CC0-1.0 (D46); each licence must also
+# be on AGENTS.md's list and on `pack`'s (`pack::ledger::LEDGER_LICENCES`).
+licences = ["CC0-1.0"]
+
+# Who may approve: a receipt's `by`. The owner approves anchor sheets (D77 Q4).
+reviewers = ["coordinator", "owner"]
+
+# The authors a receipt records when `accept` is given none: code-drawn art is our own work.
+authors = ["FantasyMapCraft contributors"]
+
+# The folders the record commands may read, from the repository root (rule 8). `plan/` and
+# `inbox/` are never one: stock references and observation notes never feed the pipeline.
+input_roots = [
+    "packs",
+    "pipelines/approvals",
+    "pipelines/redrawn",
+    "pipelines/snapshots",
+    "pipelines/specimens",
+    "pipelines/themes",
+    "target/pipeline",
+]

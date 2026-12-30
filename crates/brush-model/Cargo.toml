@@ -1,0 +1,23 @@
+[package]
+name = "fantasymapcraft-brush-model"
+description = "FantasyMapCraft layer 2: neutral serialised brush types (ribbons, recipes, outlines with owners) and their static validation; no evaluation"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+fantasymapcraft-base.workspace = true
+fantasymapcraft-geom.workspace = true
+schemars.workspace = true
+serde.workspace = true
+# The canonical stream of an entry's content key (`painted::shared`), as `format` has hashed it since P1b-D3b.
+serde_json.workspace = true
+
+[dev-dependencies]
+# Hostile-input sweeps (`hostile::hammer`) and the serialized forms they feed.
+craft-testkit.workspace = true

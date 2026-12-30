@@ -1,0 +1,12 @@
+{
+  "format": "fantasymapcraft-conformance-case",
+  "version": 1,
+  "what": "World Parchment's three ripples round a curved synthetic coast whose top shore lies on a tile corner: a cape appended beside it, then a land stroke that rises from the shore and bends over to the cape's tip, the bay between them narrowing until it closes into a lake, its ripples merging, vanishing and crossing the tile borders as it goes",
+  "required_by": "R5 CO1b B2 step 4 (HP-02)",
+  "stack": [
+    { "coast": { "centre": [768, 600], "radius": 300, "strokes": 8, "wobble": 12 } },
+    { "append": [ { "path": [[738, 330], [735, 260], [740, 190]], "ms": 700 } ] }
+  ],
+  "stroke": { "path": [[800, 330], [802, 260], [792, 205], [762, 182]], "ms": 1000, "device": "pen" },
+  "coast": { "smoothing": 0.5, "ripples": { "count": 3, "first": 3.0, "spacing": 3.0, "growth": 1.2, "fade": 0.5, "pen": { "width": 0.3, "swell": 0.4, "wobble": 0.3, "breaks": 0.0 } } }
+}

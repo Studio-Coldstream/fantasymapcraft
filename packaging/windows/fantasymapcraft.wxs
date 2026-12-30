@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The installer, built by package.sh with wixl (msitools). It installs for the person who runs it, in
+  %LOCALAPPDATA%\Programs\FantasyMapCraft, so no administrator is asked. It has no pages of its own: Windows shows its progress.
+
+  Its name has the version people know; the numbers Windows compares are others (packaging/README.md, "Installer numbers").
+
+  The four GUIDs name the product and its parts for ever: an upgrade finds the version before it by the UpgradeCode.
+-->
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+  <Product Id="*" Name="FantasyMapCraft $(var.Shown)" Manufacturer="The FantasyMapCraft contributors" Language="1033" Version="$(var.Version)"
+      UpgradeCode="412D6B67-23F0-42BA-836E-1873F10293E9">
+    <Package InstallerVersion="500" Compressed="yes" InstallScope="perUser" Description="FantasyMapCraft $(var.Shown)" />
+    <Media Id="1" Cabinet="files.cab" EmbedCab="yes" />
+    <MajorUpgrade AllowSameVersionUpgrades="no" DowngradeErrorMessage="This version of FantasyMapCraft, or a newer one, is installed already. To install this one, first remove the other in Settings, Apps. Your maps stay." />
+    <!-- Include equal versions in the blocking range too; MajorUpgrade's default only blocks newer ones. -->
+    <Upgrade Id="412D6B67-23F0-42BA-836E-1873F10293E9">
+      <UpgradeVersion Minimum="$(var.Version)" IncludeMinimum="yes" OnlyDetect="yes" Property="SAME_OR_NEWER" />
+    </Upgrade>
+    <Condition Message="This version of FantasyMapCraft, or a newer one, is installed already. To install this one, first remove the other in Settings, Apps. Your maps stay.">Installed OR NOT SAME_OR_NEWER</Condition>
+    <!-- VersionNT reports 603 even on Windows 10: inspect the native registry build instead. -->
+    <Property Id="WINDOWS_BUILD">
+      <RegistrySearch Id="WindowsBuild" Root="HKLM" Key="SOFTWARE\Microsoft\Windows NT\CurrentVersion" Name="CurrentBuildNumber" Type="raw" Win64="yes" />
+    </Property>
+    <Condition Message="FantasyMapCraft needs a 64-bit Windows 10 or later.">Installed OR (VersionNT64 AND WINDOWS_BUILD AND WINDOWS_BUILD &gt;= 10240)</Condition>
+    <Icon Id="FantasyMapCraft.ico" SourceFile="$(var.Files)/app.ico" />
+    <Property Id="ARPPRODUCTICON" Value="FantasyMapCraft.ico" />
+    <Property Id="ARPURLINFOABOUT" Value="$(var.Repository)" />
+    <Property Id="ARPHELPLINK" Value="$(var.Repository)/wiki" />
+
+    <Directory Id="TARGETDIR" Name="SourceDir">
+      <Directory Id="ProgramMenuFolder" />
+      <Directory Id="LocalAppDataFolder">
+        <Directory Id="ProgramsFolder" Name="Programs">
+          <Directory Id="INSTALLFOLDER" Name="FantasyMapCraft">
+            <Component Id="App" Guid="1506A538-A0B8-46EA-ADF9-58B6164E544F">
+              <File Id="FirstRead" Source="$(var.Files)/README.txt" />
+              <File Id="AppExe" Source="$(var.Files)/fantasymapcraft.exe" />
+              <Shortcut Id="StartMenu" Directory="ProgramMenuFolder" Name="FantasyMapCraft" Target="[INSTALLFOLDER]fantasymapcraft.exe"
+                  Description="Paint maps of worlds, cities and battles" WorkingDirectory="INSTALLFOLDER" />
+              <RegistryValue Root="HKCU" Key="Software\FantasyMapCraft" Name="InstallDir" Type="string" Value="[INSTALLFOLDER]" KeyPath="yes" />
+              <!-- The app offers to open maps (.fmap). It is not written as their app: where a person chose another one, that stays. -->
+              <RegistryValue Root="HKCU" Key="Software\Classes\.fmap\OpenWithProgids" Name="FantasyMapCraft.Map" Type="string" Value="" />
+              <RegistryValue Root="HKCU" Key="Software\Classes\FantasyMapCraft.Map" Type="string" Value="FantasyMapCraft map" />
+              <RegistryValue Root="HKCU" Key="Software\Classes\FantasyMapCraft.Map\DefaultIcon" Type="string" Value="[INSTALLFOLDER]fantasymapcraft.exe,0" />
+              <RegistryValue Root="HKCU" Key="Software\Classes\FantasyMapCraft.Map\shell\open\command" Type="string"
+                  Value="&quot;[INSTALLFOLDER]fantasymapcraft.exe&quot; &quot;%1&quot;" />
+              <RemoveFolder Id="RemoveInstallFolder" On="uninstall" />
+            </Component>
+            <Component Id="Cli" Guid="1787B266-86C4-4295-999E-AE5C44661EF3">
+              <File Id="CliExe" Source="$(var.Files)/fantasymapcraft-cli.exe" />
+              <RegistryValue Root="HKCU" Key="Software\FantasyMapCraft" Name="Cli" Type="integer" Value="1" KeyPath="yes" />
+            </Component>
+            <Directory Id="LICENCES" Name="licences">
+              <Component Id="Licences" Guid="7613BB6D-0491-4F9D-B937-E2CB18DDD25E">
+                <!-- @LICENCES@ -->
+                <RegistryValue Root="HKCU" Key="Software\FantasyMapCraft" Name="Licences" Type="integer" Value="1" KeyPath="yes" />
+                <RemoveFolder Id="RemoveLicences" On="uninstall" />
+              </Component>
+            </Directory>
+          </Directory>
+        </Directory>
+      </Directory>
+    </Directory>
+
+    <Feature Id="Main" Level="1">
+      <ComponentRef Id="App" />
+      <ComponentRef Id="Cli" />
+      <ComponentRef Id="Licences" />
+    </Feature>
+  </Product>
+</Wix>

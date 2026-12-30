@@ -1,0 +1,29 @@
+[package]
+name = "fantasymapcraft-gpu"
+description = "FantasyMapCraft layer 6: the wgpu canvas compositor (device, tile atlas, static runs with the paper mask, the wet pass: capsules, lattice looks and region edges, target runs that add or erase, readback); egui-free"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+craft-gpu.workspace = true
+fantasymapcraft-base.workspace = true
+# The tapered capsule, the chain, the sample store and the region edge the wet pass draws (L4).
+fantasymapcraft-brush.workspace = true
+# A stroke's mode (`Add`, `Remove`) on a target run (L2).
+fantasymapcraft-brush-model.workspace = true
+fantasymapcraft-derive.workspace = true
+# Grid points and the boolean budget, to ask `brush` whether a segment has area (L1).
+fantasymapcraft-geom.workspace = true
+fantasymapcraft-marks.workspace = true
+fantasymapcraft-region.workspace = true
+wgpu.workspace = true
+
+[dev-dependencies]
+# The shared test vectors (`brush/testdata/`: the capsule and the region edge's).
+serde_json.workspace = true

@@ -1,0 +1,4 @@
+# Cards may have a checked companion, STATUS.md; the ui-egui card's history moves into one (#453)
+
+- xtask (`cargo xtask cards`): a card's optional `STATUS.md` companion is checked as the card is for what it names (every test against its binary's listing, every path present and not under plan/ or ignored), with a byte cap of its own (64 KiB, read no further); the card must link it (outside fences and code spans; a link to a heading must name one the companion has), and an unlinked companion, a link to a missing one and a companion with no card fail. The card's own rules (headings, 150 lines, 48 KiB) are unchanged.
+- ui-egui: the card's Status history issue by issue, the recent-maps regression list and the invariants' further regression guards move verbatim to `crates/ui-egui/STATUS.md`; the card keeps its summary and every invariant with its main guards (49,143 to 38,836 bytes), making room for V5b2.

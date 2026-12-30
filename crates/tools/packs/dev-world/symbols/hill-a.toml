@@ -1,0 +1,21 @@
+# A rounded hill in a 16 by 8 map unit box.
+id = "hill-a"
+mode = "world"
+slot = "terrain.hill"
+variant_group = "hills"
+weight = 2
+view = "oblique"
+size = [16384, 8192]
+anchor = [8192, 7168]
+default_size = 4096
+footprint = { outer = [[1024, 6144], [1024, 8192], [15360, 8192], [15360, 6144]] }
+
+[[parts]]
+role = "ground"
+kind = "fill"
+fill = [{ outer = [[1024, 7168], [15360, 7168], [12288, 3072], [8192, 1024], [4096, 3072]] }]
+
+[[parts]]
+role = "ink"
+kind = "ink"
+line = { points = [[1024, 7168], [4096, 3072], [8192, 1024], [12288, 3072], [15360, 7168]] }

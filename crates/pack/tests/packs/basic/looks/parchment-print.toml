@@ -1,0 +1,18 @@
+id = "parchment-print"
+name = "Parchment print"
+mode = "world"
+paper = "parchment"
+palette = "parchment-print"
+
+[styles."world.land"]
+fill = "#ffffff"
+ink = "#1a1a1a"
+brush = "land.fill"
+
+[styles."world.water"]
+fill = "#ffffff"
+
+# Hatched shore (05-themes' Print default; HP-02): pen marks across a band of the sea by the coast.
+[styles."world.land".coast]
+smoothing = 0.5
+hatching = { near = 2.0, far = 6.0, spacing = 1.0, jitter = 0.5, pen = { width = 0.25, swell = 0.3, wobble = 0.1, breaks = 0.0 } }

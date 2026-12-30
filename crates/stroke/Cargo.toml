@@ -1,0 +1,19 @@
+[package]
+name = "fantasymapcraft-stroke"
+description = "FantasyMapCraft layer 1: the Hand, which conditions pen, mouse and agent samples into a ribbon's knots"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+fantasymapcraft-base.workspace = true
+serde.workspace = true
+
+[dev-dependencies]
+# Hostile-input sweeps (`hostile::hammer`).
+craft-testkit.workspace = true

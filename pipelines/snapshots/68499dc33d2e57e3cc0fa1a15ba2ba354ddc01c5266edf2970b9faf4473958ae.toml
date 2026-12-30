@@ -1,0 +1,33 @@
+generator = "ink.vale"
+version = 1
+
+[params]
+slot = "terrain.field"
+
+[params.hand]
+hatch_angle = 0.02
+hatch_spacing = 420.0
+light = [-1.0, -1.0]
+step = 128.0
+stipple = 448.0
+taper = 0.3
+tolerance = 0.02
+variation = 0.35
+view = "oblique"
+wavelength = 3072.0
+weight = 300.0
+wobble = 64.0
+
+[params.placed]
+base_y = 4608
+footprint = 448
+name = "field"
+size = [12288, 5120]
+
+[params.shape]
+count = [8, 11]
+extra = 0.4
+height = [0.72, 0.88]
+kind = "field"
+size = [120.0, 160.0]
+width = [0.8, 0.92]

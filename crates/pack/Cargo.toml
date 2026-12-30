@@ -1,0 +1,25 @@
+[package]
+name = "fantasymapcraft-pack"
+description = "FantasyMapCraft layer 3: the pack and look model (manifest, looks, paper presets, brush recipes, baked symbols) and exact pack resolution"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+# The little pictures in a list of packages.
+base64.workspace = true
+fantasymapcraft-base.workspace = true
+fantasymapcraft-brush-model.workspace = true
+fantasymapcraft-geom.workspace = true
+jiff.workspace = true
+serde.workspace = true
+toml.workspace = true
+
+[dev-dependencies]
+# Hostile-input sweeps (`hostile::hammer`).
+craft-testkit.workspace = true

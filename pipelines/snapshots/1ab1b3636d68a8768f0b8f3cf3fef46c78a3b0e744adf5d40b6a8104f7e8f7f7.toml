@@ -1,0 +1,30 @@
+generator = "opening.door"
+version = 1
+
+[params]
+ajar = 0.4
+gap = [1.5, 1.95]
+jamb = [0.1, 0.2]
+leaf = [0.3, 0.42]
+leaves = 2
+slot = "opening.double"
+swing = [0.05, 0.16]
+wall = 0.28
+
+[params.hand]
+hatch_angle = 0.02
+hatch_spacing = 115.0
+light = [-1.0, -1.0]
+step = 48.0
+stipple = 200.0
+taper = 0.04
+tolerance = 0.01
+variation = 0.2
+view = "top_down"
+wavelength = 1600.0
+weight = 130.0
+wobble = 14.0
+
+[params.placed]
+name = "double-door"
+size = [12288, 8192]

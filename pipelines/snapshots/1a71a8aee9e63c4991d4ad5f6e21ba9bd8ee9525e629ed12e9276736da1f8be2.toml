@@ -1,0 +1,182 @@
+generator = "palette.srgb"
+version = 1
+
+[params]
+mode = "world"
+
+[params.palette]
+id = "pencil-graphite"
+name = "Pencil, Graphite"
+
+[params.palette.print.biome_desert]
+grey = 250
+pattern = "hatch"
+
+[params.palette.print.biome_farmland]
+grey = 212
+pattern = "hatch"
+
+[params.palette.print.biome_forest]
+grey = 212
+pattern = "stipple"
+
+[params.palette.print.biome_grass]
+grey = 216
+
+[params.palette.print.biome_highland]
+grey = 174
+pattern = "stipple"
+
+[params.palette.print.biome_marsh]
+grey = 174
+pattern = "hatch"
+
+[params.palette.print.biome_tundra]
+grey = 250
+pattern = "stipple"
+
+[params.palette.print.biome_waste]
+grey = 178
+
+[params.palette.print.forest]
+grey = 255
+
+[params.palette.print.forest_shade]
+grey = 225
+
+[params.palette.print.ground]
+grey = 255
+
+[params.palette.print.ink]
+grey = 60
+
+[params.palette.print.paper]
+grey = 255
+
+[params.palette.print.realm_1]
+grey = 170
+pattern = "border-dash"
+
+[params.palette.print.realm_2]
+grey = 170
+pattern = "border-dot"
+
+[params.palette.print.realm_3]
+grey = 170
+pattern = "border-dash-dot"
+
+[params.palette.print.realm_4]
+grey = 170
+pattern = "border-long-dash"
+
+[params.palette.print.realm_5]
+grey = 170
+pattern = "border-dash-dot-dot"
+
+[params.palette.print.realm_6]
+grey = 170
+pattern = "border-double"
+
+[params.palette.print.realm_7]
+grey = 170
+pattern = "border-tick"
+
+[params.palette.print.realm_8]
+grey = 170
+pattern = "border-cross"
+
+[params.palette.print.sea]
+grey = 255
+pattern = "water-lines"
+
+[params.palette.print.settlement]
+grey = 30
+
+[params.palette.print.shade]
+grey = 200
+pattern = "stipple"
+
+[params.palette.print.water_ink]
+grey = 90
+
+[params.palette.roles.biome_desert]
+oklab = [0.8563, 0.0083, 0.1048]
+
+[params.palette.roles.biome_farmland]
+oklab = [0.9095, -0.0088, 0.1009]
+
+[params.palette.roles.biome_forest]
+oklab = [0.7964, -0.0362, 0.062]
+
+[params.palette.roles.biome_grass]
+oklab = [0.871, -0.0301, 0.052]
+
+[params.palette.roles.biome_highland]
+oklab = [0.7476, 0.0189, 0.0379]
+
+[params.palette.roles.biome_marsh]
+oklab = [0.8209, -0.0475, -0.0023]
+
+[params.palette.roles.biome_tundra]
+oklab = [0.9159, -0.0095, -0.0369]
+
+[params.palette.roles.biome_waste]
+oklab = [0.7454, 0.0011, -0.016]
+
+[params.palette.roles.forest]
+oklab = [0.9522, 0.0001, 0.0111]
+
+[params.palette.roles.forest_shade]
+oklab = [0.86, -0.001, -0.006]
+
+[params.palette.roles.ground]
+described = "#f2efe7"
+oklab = [0.9522, 0.0001, 0.0111]
+
+[params.palette.roles.ink]
+described = "#3d3f44"
+oklab = [0.3676, -0.0002, -0.009]
+
+[params.palette.roles.paper]
+described = "#f2efe7"
+oklab = [0.9522, 0.0001, 0.0111]
+
+[params.palette.roles.realm_1]
+oklab = [0.7149, 0.0966, 0.0883]
+
+[params.palette.roles.realm_2]
+oklab = [0.7267, -0.028, -0.1271]
+
+[params.palette.roles.realm_3]
+oklab = [0.7844, -0.0626, 0.0499]
+
+[params.palette.roles.realm_4]
+oklab = [0.7881, 0.0509, -0.0436]
+
+[params.palette.roles.realm_5]
+oklab = [0.7882, 0.0289, 0.1165]
+
+[params.palette.roles.realm_6]
+oklab = [0.8698, -0.058, -0.0429]
+
+[params.palette.roles.realm_7]
+oklab = [0.7175, 0.1072, -0.0647]
+
+[params.palette.roles.realm_8]
+oklab = [0.7089, 0.0068, 0.0188]
+
+[params.palette.roles.sea]
+oklab = [0.897, -0.002, -0.004]
+
+[params.palette.roles.settlement]
+described = "#2f3135"
+oklab = [0.3127, -0.0007, -0.0076]
+
+[params.palette.roles.shade]
+alpha = 0.3
+described = "#6e7177"
+oklab = [0.548, -0.001, -0.0099]
+
+[params.palette.roles.water_ink]
+described = "#6e7177"
+oklab = [0.43, -0.001, -0.0104]

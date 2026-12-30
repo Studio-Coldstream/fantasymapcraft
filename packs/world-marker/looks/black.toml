@@ -1,0 +1,33 @@
+id = "black"
+name = "Marker"
+mode = "world"
+theme = "marker"
+palette = "marker-black"
+
+[styles."world.paper"]
+fill = "#ffffff"
+
+# The land is the paper; one heavy line along the shore draws it (as far out as half its width, so the land covers none
+# of it), and one broken line outside it, as on the owner's map.
+[styles."world.land"]
+fill = "#ffffff"
+ink = "#0d0d0d"
+water_line = { distance = 3.0, width = 6.0 }
+coast = { smoothing = 0.5, ripples = { count = 1, first = 16.0, spacing = 16.0, growth = 1.0, fade = 0.0, pen = { width = 2.5, swell = 0.1, wobble = 0.8, breaks = 0.5 } } }
+
+# A lake's shore and a river's banks are the same pen as the coast, a little lighter; a brook is one black line.
+[styles."world.water"]
+fill = "#ebebeb"
+ink = "#0d0d0d"
+water_line = { distance = 2.0, width = 4.0 }
+
+[styles."world.terrain"]
+fill = "#bebebe"
+ink = "#0d0d0d"
+
+[styles."world.places"]
+fill = "#ffffff"
+ink = "#0d0d0d"
+
+[styles."world.realms"]
+ink = "#0d0d0d"

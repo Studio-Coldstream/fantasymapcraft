@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=FantasyMapCraft
+GenericName=Fantasy Map Maker
+Comment=Paint maps of worlds, cities and battles
+Exec=fantasymapcraft %f
+TryExec=fantasymapcraft
+Icon=studio.coldstream.fantasymapcraft
+Terminal=false
+StartupNotify=true
+StartupWMClass=studio.coldstream.fantasymapcraft
+MimeType=application/vnd.coldstream.fantasymapcraft+zip;
+Categories=Graphics;2DGraphics;
+Keywords=map;fantasy;world;city;battle;dungeon;cartography;

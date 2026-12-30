@@ -1,0 +1,30 @@
+generator = "ink.landmark"
+version = 1
+
+[params]
+annex = 0.5
+cap = 0.0
+height = [0.75, 0.88]
+kind = "port"
+slot = "landmark.port"
+width = [0.6, 0.75]
+
+[params.hand]
+hatch_angle = 0.02
+hatch_spacing = 420.0
+light = [-1.0, -1.0]
+step = 128.0
+stipple = 448.0
+taper = 0.3
+tolerance = 0.02
+variation = 0.35
+view = "oblique"
+wavelength = 3072.0
+weight = 300.0
+wobble = 64.0
+
+[params.placed]
+base_y = 4864
+footprint = 256
+name = "port"
+size = [4096, 5120]

@@ -1,0 +1,55 @@
+name: Durability
+
+# The journal's durability tests at high seed counts, on Linux, Windows and macOS (architecture §9.2,
+# §10.1 P0b): the kill test on the in-memory file system (power loss), its real-process leg on each
+# system's own file system (process crashes), invariants A-D, the in-doubt outcome and the close
+# barrier, at high seed counts, through the suite's shared gate workflow in craft-common-actions.
+# Manual only (D32): no paid Actions minutes; the coordinator runs the nightly seed counts locally and
+# dispatches this sparingly for Windows and macOS: `gh workflow run Durability --ref <branch>`.
+on:
+  workflow_dispatch:
+    inputs:
+      os:
+        description: "JSON list of runners (Linux runs locally)"
+        type: string
+        default: '["windows-latest","macos-latest"]'
+
+# The token is only used to check out the code: no job writes to the repository.
+permissions:
+  contents: read
+
+# One run per ref at a time: a running job is never cancelled; of the runs queued behind it, only
+# the newest is kept (GitHub replaces an older pending run).
+concurrency:
+  group: durability-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  durability:
+    # Tracks @main so suite-wide CI fixes reach every app without a PR in each repository.
+    uses: storytold/craft-common-actions/.github/workflows/gate.yml@main
+    with:
+      os: ${{ inputs.os }}
+      packages: ""
+      targets: ""
+      # No `tools`: the gate's installer needs a StepSecurity subscription in private repositories.
+      tools: ""
+      # Its own dependency-cache entry: this job builds one test binary, and saving it as ci.yml's
+      # `gate` entry would leave the full gate a smaller cache.
+      cache-name: durability
+      # Seeds 0..n of the in-memory kill test and of the real-process kill test (the defaults on a
+      # pull request are 16 and 2), and the deadline of one seed's run, in seconds.
+      env: |
+        FMC_KILL_SEEDS=1000
+        FMC_KILL_PROCESS_SEEDS=25
+        FMC_KILL_TIMEOUT_SECS=600
+      # About two minutes of tests on a Linux desktop; the rest is the build and slower runners.
+      timeout-minutes: 40
+      gate-timeout-minutes: 35
+      # The test profile, not --release: it is as fast for these tests and keeps overflow checks
+      # and debug assertions, as on a pull request. The filter selects the §10.1 P0b tests
+      # (kill_test, kill_test_real_process and its child, invariant_a..d, in_doubt_outcome and its
+      # fault sweep, close_barrier_terminates).
+      command: >-
+        cargo test -p fantasymapcraft-journal --test it --locked --
+        kill:: invariant in_doubt_outcome close_barrier_terminates --nocapture

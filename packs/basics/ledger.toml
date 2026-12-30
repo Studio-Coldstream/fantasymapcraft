@@ -1,0 +1,113 @@
+# The provenance record of pack `basics` (R4 plan §3.3): every file but this one, sorted by path.
+# Written by `packtool build` from pipelines/approvals/basics.toml; not edited by hand.
+
+[[entry]]
+path = "brushes/land-beach.toml"
+sha256 = "88d8763ccd7d283d3ee4b9347f6f51c60e9a8d6a7474126c7a79019dcf848438"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "authored"
+revision = 1
+receipt = { id = 2, on = "2026-12-24" }
+method = "Written by hand: the beach shore of the Land and Sea brushes, the same bytes as in our pack shores, version 1, which it is taken from"
+
+[[entry]]
+path = "brushes/land-ragged.toml"
+sha256 = "242fb8da8a6fd9843f833d9daf980a8cf072c7862edac6e6f1feb17efacb2283"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "authored"
+revision = 1
+receipt = { id = 3, on = "2026-12-24" }
+method = "Written by hand: the ragged shore of the Land and Sea brushes, the same bytes as in our pack shores, version 1, which it is taken from"
+
+[[entry]]
+path = "brushes/land-rocky.toml"
+sha256 = "c7984dfb0a3d0dc5f7f796a2f387e94e6465d428851a9cb79507a4ba46c61bf4"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "authored"
+revision = 1
+receipt = { id = 4, on = "2026-12-24" }
+method = "Written by hand: the rocky shore of the Land and Sea brushes, the same bytes as in our pack shores, version 1, which it is taken from"
+
+[[entry]]
+path = "pack.toml"
+sha256 = "5ecc91e019b007b6d034b002da827e846bdbdcec50f36420bedf444523ded67b"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "authored"
+revision = 1
+receipt = { id = 1, on = "2026-12-24" }
+method = "Written by hand: what every new map is made with whatever its look"
+
+[[entry]]
+path = "palettes/names-city.toml"
+sha256 = "b782086be0c503ae67d82f14b2a04cdb139a922b6032a2ecbc4571b56bca1d0d"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "authored"
+revision = 1
+receipt = { id = 10, on = "2026-12-24" }
+method = "Written by hand: the colours of the plain letters under a look without a palette, those of our development pack, version 4"
+
+[[entry]]
+path = "palettes/names-world.toml"
+sha256 = "7d6f3a783f67c535b22e1fd9202901837e33723d56a7854c06045ec3653fed00"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "authored"
+revision = 1
+receipt = { id = 8, on = "2026-12-24" }
+method = "Written by hand: the colours of the plain letters under a look without a palette, those of our development pack, version 4"
+
+[[entry]]
+path = "papers/aged.toml"
+sha256 = "2f9f8a915c3fd27dbd4f42d7ec872cb7cdb2c4a11822d5c6c81dd98305079281"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "authored"
+revision = 1
+receipt = { id = 6, on = "2026-12-24" }
+method = "Written by hand: the aged sheet, the values of our development pack, version 4, whose looks the owner approved (D241, D247)"
+
+[[entry]]
+path = "papers/plain.toml"
+sha256 = "914251a720c4ca657bb78b03917ec12cabce22e2e99a3f27e8c4377aa45ad359"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "authored"
+revision = 1
+receipt = { id = 5, on = "2026-12-24" }
+method = "Written by hand: the plain sheet, the values of our development pack, version 4, whose looks the owner approved (D241, D247)"
+
+[[entry]]
+path = "papers/rolled.toml"
+sha256 = "ca554b7a0111773dc33b12635179f6d13f14a0bc459131c0f8e6bd4eae473359"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "authored"
+revision = 1
+receipt = { id = 7, on = "2026-12-24" }
+method = "Written by hand: the rolled sheet, the values of our development pack, version 4, whose looks the owner approved (D241, D247)"
+
+[[entry]]
+path = "themes/names-city.toml"
+sha256 = "8a283cc2203b9871485dc606ae84fb197454b8b68028fea7f74e1430d7b66805"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "authored"
+revision = 1
+receipt = { id = 11, on = "2026-12-24" }
+method = "Written by hand: the plain letters of our development pack, version 4, in the faces the program ships"
+
+[[entry]]
+path = "themes/names-world.toml"
+sha256 = "a6ee747266030b56bd0770ed66620e5b931b32d5f6cdad51647aca2a8f738dd3"
+licence = "CC0-1.0"
+authors = ["FantasyMapCraft contributors"]
+kind = "authored"
+revision = 1
+receipt = { id = 9, on = "2026-12-24" }
+method = "Written by hand: the plain letters of our development pack, version 4, in the faces the program ships"
+

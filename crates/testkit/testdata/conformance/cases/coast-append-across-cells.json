@@ -1,0 +1,8 @@
+{
+  "format": "fantasymapcraft-conformance-case",
+  "version": 1,
+  "what": "a land stroke from the land out across a synthetic coast's shore, along it at sea and back, through some nine cells of the land's index in x and four in y, its frames edited in the cells it touches",
+  "required_by": "P1b-O4b",
+  "stack": [ { "coast": { "centre": [600, 600], "radius": 300, "strokes": 8, "wobble": 12 } } ],
+  "stroke": { "path": [[330, 520], [420, 350], [600, 270], [780, 350], [870, 520]], "ms": 1600, "device": "pen" }
+}

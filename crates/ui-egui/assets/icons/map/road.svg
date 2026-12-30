@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <!-- FantasyMapCraft map icon "road": our own drawing on a 24-unit grid; MIT OR Apache-2.0 -->
+  <path d="M4 21.5C8 15 7 9 10.5 3"/>
+  <path d="M18.5 21.5C14 15 14 9 13.5 3"/>
+  <path d="M11.4 20.5C11 16 10.8 11 12 4" stroke-dasharray="2 3.2"/>
+</svg>

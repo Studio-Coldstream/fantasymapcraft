@@ -1,0 +1,21 @@
+# A low, flat-topped hill in the same box as hill-a.
+id = "hill-b"
+mode = "world"
+slot = "terrain.hill"
+variant_group = "hills"
+weight = 1
+view = "oblique"
+size = [16384, 8192]
+anchor = [8192, 7168]
+default_size = 4096
+footprint = { outer = [[1024, 6144], [1024, 8192], [15360, 8192], [15360, 6144]] }
+
+[[parts]]
+role = "ground"
+kind = "fill"
+fill = [{ outer = [[1024, 7168], [15360, 7168], [10240, 3072], [6144, 3072]] }]
+
+[[parts]]
+role = "ink"
+kind = "ink"
+line = { points = [[1024, 7168], [6144, 3072], [10240, 3072], [15360, 7168]] }

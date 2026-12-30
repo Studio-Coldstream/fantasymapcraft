@@ -1,0 +1,30 @@
+id = "market-town"
+name = "Market Town"
+mode = "city"
+theme = "market-town"
+palette = "market-town"
+
+# The sheet is the town's open ground: a pale warm sand, darker than the streets.
+[styles."city.paper"]
+fill = "#e6dcc4"
+
+[styles."city.ground"]
+fill = "#e6dcc4"
+ink = "#2e2a26"
+
+[styles."city.water"]
+fill = "#7fa3b1"
+ink = "#2e2a26"
+
+# Streets are the lightest thing on the map, with a thin kerb line.
+[styles."city.streets"]
+fill = "#f6f0e2"
+ink = "#2e2a26"
+
+[styles."city.walls"]
+fill = "#d7b98a"
+ink = "#2e2a26"
+
+[styles."city.buildings"]
+fill = "#b4583e"
+ink = "#2e2a26"

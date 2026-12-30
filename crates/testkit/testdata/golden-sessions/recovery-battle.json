@@ -1,0 +1,9 @@
+[
+  {"why": "A folder kept from before there was a map: the making of the map is its first edit.", "keep": true},
+  {"tool": "map.new", "args": {"kind": "battle", "seed": 62, "title": "Cut off below", "cells": [16, 12]}},
+  {"tool": "battle.room", "as": "room", "args": {"corners": [[-384, -256], [0, -256], [0, 128], [-384, 128]], "floor": "planks"}},
+  {"why": "A layer that the map has only once something is in it, and that goes with it.", "tool": "surface.draw", "as": "water", "args": {"kind": "water", "outline": [[64, -160], [364, -160], [364, -96], [64, -96]]}},
+  {"tool": "history.undo", "args": {}},
+  {"tool": "surface.draw", "args": {"kind": "rock", "outline": [[96, -320], [416, -320], [416, -64], [96, -64]]}},
+  {"tool": "symbol.place", "args": {"slot": "prop.pillar", "x": -192, "y": -64, "seed": 1}}
+]

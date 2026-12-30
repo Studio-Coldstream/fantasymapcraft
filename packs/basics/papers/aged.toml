@@ -1,0 +1,14 @@
+id = "aged"
+name = "Aged sheet"
+recipe_version = 10
+
+[params]
+age = 0.6
+edge_jaggedness = 0.35
+edge_wear = 0.3
+stains = 0.2
+foxing = 0.15
+burn = 0.0
+tint = 0.4
+grain = 0.5
+folds = { cols = 1, rows = 1 }

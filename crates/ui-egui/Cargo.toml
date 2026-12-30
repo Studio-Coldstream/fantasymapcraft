@@ -1,0 +1,55 @@
+[package]
+name = "fantasymapcraft-ui-egui"
+description = "FantasyMapCraft layer 8: the editor in egui (GPU canvas with CPU tiles as its fallback, layer tabs, tool tray, History, navigator, sheets)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+craft-i18n.workspace = true
+craft-keymap.workspace = true
+craft-ui.workspace = true
+egui.workspace = true
+# The GPU canvas's paint callback (`CallbackTrait`) and the host's renderer it registers with.
+egui-wgpu.workspace = true
+egui_extras.workspace = true
+fantasymapcraft-base.workspace = true
+fantasymapcraft-battle.workspace = true
+# The live coast under a wet land stroke (R5 CO1b B2 step 5b): the stroke's dry body so far, the
+# stack step that applies it, and the consequence set it updates.
+fantasymapcraft-brush.workspace = true
+fantasymapcraft-brush-model.workspace = true
+fantasymapcraft-derive.workspace = true
+fantasymapcraft-doc.workspace = true
+fantasymapcraft-engine.workspace = true
+fantasymapcraft-format.workspace = true
+fantasymapcraft-geom.workspace = true
+# The GPU canvas (L6): the tile atlas, the compositor and the target, on the host's device.
+fantasymapcraft-gpu.workspace = true
+fantasymapcraft-pack.workspace = true
+fantasymapcraft-platform.workspace = true
+fantasymapcraft-region.workspace = true
+fantasymapcraft-render.workspace = true
+fantasymapcraft-tools.workspace = true
+jiff.workspace = true
+serde_json.workspace = true
+# What is one character as read, for names cut short (as text has it).
+unicode-segmentation.workspace = true
+# The device, textures and pipelines the GPU canvas and its paint callback make (eframe's wgpu).
+wgpu.workspace = true
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+# A page has one thread, so what it holds may be called Send.
+egui-wgpu = { workspace = true, features = ["fragile-send-sync-non-atomic-wasm"] }
+
+[dev-dependencies]
+# Stand-in label faces for the canvas's label tests (OFL-1.1, compiled in from craft-fonts; rule 25).
+craft-fonts.workspace = true
+egui_kittest.workspace = true
+png.workspace = true
+fantasymapcraft-testkit.workspace = true

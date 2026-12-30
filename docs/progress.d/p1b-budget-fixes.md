@@ -1,0 +1,7 @@
+# P1b M1c: §5's blocking budget misses fixed — the frame, the land worker and the commit (D144)
+
+- `engine` (F1): the scheduler counts what it keeps alive once, when it is made (a look when published, a tail result and its worker's edge in the job that made them, the object beneath a stroke when its tail is set up), into sorted holdings it merges; a frame's `Session::work` no longer recounts the coast (`Session::scheduler_counted`).
+- `engine` (F2): a land tail revision that derives from an edge it holds is reserved by what it reads and makes around the stroke, not by the coast's length, and an edge's validation cache by cell, not by sample: under the default limits the tail runs on 15k and 60k combs.
+- `engine` (F4): a land stroke's stored result is applied in the cell index its tail kept (`StrokeEvaluator::paint_in`, `region::stack_apply_in`), not over the whole ring.
+- `region` (F3): a local edge derivation whose checks reach a long stored edge covers it and runs again (`EdgeWork::covered`) instead of going through the whole outline; a segment with no displacement now and before is as before, and the clearance index is read around the worked samples, so a revision near a long straight edge no longer reads along the coast. A tail revision is derived again only where its outline differs from the one before (`tail::edges_changed`), not across the stroke's whole body, and an edge check buckets segments only in the cells of active ones.
+- Roadmap: R3.9 stays `[~]` (the exit report); the deep edit's replay through the cells (F12) is the owner's call.

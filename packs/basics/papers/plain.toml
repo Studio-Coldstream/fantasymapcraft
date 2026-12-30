@@ -1,0 +1,14 @@
+id = "plain"
+name = "Plain sheet"
+recipe_version = 10
+
+[params]
+age = 0.0
+edge_jaggedness = 0.0
+edge_wear = 0.0
+stains = 0.0
+foxing = 0.0
+burn = 0.0
+tint = 0.1
+grain = 0.2
+folds = { cols = 0, rows = 0 }

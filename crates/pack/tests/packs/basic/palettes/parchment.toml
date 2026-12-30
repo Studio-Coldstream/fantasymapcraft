@@ -1,0 +1,24 @@
+# Parchment's colours (05-themes §4.1), stored in sRGB, and how each role prints.
+id = "parchment"
+name = "Parchment"
+mode = "world"
+
+[roles]
+paper = "#efe3c6"
+ground = "#d8c49a"
+sea = "#bfd0c6"
+shade = "#b99c6a"
+forest = "#7f8f5b"
+ink = "#3b2f22"
+water_ink = "#3d5862"
+realm_1 = "#8f3a2c"
+
+[print]
+paper = { grey = 255 }
+ground = { grey = 255 }
+sea = { grey = 255, pattern = "water-lines" }
+shade = { grey = 214 }
+forest = { grey = 230, pattern = "stipple" }
+ink = { grey = 26 }
+water_ink = { grey = 58 }
+realm_1 = { grey = 90, pattern = "border-dash" }

@@ -1,0 +1,28 @@
+generator = "prop.chair"
+version = 1
+
+[params]
+arms = 0.35
+back = 0.6
+height = [0.3, 0.6]
+round = 0.15
+seat = [0.38, 0.5]
+slot = "prop.chair"
+
+[params.hand]
+hatch_angle = 0.02
+hatch_spacing = 115.0
+light = [-1.0, -1.0]
+step = 48.0
+stipple = 200.0
+taper = 0.04
+tolerance = 0.01
+variation = 0.2
+view = "top_down"
+wavelength = 1600.0
+weight = 130.0
+wobble = 14.0
+
+[params.placed]
+name = "chair"
+size = [8192, 8192]

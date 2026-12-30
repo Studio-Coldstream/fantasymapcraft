@@ -1,0 +1,12 @@
+{
+  "format": "fantasymapcraft-conformance-case",
+  "version": 1,
+  "what": "a land stroke across a synthetic coast's shore after all but the latest two strokes were settled into the base: their coast drawn by base runs that keep each stroke's edge",
+  "required_by": "P1b-O6",
+  "stack": [
+    { "coast": { "centre": [600, 600], "radius": 300, "strokes": 8, "wobble": 12 } },
+    { "append": [ { "path": [[420, 330], [560, 280], [700, 300]], "ms": 700 }, { "path": [[480, 360], [600, 250], [760, 330]], "ms": 800 } ] },
+    { "settle": { "keep": 2 } }
+  ],
+  "stroke": { "path": [[520, 420], [580, 300], [650, 230]], "ms": 900, "device": "pen" }
+}

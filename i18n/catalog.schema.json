@@ -1,0 +1,90 @@
+{
+  "$id": "https://fantasymapcraft.invalid/i18n/catalog.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Empty translations use English. Keep placeholders unchanged. Ukrainian: three plural forms; Chinese: one; other offered languages: two. See notes.json for shared translator notes.",
+  "properties": {
+    "counted": {
+      "additionalProperties": {
+        "items": {
+          "type": "string"
+        },
+        "maxItems": 3,
+        "minItems": 1,
+        "type": "array"
+      },
+      "type": "object"
+    },
+    "in_context": {
+      "additionalProperties": {
+        "additionalProperties": {
+          "type": "string"
+        },
+        "type": "object"
+      },
+      "propertyNames": {
+        "pattern": "^[^@].*$"
+      },
+      "type": "object"
+    },
+    "language": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "obsolete": {
+      "additionalProperties": false,
+      "properties": {
+        "counted": {
+          "additionalProperties": {
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 3,
+            "minItems": 1,
+            "type": "array"
+          },
+          "type": "object"
+        },
+        "in_context": {
+          "additionalProperties": {
+            "additionalProperties": {
+              "type": "string"
+            },
+            "type": "object"
+          },
+          "propertyNames": {
+            "pattern": "^[^@].*$"
+          },
+          "type": "object"
+        },
+        "texts": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "type": "object"
+        }
+      },
+      "required": [
+        "texts",
+        "in_context",
+        "counted"
+      ],
+      "type": "object"
+    },
+    "texts": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "type": "object"
+    }
+  },
+  "required": [
+    "language",
+    "texts",
+    "in_context",
+    "counted",
+    "obsolete"
+  ],
+  "title": "FantasyMapCraft translation catalog",
+  "type": "object"
+}

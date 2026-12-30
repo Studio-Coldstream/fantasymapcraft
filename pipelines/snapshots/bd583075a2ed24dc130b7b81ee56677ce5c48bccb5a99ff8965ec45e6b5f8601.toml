@@ -1,0 +1,31 @@
+generator = "prop.counter"
+version = 1
+
+[params]
+back = [0.5, 0.75]
+corner = 0.4
+depth = [0.4, 0.55]
+height = [0.8, 1.0]
+length = [1.6, 2.2]
+slot = "prop.counter"
+stools = [2, 4]
+things = [2, 5]
+turn = 0.02
+
+[params.hand]
+hatch_angle = 0.02
+hatch_spacing = 115.0
+light = [-1.0, -1.0]
+step = 48.0
+stipple = 200.0
+taper = 0.04
+tolerance = 0.01
+variation = 0.2
+view = "top_down"
+wavelength = 1600.0
+weight = 130.0
+wobble = 14.0
+
+[params.placed]
+name = "counter"
+size = [16384, 16384]

@@ -1,0 +1,24 @@
+id = "rolled"
+name = "Rolled sheet"
+recipe_version = 10
+
+[params]
+age = 0.4
+edge_jaggedness = 0.25
+edge_wear = 0.2
+stains = 0.1
+foxing = 0.05
+burn = 0.0
+tint = 0.3
+grain = 0.4
+folds = { cols = 0, rows = 0 }
+
+[roll]
+turns = 0.8
+looseness = 0.5
+taper = 0.0
+skew = 0.0
+waviness = 0.2
+corner_curl = 0.1
+end_flare = [0.1, 0.1]
+edges = { top = true, bottom = true, left = false, right = false }

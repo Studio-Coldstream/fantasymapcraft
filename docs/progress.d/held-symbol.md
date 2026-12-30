@@ -1,0 +1,5 @@
+# Canvas leaves a held symbol out of its tiles (#676, first half)
+
+- `fantasymapcraft-derive`: `LeaveOut` takes a bounded, sorted set of up to `MAX_LEAVE_OUT` object ids (`build_display_list_given_leaving_out`, `build_host_list_leaving_out`), producing the same display list as the map without those objects.
+- `fantasymapcraft-ui-egui`: while a placed symbol's size or colour is held in Properties, the CPU and GPU canvas tiles leave that symbol out, redrawing only the tiles it touches when that begins and when the change is dropped (a change kept is an edit, and redraws every tile as any does). Each symbol keeps an overlay of its own, drawn once its change is over only over the tiles on screen that lack it (a failed one too), and gone in the frame the picture has it again, so it is never missing nor drawn twice. Exports, navigator, start picture, picking and saved previews leave nothing out; stacking under symbols on top and layer opacity are left for #676's second half.
+- Roadmap: R5.3 stays `[~]`.

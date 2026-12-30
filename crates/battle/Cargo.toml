@@ -1,0 +1,25 @@
+[package]
+name = "fantasymapcraft-battle"
+description = "FantasyMapCraft layer 4: rooms, walls and openings on a Battle map's grid, each wall keeping its id through joins and cuts"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+fantasymapcraft-base.workspace = true
+# The stored wall plan (`doc::WallPlan`), read into a plan and written back (`stored`).
+fantasymapcraft-doc.workspace = true
+fantasymapcraft-geom.workspace = true
+
+[dev-dependencies]
+# The clock of the `s2_budget` example.
+fantasymapcraft-platform.workspace = true
+
+[[test]]
+name = "it"
+path = "tests/it/main.rs"

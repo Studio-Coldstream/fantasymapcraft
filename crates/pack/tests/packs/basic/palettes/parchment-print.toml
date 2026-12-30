@@ -1,0 +1,24 @@
+# Parchment's print look: the same roles in black ink on white (05-themes §4.1).
+id = "parchment-print"
+name = "Parchment print"
+mode = "world"
+
+[roles]
+paper = "#ffffff"
+ground = "#ffffff"
+sea = "water-lines"
+shade = "#d6d6d6"
+forest = "stipple"
+ink = "#1a1a1a"
+water_ink = "#3a3a3a"
+realm_1 = "border-dash"
+
+[print]
+paper = { grey = 255 }
+ground = { grey = 255 }
+sea = { grey = 255, pattern = "water-lines" }
+shade = { grey = 214 }
+forest = { grey = 230, pattern = "stipple" }
+ink = { grey = 26 }
+water_ink = { grey = 58 }
+realm_1 = { grey = 90, pattern = "border-dash" }

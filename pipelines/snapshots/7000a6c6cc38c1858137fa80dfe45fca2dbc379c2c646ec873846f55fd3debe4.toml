@@ -1,0 +1,30 @@
+generator = "prop.barrel"
+version = 1
+
+[params]
+cask = [0.28, 0.42]
+height = [0.4, 1.1]
+length = [2.2, 2.8]
+lid = 0.4
+lying = 0.3
+radius = [0.22, 0.38]
+second = 0.3
+slot = "prop.barrel"
+
+[params.hand]
+hatch_angle = 0.02
+hatch_spacing = 115.0
+light = [-1.0, -1.0]
+step = 48.0
+stipple = 200.0
+taper = 0.04
+tolerance = 0.01
+variation = 0.2
+view = "top_down"
+wavelength = 1600.0
+weight = 130.0
+wobble = 14.0
+
+[params.placed]
+name = "barrel"
+size = [12288, 12288]

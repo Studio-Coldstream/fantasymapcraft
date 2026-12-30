@@ -1,0 +1,7 @@
+# Which symbols of `world-marker` take the place of the earlier drawings of their ids on maps that name them exactly
+# (pipelines/packtool/src/redrawn.rs). `packtool build` writes what follows from it into the pack's ledger.
+
+[[redrawn]]
+version = 3
+why = "The ground inside the wall is filled, so no road shows through (N252)"
+symbols = ["walled.1"]

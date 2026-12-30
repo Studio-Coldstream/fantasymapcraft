@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- What software centres show. package.sh fills in the version, the date and where the project lives. -->
+<component type="desktop-application">
+  <id>studio.coldstream.fantasymapcraft</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT OR Apache-2.0</project_license>
+  <name>FantasyMapCraft</name>
+  <summary>Paint maps of worlds, cities and battles</summary>
+  <developer id="studio.coldstream">
+    <name>The FantasyMapCraft contributors</name>
+  </developer>
+  <description>
+    <p>
+      FantasyMapCraft makes hand-painted fantasy maps. Paint a world or a region, lay out a city, or draw a battle map on a grid,
+      by hand or from a start made for you.
+    </p>
+    <ul>
+      <li>Land, coasts, mountains, forests, rivers, roads and borders, painted with brushes</li>
+      <li>Cities with streets that line themselves with houses, walls, gates and bridges</li>
+      <li>Battle maps with rooms, caves, doors, props and light</li>
+      <li>Pictures for the screen and for print, as PNG and SVG</li>
+      <li>Every command also works from the command line and for automation clients</li>
+    </ul>
+  </description>
+  <url type="homepage">@REPOSITORY@</url>
+  <url type="help">@REPOSITORY@/wiki</url>
+  <url type="bugtracker">@REPOSITORY@/issues</url>
+  <url type="vcs-browser">@REPOSITORY@</url>
+  <launchable type="desktop-id">studio.coldstream.fantasymapcraft.desktop</launchable>
+  <icon type="stock">studio.coldstream.fantasymapcraft</icon>
+  <categories>
+    <category>Graphics</category>
+    <category>2DGraphics</category>
+  </categories>
+  <requires>
+    <display_length compare="ge">760</display_length>
+  </requires>
+  <supports>
+    <control>keyboard</control>
+    <control>pointing</control>
+    <control>tablet</control>
+  </supports>
+  <provides>
+    <binary>fantasymapcraft</binary>
+    <binary>fantasymapcraft-cli</binary>
+    <mediatype>application/vnd.coldstream.fantasymapcraft+zip</mediatype>
+  </provides>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="@VERSION@" date="@DATE@"/>
+  </releases>
+</component>

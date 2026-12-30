@@ -1,0 +1,5 @@
+# An assistant reads less and is told more
+
+`object.describe` tells all that can be changed of a fill, a quarter and a town wall (`settings`), and a street's rows of houses by side (`houses`), in the words of the command that changes it: sent back as it is, it changes nothing. Long areas and walls are counted, not told. `houses.row` answers with the seed the row has, for each side where they differ. A quarter says when nothing of its own stands in it, also where a street's own row has houses there.
+
+The MCP catalogue is an eighth smaller, 345,417 bytes: a preview's stamp is one object that is sent back unchanged, the usual limits stand once in the greeting, and a schema has no dialect and no name of its Rust type. A tool has a most of its own, and all tools one with room for more. A call past its own tool's limit is refused before it waits in the editor, and a wrong form of a value is answered with the forms there are. What only an assistant reads is not among the texts for translators. This advances roadmap R5 AU; no checkbox changes.

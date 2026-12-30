@@ -1,0 +1,56 @@
+[package]
+name = "fantasymapcraft-feelrig"
+description = "FantasyMapCraft's brush feel rig (unshipped): mouse strokes through the Hand to the wet pass and dry vectors, beside a plain raster dab brush, with recording, replay and a per-frame trace"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+# The window is the binary; the rig itself (input stage A, the sample queue, both sides, drying,
+# history, recordings and the trace) is a library target so the headless tests in `tests/it` can
+# drive it. Nothing outside this package depends on it.
+[lib]
+name = "feelrig"
+path = "src/lib.rs"
+
+[[bin]]
+name = "fantasymapcraft-feelrig"
+path = "src/main.rs"
+
+[lints]
+workspace = true
+
+[dependencies]
+eframe.workspace = true
+egui.workspace = true
+fantasymapcraft-base.workspace = true
+fantasymapcraft-brush.workspace = true
+fantasymapcraft-brush-model.workspace = true
+fantasymapcraft-derive.workspace = true
+# `MapKind`, to read the development world look's water line.
+fantasymapcraft-doc.workspace = true
+# The development pack's three recipes only (`engine::looks::development_pack`): no `Session`.
+fantasymapcraft-engine.workspace = true
+fantasymapcraft-geom.workspace = true
+fantasymapcraft-gpu.workspace = true
+fantasymapcraft-pack.workspace = true
+fantasymapcraft-platform.workspace = true
+fantasymapcraft-region.workspace = true
+fantasymapcraft-render.workspace = true
+fantasymapcraft-stroke.workspace = true
+# The canvas's paint callback, the editor's own (`canvas::present`, moved there from the rig, C4).
+fantasymapcraft-ui-egui.workspace = true
+# Ctrl+S and `replay --png`.
+png.workspace = true
+serde.workspace = true
+# Recordings must read back bit for bit (the samples' f64 times and positions), so exact float parsing.
+serde_json.workspace = true
+# The saved knobs (`target/feelrig/settings.toml`).
+toml.workspace = true
+# The raster side's dab pipeline, on the device eframe shares with `gpu`.
+wgpu.workspace = true
+
+[dev-dependencies]
+# The hostile-input sweep over the recording reader.
+craft-testkit.workspace = true

@@ -1,0 +1,12 @@
+{
+  "format": "fantasymapcraft-conformance-case",
+  "version": 1,
+  "what": "four translucent shallow bands and a hatched shore round a curved synthetic coast whose top shore lies on a tile corner: an opaque cape laid over the bands beside it, then an eraser cutting an inlet into the land across both tile borders, the bands and the hatching following the new shore",
+  "required_by": "R5 CO1b B2 step 4 (HP-02)",
+  "stack": [
+    { "coast": { "centre": [768, 600], "radius": 300, "strokes": 8, "wobble": 12 } },
+    { "append": [ { "path": [[820, 335], [826, 270], [818, 215]], "ms": 700 } ] }
+  ],
+  "stroke": { "path": [[715, 400], [745, 330], [770, 285], [790, 250]], "ms": 1000, "device": "pen", "erase": true },
+  "coast": { "smoothing": 0.5, "shallows": { "distance": 8.0, "bands": 4, "opacity": 0.6, "colour": "#a8d3d6" }, "hatching": { "near": 2.0, "far": 6.0, "spacing": 1.0, "jitter": 0.5, "pen": { "width": 0.25, "swell": 0.3, "wobble": 0.1, "breaks": 0.0 } } }
+}

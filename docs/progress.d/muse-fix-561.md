@@ -1,0 +1,5 @@
+# brush: card corrections and the tests the audit asked for (#561)
+
+Crate `fantasymapcraft-brush` only. The card (`crates/brush/README.md`) is corrected to the code: the public API additions (`hand::new_hand`/`HandSetup`, `Segment`/`Chain::segments`, `IncrementalChain::push_with_tail`, `SpinePoint`, `Inputs`/`Outputs`, `MIN_CURVE_STEP`), the refused-push, one-out-taper-length, taper-ruler and draw-scale invariants, and the qualifications for `within τ`, refusals before work, `BrushError` versus `HandSetup`, translation bit-identity, post-finish `stable_segments`, `segment_has_area` and `union_input` (whose doc comment in `body.rs` is corrected with it; counts only, guarded in engine by `engine/memory::a_body_union_past_its_room_is_refused_first`).
+
+Tests added in the crate's integration binary: refused `push_with_tail` snapshots, `prediction_ms` written/absent resolution, `MouseOutTaper` for a mouse ribbon, a direct `speed_sets_pressure` test, `softness` changing nothing, and speed-map and `MouseOutTaper` bodies in the golden corpus. No non-test code changes beyond the one doc comment, and no roadmap item changed.

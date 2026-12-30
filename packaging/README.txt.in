@@ -1,0 +1,133 @@
+FantasyMapCraft @VERSION@
+
+Paint maps of worlds, cities and battles, by hand or from a start made for you.
+We claim nothing in the maps you make.
+
+[[trial]]
+THIS IS A TRIAL
+It was made to try something out and is no release. A map saved with a
+trial from before 0.2.0 does not open in it: the map file was a draft then.
+
+[[desktop]]
+START
+[[linux]]
+From the .deb: open it with your software installer, or in a terminal
+    sudo apt install ./NAME-OF-THE-FILE.deb
+and choose FantasyMapCraft in the menu of programs.
+From the .tar.gz: unpack it anywhere in your home folder and start
+bin/fantasymapcraft in it.
+[[appimage]]
+From the .AppImage: in the file's properties, allow it to be run as a program,
+then double-click it. To have it in the menu of programs, start it once in a
+terminal with --integrate; --unintegrate takes that back. Do that before you
+move or delete the file.
+[[windows]]
+From the installer (.msi): open it, then choose FantasyMapCraft in the Start
+menu. It asks for no administrator.
+From the .zip: choose Extract All first, then open fantasymapcraft.exe in the
+new folder.
+Windows may say "Windows protected your PC", because we have not paid for a
+certificate. If you trust where you got this file, press More info, then
+Run anyway.
+[[macos]]
+From the .dmg: open it, drag FantasyMapCraft onto Applications, and open it
+there. From the .zip: open it, then drag FantasyMapCraft to Applications.
+The first time, the Mac says that it could not check the program, because we
+are not members of Apple's developer program. If you trust where you got it:
+close that message (do not move the program to the Bin), open System Settings,
+Privacy & Security, scroll down to Security, and press Open Anyway beside
+FantasyMapCraft. On macOS 11 and 12 this is in System Preferences,
+Security & Privacy, General. You do this once for each version.
+To open a map, use File, Open in the program. Double-clicking a map in Finder
+does not open it yet.
+[[web]]
+START
+Open the page in your browser. For who puts these files on a server: how, is in
+packaging/README.md at the address below, under "A browser".
+
+[[all]]
+
+WHAT IT NEEDS
+[[linux]]
+A desktop with X11 or Wayland and a graphics driver with Vulkan or OpenGL, as
+nearly every desktop has, and glibc @GLIBC@ or newer (ldd --version says
+which you have). It was tried on Ubuntu 22.04.
+The .deb brings what else it needs. If the .tar.gz does not start, run it in a
+terminal: it says what is missing. The packages, by their Debian names:
+@LIBRARIES@
+To choose files it uses your desktop's own window (xdg-desktop-portal) or
+zenity.
+[[windows]]
+A 64-bit PC with Windows 10 or 11 and an up-to-date graphics driver.
+[[macos]]
+A Mac with Apple silicon (M1 or later) and macOS 11 or later. It does not run
+on a Mac with an Intel processor.
+[[web]]
+An up-to-date browser with WebGPU or WebGL 2. Safari has not been tried.
+[[all]]
+
+YOUR MAPS
+[[desktop]]
+Save writes the map to a file; it is changed only when you save. What you do in
+between is kept aside: if the program or the computer stops, start the program
+again, and it offers to recover your work. That, the settings and the folder
+"maps", which Save proposes first, are in
+[[linux]]
+    ~/.local/share/fantasymapcraft
+[[windows]]
+    %LOCALAPPDATA%\FantasyMapCraft
+(type that in the address bar of the file explorer).
+[[macos]]
+    ~/Library/Application Support/FantasyMapCraft
+(in Finder: the menu Go, then Go to Folder).
+[[web]]
+Save downloads the map as a file: keep it, and open it again with Open. Between
+downloads the browser keeps your work, and offers it when you come back.
+Clearing this page's data in the browser deletes that.
+[[all]]
+A map is a file that ends in .fmap. To go on working on it you need that file,
+not only its picture. Copy your maps to another place from time to time.
+
+[[desktop]]
+TO REMOVE IT
+[[linux]]
+The .deb: in your software installer, or sudo apt remove fantasymapcraft.
+The .tar.gz: delete the folder.
+[[appimage]]
+The .AppImage: start it with --unintegrate if you used --integrate, then
+delete the file.
+[[windows]]
+The installer: Settings, Apps, FantasyMapCraft, Uninstall. The .zip: delete the
+folder.
+To go back to an older version, remove this one first.
+[[macos]]
+Quit it, then drag FantasyMapCraft from Applications to the Bin.
+[[desktop]]
+Your maps stay. They and the settings are in the folder named above; delete it
+only when you want none of them any more.
+
+[[all]]
+WHEN SOMETHING IS WRONG
+Help, Report a problem writes a report that you read before anything is sent.
+Or write to us at
+    @REPOSITORY@/issues
+A hole in security, please not there but privately:
+    @REPOSITORY@/security/advisories/new
+The manual:
+    @REPOSITORY@/wiki
+
+WHAT IT SENDS
+Nothing about you or your maps.
+[[desktop-release]]
+Once a day it asks GitHub whether there is a newer version. GitHub sees your
+internet address and which version you have, as any web page would. You can turn
+that off in Help. Nothing is installed without your yes.
+[[desktop-trial]]
+A trial looks for a newer version only when you ask it to, in Help.
+[[web]]
+Your maps stay in your browser. The server sees that the page was loaded, as
+with any page.
+[[all]]
+
+The program is free and open, under the MIT licence or the Apache licence 2.0.
+All licences: Help, Licences, and the files that came with the program.

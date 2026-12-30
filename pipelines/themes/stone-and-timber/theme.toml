@@ -1,0 +1,791 @@
+# Stone and Timber, the v1 Battle look (plan 05-themes §4.3): readable at the table and on a
+# VTT. Warm grey flagstones with seeded joints, timber floors, charcoal walls with a light top edge
+# and a soft shadow inside, water with a banded edge, props drawn top-down with one light from the
+# upper left; the grid is present but quiet. Battle maps have no paper.
+#
+# Authored in Oklab ([L, a, b]); `packtool check palette stone-and-timber` gives the sRGB (the
+# trailing comment on each role) and holds it to the label, mark, colour-vision and print relations
+# (pipelines/packtool/src/palette.rs). `described` is the colour 05 §4.3 asked for. 05 also names a
+# room-number colour (#1d1a17, which is `ink`) and a number halo (#f1ece2); the Battle vocabulary has
+# no halo role, so numbers are haloed in `wall_cap` (ink on it 11.5:1).
+
+id = "stone-and-timber"
+name = "Stone and Timber"
+mode = "battle"
+
+[palette]
+id = "stone-and-timber"
+name = "Stone and Timber"
+
+[palette.roles]
+# Rock outside the rooms: a dark warm grey, so rooms read as lit spaces cut into it.
+surround = { oklab = [0.3821, 0.0036, 0.0115], described = "#47423c" }  # #47423c
+
+# Flagstones: a mid warm grey on which room numbers in ink reach 6.5:1 without a halo.
+floor = { oklab = [0.7021, 0.0032, 0.0218], described = "#a69e90" }  # #a69e90
+
+# The seeded joints between flags: quiet lines, a step darker than the floor (1.7:1),
+# not held to 3:1 because they are texture, not something to find.
+joint = { oklab = [0.5663, 0.0047, 0.0187], described = "#7d756a" }  # #7d756a
+
+# Timber floors. Moved: 05 gives #9a7350, on which room numbers without their halo
+# were 4.1:1 (below 4.5); the same wood lightened by Oklab L 0.03 reaches 4.6:1 and
+# keeps walls on it at 3.9:1.
+planks = { oklab = [0.616, 0.0315, 0.0615], described = "#9a7350" }  # #a37c59
+
+# Charcoal walls: 5.6:1 on flagstones and 3.9:1 on timber.
+wall = { oklab = [0.276, 0.0041, 0.0069], described = "#2b2724" }  # #2b2724
+
+# The light top edge of walls, and the room numbers' halo.
+wall_cap = { oklab = [0.8655, 0.0019, 0.0204], described = "#d9d2c4" }  # #d9d2c4
+
+# Pools and channels: a deep grey-teal, apart from both floors in every view.
+water = { oklab = [0.5672, -0.0446, -0.0334], described = "#4f7f8c" }  # #4f7f8c
+
+# The banded edge where water meets floor: 3.1:1 on flagstones.
+water_edge = { oklab = [0.4259, -0.0367, -0.0292], described = "#2f5560" }  # #2f5560
+
+# Doors share the wall's charcoal: the six openings differ by shape, not colour
+# (05 §4.3, N-S-30).
+door = { oklab = [0.276, 0.0041, 0.0069], described = "#2b2724" }  # #2b2724
+
+# Iron on props (bands, grates, chains): a cool dark grey, drawn with ink outlines.
+# Not described in 05.
+metal = { oklab = [0.4387, -0.0051, -0.01] }  # #4d5358
+
+# Stone props (pillars, statues, rubble): a cooler grey than the flagstones, read by
+# their outline and cast shadow. Not described in 05.
+stone = { oklab = [0.622, 0.0022, 0.0176] }  # #8c867b
+
+# Prop outlines, room numbers and notes.
+ink = { oklab = [0.2201, 0.0028, 0.0069], described = "#1d1a17" }  # #1d1a17
+
+# Marks a game master adds (traps, secret-door marks): a deep madder that holds 3:1 on
+# both floors (a lighter red cannot reach 3:1 on timber). Not described in 05.
+accent = { oklab = [0.3308, 0.0848, 0.049] }  # #5e1c14
+
+# The grid: black at 22 %, quiet by design and not held to 3:1 (05 §4.3; opacity is
+# a look value a map can override).
+grid = { oklab = [0.0, 0.0, 0.0], alpha = 0.22, described = "#000000" }  # #000000 at 22%
+
+# A prop's wood (D125): the timber floor's brown a step darker and a little redder, so a table
+# or a crate reads on a timber floor by its colour, not by its outline alone. Held apart from
+# the planks and the flagstones in every view and in print. Not described in 05.
+wood = { oklab = [0.52, 0.045, 0.062] }  # #8b5c3d
+
+# Cast shadows (D125): a warm near-black at 35 %, drawn over whatever they fall on (the floor,
+# the grid, a lower piece). Held apart from the flagstones and the planks it darkens, in every
+# view and in print. Not described in 05.
+shadow = { oklab = [0.16, 0.006, 0.012], alpha = 0.35 }  # #110c07 at 35%
+
+# Grass, in a yard or a cave's mouth (D314): a deep muted green, the owner's choice over a pale sage (D327). It is as
+# light as the timber, so to who sees no red or no green the two are one colour, told by the tufts and the boards.
+# Room numbers in ink reach 4.6:1 on it, walls 3.9:1. Not described in 05.
+green = { oklab = [0.6046, -0.0348, 0.0604] }  # #7c8858
+
+# Leaves seen from above, on the side of the light and in shade (D338): deep enough to stand on the owner's grass.
+forest = { oklab = [0.452, -0.052, 0.06] }  # #465f2e
+forest_shade = { oklab = [0.325, -0.038, 0.04] }  # #283a1c
+
+# How each role prints without colour: a grey (0 black to 255 white) and, where greys alone
+# would not tell areas apart, a pattern (names only until the pack format has patterns, FL1).
+[palette.print]
+surround = { grey = 60 }
+floor = { grey = 200 }
+joint = { grey = 150 }
+planks = { grey = 170, pattern = "planks" }
+wall = { grey = 26 }
+wall_cap = { grey = 240 }
+water = { grey = 140, pattern = "water-lines" }
+water_edge = { grey = 80 }
+door = { grey = 26 }
+metal = { grey = 70 }
+stone = { grey = 160 }
+ink = { grey = 26 }
+accent = { grey = 40 }
+grid = { grey = 120 }
+wood = { grey = 130 }
+shadow = { grey = 110 }
+green = { grey = 185, pattern = "tufts" }
+forest = { grey = 95 }
+forest_shade = { grey = 52 }
+
+# The props (R4 B1's fourteen, then B2's ten and the six openings): `packtool gen
+# stone-and-timber` draws each slot's candidates, `sheet` lays them out painted in the palette
+# above, and `check` holds them to E6. Every prop is drawn top-down at 4x its map size in its
+# box: a grid cell is 4096 quanta of the box, and a prop's default size is its box's width / 4
+# (in 1/1024ths of a cell). Lengths in the slots are cells; shares and chances are 0 to 1. The
+# look, in 05 §4.3's words: "props drawn top-down with one light from the upper left".
+#
+# Shadows: each piece casts its shadow away from the hand's light, 0.3 of its height long (one
+# light, one elevation: packtool's `prop::SHADOW`), on the floor and on the lower pieces it
+# crosses, painted in the translucent `shadow` over whatever lies there (D125). Wooden props are
+# painted in `wood`, a step darker and redder than the timber floor's `planks` (D125).
+[symbols]
+# Four seeds a slot keep each batch's slots on one sheet (B1's fourteen, B2's sixteen; a sheet
+# shows at most 64 cells). E6 is held on the variants a pack ships (these); runs of more seeds
+# are reported, not enforced.
+seeds = [1, 4]
+
+# The pen: 130 quanta wide (about 3 % of a cell on the map), a steadier line than Parchment's
+# (props are joinery, not landforms), barely tapering, since an outline is a closed loop. Hatch
+# strokes on shaded faces are the pen at 0.6 of its weight, 115 apart.
+[symbols.hand]
+weight = 130.0
+variation = 0.2
+wobble = 14.0
+wavelength = 1600.0
+taper = 0.04
+hatch_angle = 0.02
+hatch_spacing = 115.0
+stipple = 200.0
+light = [-1.0, -1.0]
+view = "top_down"
+step = 48.0
+tolerance = 0.01
+
+# The room presets (R4 B2), data the engine's floors and walls will be drawn with, each in a role
+# of the palette above; the pack format has no preset kind yet, so they stay here, as Market
+# Town's roof preset does. The sheet's vignette below draws its room with them.
+#
+# Flagstones laid by the grid: each cell split into one or two flags each way (seeded per cell),
+# the inner joints up to an eighth of a flag out of line; the joints on the cells' own lines stay
+# on them, so a map exported at whole pixels per cell keeps them on its grid (N-B-11). In `joint`.
+[symbols.presets.joint]
+flags = [1, 2]
+width = 0.025
+jitter = 0.12
+
+# The wall's light top edge, in `wall_cap`: a band a fifth of the wall's thickness wide, a little
+# in from the room's face.
+[symbols.presets.wall_cap]
+width = 0.22
+inset = 0.12
+
+# The soft shadow inside a wall, in the translucent `shadow` (D125): three bands over one another,
+# a third of a cell at the walls the light comes over, a third of that where it falls on the
+# wall's face.
+[symbols.presets.shadow]
+width = 0.35
+bands = 3
+lit = 0.35
+
+# The sheet's vignette (R4 B2): a room nine cells by six inside walls 0.28 of a cell thick, each of
+# the six openings in a wall and a few props on the floor, each a slot at a seed; `at` is the
+# anchor in cells from the room's inside top-left corner, `turn` quarter turns clockwise.
+[symbols.vignette]
+room = [9, 6]
+wall = 0.28
+place = [
+    { slot = "opening.window", seed = 1, at = [2.5, 0.0] },
+    { slot = "opening.arch", seed = 2, at = [6.5, 0.0] },
+    { slot = "opening.door", seed = 2, at = [2.0, 6.0], turn = 2 },
+    { slot = "opening.double", seed = 1, at = [5.5, 6.0] },
+    { slot = "opening.secret", seed = 1, at = [0.0, 3.0], turn = 1 },
+    { slot = "opening.portcullis", seed = 1, at = [9.0, 3.0], turn = 1 },
+    { slot = "prop.rug", seed = 1, at = [2.7, 3.2] },
+    { slot = "prop.table", seed = 2, at = [6.0, 3.3] },
+    { slot = "prop.bookshelf", seed = 1, at = [1.2, 0.5] },
+    { slot = "prop.rack", seed = 1, at = [4.3, 0.8] },
+    { slot = "prop.barrel", seed = 3, at = [8.2, 1.0] },
+    { slot = "prop.crate", seed = 2, at = [8.1, 5.0] },
+    { slot = "prop.sacks", seed = 2, at = [0.9, 5.0] },
+]
+
+# A barrel, standing or (three times in ten) lying on its side; standing, its lid off (four times
+# in ten), leaning against it or flat beside it, or else a small cask beside it (now and then two).
+[[symbols.slot]]
+id = "prop.barrel"
+generator = "prop.barrel"
+
+[symbols.slot.params]
+placed = { name = "barrel", size = [12288, 12288] }
+radius = [0.22, 0.38]
+height = [0.4, 1.1]
+lying = 0.3
+length = [2.2, 2.8]
+lid = 0.4
+cask = [0.28, 0.42]
+second = 0.3
+
+# Crates: one, or now and then two side by side, turned any way; now and then a smaller one
+# stacked on the first, half of them braced across; a lone one now and then open, its lid
+# leaning against it.
+[[symbols.slot]]
+id = "prop.crate"
+generator = "prop.crate"
+
+[symbols.slot.params]
+placed = { name = "crate", size = [12288, 12288] }
+side = [0.45, 0.6]
+height = [0.5, 1.1]
+pair = 0.4
+turn = 0.125
+aspect = [0.8, 1.0]
+stack = 0.3
+open = 0.45
+brace = 0.5
+boards = [3, 5]
+
+# A chest, closed with its lock, or (one time in three) open, its lid up or back behind it; now
+# and then a small coffer.
+[[symbols.slot]]
+id = "prop.chest"
+generator = "prop.chest"
+
+[symbols.slot.params]
+placed = { name = "chest", size = [12288, 12288] }
+width = [0.6, 0.95]
+depth = [0.35, 0.55]
+height = [0.35, 0.6]
+turn = 0.125
+open = 0.35
+coffer = 0.3
+
+# A long table with chairs in pairs facing across it, usually two pairs (six times in ten),
+# otherwise one to three; or (three times in ten) a round table with one to four chairs round
+# it. Each chair a little out of true (D125, the owner's comment on cells 50 and 51).
+[[symbols.slot]]
+id = "prop.table"
+generator = "prop.table"
+
+[symbols.slot.params]
+placed = { name = "table", size = [16384, 16384] }
+length = [1.2, 2.0]
+width = [0.6, 0.9]
+round = 0.3
+radius = [0.4, 0.55]
+height = [0.7, 0.8]
+turn = 0.05
+chairs = [1, 4]
+usual = 0.6
+pairs = [1, 3]
+chair = [0.38, 0.46]
+things = [0, 4]
+
+# A chair with its back (six times in ten; a third of them with arms), or a stool, square or
+# (rarely) round, turned any way.
+[[symbols.slot]]
+id = "prop.chair"
+generator = "prop.chair"
+
+[symbols.slot.params]
+placed = { name = "chair", size = [8192, 8192] }
+seat = [0.38, 0.5]
+height = [0.3, 0.6]
+back = 0.6
+round = 0.15
+arms = 0.35
+
+# A table set's pieces (R7 B5; D125): `battle.table_set` places a bare long table and its chairs as symbols of their
+# own, the chairs in pairs on the long sides, each a little out of true. A table for four chairs, two cells long and
+# about one wide, and one for six, three cells long; both bare, straight in their boxes, with a few things on them.
+[[symbols.slot]]
+id = "prop.set-table-four"
+generator = "prop.table"
+# Seeds 11 to 14: at seeds 1 to 4 two of the four bare tables are copies of each other by their outline.
+seeds = [11, 14]
+
+[symbols.slot.params]
+placed = { name = "set-table-four", size = [16384, 16384] }
+length = [1.6, 2.1]
+width = [0.7, 1.0]
+round = 0.0
+radius = [0.4, 0.55]
+height = [0.7, 0.8]
+turn = 0.0
+chairs = [0, 0]
+usual = 0.0
+pairs = [0, 0]
+chair = [0.15, 0.15]
+things = [0, 3]
+bare = true
+
+[[symbols.slot]]
+id = "prop.set-table-six"
+generator = "prop.table"
+# Seeds 11 to 14: at seeds 1 to 4 two of the four bare tables are copies of each other by their outline.
+seeds = [11, 14]
+
+[symbols.slot.params]
+placed = { name = "set-table-six", size = [20480, 20480] }
+length = [2.6, 3.1]
+width = [0.75, 1.05]
+round = 0.0
+radius = [0.4, 0.55]
+height = [0.7, 0.8]
+turn = 0.0
+chairs = [0, 0]
+usual = 0.0
+pairs = [0, 0]
+chair = [0.15, 0.15]
+things = [1, 4]
+bare = true
+
+# A table set's chair: always with its back, now and then arms, its back up the box and its front down it, turned
+# at most a few degrees, so the set turns it to face its table.
+[[symbols.slot]]
+id = "prop.set-chair"
+generator = "prop.chair"
+# Seeds 11 to 14: at seeds 1 to 4 two of the four bare tables are copies of each other by their outline.
+seeds = [11, 14]
+
+[symbols.slot.params]
+placed = { name = "set-chair", size = [8192, 8192] }
+seat = [0.38, 0.5]
+height = [0.3, 0.5]
+back = 1.0
+round = 0.0
+arms = 0.4
+turn = 0.01
+
+# A bench of one board or two, now and then with a back.
+[[symbols.slot]]
+id = "prop.bench"
+generator = "prop.bench"
+
+[symbols.slot.params]
+placed = { name = "bench", size = [12288, 12288] }
+length = [1.0, 1.8]
+width = [0.28, 0.4]
+height = [0.3, 0.55]
+turn = 0.04
+split = 0.5
+back = 0.4
+
+# A bed, single to wide, its head up or down the page, its blanket over half or more of it; now
+# and then a chest at its foot or a stool by its head.
+[[symbols.slot]]
+id = "prop.bed"
+generator = "prop.bed"
+
+[symbols.slot.params]
+placed = { name = "bed", size = [16384, 16384] }
+width = [0.85, 1.3]
+length = [1.55, 1.95]
+height = [0.45, 0.55]
+turn = 0.03
+blanket = [0.45, 0.7]
+pillows = [1, 2]
+chest = 0.45
+stool = 0.45
+
+# A bookshelf, its books of every width; now and then two in line or two round a corner, now and
+# then a book fallen in front.
+[[symbols.slot]]
+id = "prop.bookshelf"
+generator = "prop.bookshelf"
+
+[symbols.slot.params]
+placed = { name = "bookshelf", size = [16384, 16384] }
+length = [1.0, 1.7]
+depth = [0.28, 0.45]
+height = [0.9, 1.5]
+turn = 0.05
+books = [0.6, 0.95]
+pair = 0.3
+corner = 0.35
+fallen = 0.3
+
+# Rubble: a low heap of grit with five to eleven broken stones on it, thickest in the middle.
+[[symbols.slot]]
+id = "prop.rubble"
+generator = "prop.rubble"
+
+[symbols.slot.params]
+placed = { name = "rubble", size = [8192, 8192] }
+stones = [5, 11]
+radius = [0.07, 0.15]
+spread = [0.3, 0.55]
+jag = 0.3
+
+# A boulder with a crack or two, now and then with lesser stones beside it.
+[[symbols.slot]]
+id = "prop.boulder"
+generator = "prop.boulder"
+
+[symbols.slot.params]
+placed = { name = "boulder", size = [16384, 16384] }
+radius = [0.3, 0.42]
+corners = [6, 12]
+jag = 0.25
+stretch = [1.0, 1.5]
+lesser = [0, 3]
+
+# A column, round or (three times in ten) square, on its plinth, round or (six times in ten)
+# square; about one in three broken, its drum fallen beside it; standing, now and then with a few
+# stones fallen at its foot.
+[[symbols.slot]]
+id = "prop.pillar"
+generator = "prop.pillar"
+
+[symbols.slot.params]
+placed = { name = "pillar", size = [16384, 16384] }
+radius = [0.22, 0.35]
+plinth = [0.15, 0.45]
+square = 0.6
+turn = 0.08
+shaft = 0.3
+height = [0.9, 2.0]
+broken = 0.35
+debris = 0.5
+
+# An altar: a stone block with a cloth and candles, now and then on a step or with a kneeling
+# bench before it.
+[[symbols.slot]]
+id = "prop.altar"
+generator = "prop.altar"
+
+[symbols.slot.params]
+placed = { name = "altar", size = [16384, 16384] }
+width = [0.85, 1.4]
+depth = [0.45, 0.7]
+height = [0.6, 1.0]
+turn = 0.08
+step = 0.4
+candles = [1, 4]
+kneeler = 0.35
+
+# A well: a ring of stone blocks round its grey-teal water, round or square, now and then with a frame
+# over it or a bucket beside it.
+[[symbols.slot]]
+id = "prop.well"
+generator = "prop.well"
+
+[symbols.slot.params]
+placed = { name = "well", size = [16384, 16384] }
+radius = [0.42, 0.65]
+wall = [0.2, 0.3]
+height = [0.4, 0.75]
+square = 0.3
+frame = 0.5
+bucket = 0.6
+blocks = [8, 14]
+
+# A brazier: an iron bowl of embers on three to five feet, now and then on a stone foot, now and
+# then embers spilled beside it.
+[[symbols.slot]]
+id = "prop.brazier"
+generator = "prop.brazier"
+
+[symbols.slot.params]
+placed = { name = "brazier", size = [12288, 12288] }
+radius = [0.21, 0.3]
+height = [0.45, 1.0]
+feet = [3, 4]
+foot = 0.35
+spilled = 0.4
+
+# The props of R4 B2, the second half: what a dungeon's or a tavern's room needs most beside the
+# first fourteen.
+
+# A straight flight of four to seven steps, each its own tread, rising one step at a time so each
+# step's shadow falls on the one below; stone, or (about one in three) timber; now and then a wall
+# along one side. It rises along the box one way or the other.
+[[symbols.slot]]
+id = "prop.stairs"
+generator = "prop.stairs"
+
+[symbols.slot.params]
+placed = { name = "stairs", size = [16384, 16384] }
+width = [0.8, 1.1]
+steps = [4, 7]
+tread = [0.24, 0.3]
+rise = [0.12, 0.18]
+turn = 0.015
+wood = 0.35
+wall = 0.4
+
+# A ladder along its box, now and then a rung missing or a coil of rope beside it.
+[[symbols.slot]]
+id = "prop.ladder"
+generator = "prop.ladder"
+
+[symbols.slot.params]
+placed = { name = "ladder", size = [12288, 12288] }
+length = [1.5, 2.0]
+width = [0.36, 0.42]
+rung = [0.22, 0.3]
+missing = 0.12
+rope = 0.35
+
+# A trapdoor of three to five boards in its frame; open about half the time, its lid standing on
+# its hinges or thrown back flat.
+[[symbols.slot]]
+id = "prop.trapdoor"
+generator = "prop.trapdoor"
+
+[symbols.slot.params]
+placed = { name = "trapdoor", size = [12288, 12288] }
+side = [0.7, 0.88]
+turn = 0.03
+open = 0.45
+boards = [3, 5]
+
+# A tavern's counter, now and then turned back at one end, two to four stools along its front
+# (now and then one knocked over), mugs and plates on it.
+[[symbols.slot]]
+id = "prop.counter"
+generator = "prop.counter"
+
+[symbols.slot.params]
+placed = { name = "counter", size = [16384, 16384] }
+length = [1.6, 2.2]
+depth = [0.4, 0.55]
+height = [0.8, 1.0]
+turn = 0.02
+corner = 0.4
+back = [0.5, 0.75]
+stools = [2, 4]
+things = [2, 5]
+
+# A weapon rack: three to five spears, swords and axes leaning on its bar; now and then a shield.
+[[symbols.slot]]
+id = "prop.rack"
+generator = "prop.rack"
+
+[symbols.slot.params]
+placed = { name = "rack", size = [16384, 16384] }
+length = [1.0, 1.6]
+height = [0.9, 1.2]
+weapons = [3, 5]
+shield = 0.4
+
+# A rug, its border pale, a medallion in its middle; now and then oval, and rarely (D149: one
+# folded rug in four is enough) a corner turned over, its field, border and fringe ending at the
+# fold, its plain back up.
+[[symbols.slot]]
+id = "prop.rug"
+generator = "prop.rug"
+
+[symbols.slot.params]
+placed = { name = "rug", size = [16384, 16384] }
+length = [1.5, 2.6]
+width = [1.0, 1.5]
+turn = 0.03
+oval = 0.25
+fold = 0.08
+border = [0.07, 0.12]
+
+# One to four sacks heaped together, standing or lying; now and then grain spilled from one.
+[[symbols.slot]]
+id = "prop.sacks"
+generator = "prop.sacks"
+
+[symbols.slot.params]
+placed = { name = "sacks", size = [12288, 12288] }
+count = [1, 4]
+size = [0.22, 0.3]
+lying = 0.4
+spill = 0.4
+
+# A statue on its plinth, facing one of eight ways; now and then winged, with a staff, or headless.
+[[symbols.slot]]
+id = "prop.statue"
+generator = "prop.statue"
+
+[symbols.slot.params]
+placed = { name = "statue", size = [16384, 16384] }
+plinth = [0.7, 0.95]
+height = [1.6, 2.2]
+wings = 0.3
+staff = 0.4
+headless = 0.25
+
+# A sarcophagus, carved with an effigy or a cross; now and then its lid pushed aside, now and then
+# on a step.
+[[symbols.slot]]
+id = "prop.sarcophagus"
+generator = "prop.sarcophagus"
+
+[symbols.slot.params]
+placed = { name = "sarcophagus", size = [16384, 16384] }
+width = [0.7, 0.9]
+length = [1.6, 1.9]
+height = [0.7, 0.9]
+turn = 0.03
+open = 0.4
+step = 0.35
+
+# A fire in a ring of stones; now and then a cauldron on a tripod over it, or a spit.
+[[symbols.slot]]
+id = "prop.fire"
+generator = "prop.fire"
+
+[symbols.slot.params]
+placed = { name = "fire", size = [8192, 8192] }
+ring = [0.28, 0.38]
+stones = [8, 12]
+logs = [2, 4]
+cauldron = 0.35
+spit = 0.3
+
+# The six openings (R4 B2). Each is set in a wall 0.28 of a cell thick running across its box
+# through its middle (along x), its anchor the wall's middle; they differ by shape, not colour
+# (05 §4.3, N-S-30). They cast no shadow: the wall's shadow preset falls past them.
+
+# A door of one plank leaf between its jambs, over a stone threshold; ajar half the time.
+[[symbols.slot]]
+id = "opening.door"
+generator = "opening.door"
+
+[symbols.slot.params]
+placed = { name = "door", size = [8192, 8192] }
+wall = 0.28
+gap = [0.75, 0.95]
+jamb = [0.1, 0.16]
+leaves = 1
+leaf = [0.3, 0.42]
+ajar = 0.5
+swing = [0.05, 0.16]
+
+# A double door: two leaves meeting in the middle, each ajar now and then.
+[[symbols.slot]]
+id = "opening.double"
+generator = "opening.door"
+
+[symbols.slot.params]
+placed = { name = "double-door", size = [12288, 8192] }
+wall = 0.28
+gap = [1.5, 1.95]
+jamb = [0.1, 0.2]
+leaves = 2
+leaf = [0.3, 0.42]
+ajar = 0.4
+swing = [0.05, 0.16]
+
+# A secret door: the wall runs on through it, its seams light, and an S beside it on the floor in
+# `accent`, the game master's mark; now and then it stands a little open.
+[[symbols.slot]]
+id = "opening.secret"
+generator = "opening.secret"
+
+[symbols.slot.params]
+placed = { name = "secret-door", size = [8192, 8192] }
+wall = 0.28
+gap = [0.75, 0.95]
+jamb = [0.1, 0.16]
+ajar = 0.35
+swing = [0.02, 0.05]
+mark = [0.28, 0.36]
+off = [0.06, 0.14]
+
+# A window: a pale pane of one to three lights along the wall's middle, over a sill.
+[[symbols.slot]]
+id = "opening.window"
+generator = "opening.window"
+
+[symbols.slot.params]
+placed = { name = "window", size = [8192, 8192] }
+wall = 0.28
+gap = [0.6, 0.95]
+jamb = [0.1, 0.16]
+pane = [0.25, 0.4]
+lights = [1, 3]
+sill = [0.08, 0.18]
+
+# An arch: an open way between stone piers that stand out from the wall, its edges overhead.
+[[symbols.slot]]
+id = "opening.arch"
+generator = "opening.arch"
+
+[symbols.slot.params]
+placed = { name = "arch", size = [12288, 8192] }
+wall = 0.28
+gap = [0.9, 1.7]
+pier = [0.16, 0.26]
+stand = [0.05, 0.12]
+band = [0.04, 0.07]
+
+# A portcullis: a row of iron bars on a crossbar between grooved jambs.
+[[symbols.slot]]
+id = "opening.portcullis"
+generator = "opening.portcullis"
+
+[symbols.slot.params]
+placed = { name = "portcullis", size = [12288, 8192] }
+wall = 0.28
+gap = [1.3, 1.7]
+jamb = [0.12, 0.2]
+bar = [0.06, 0.08]
+spacing = [0.12, 0.2]
+
+# The outdoors, seen from above (D338): what stands round the rooms. Each slot's sizes are drawn in turn by its seeds, so one brush gives
+# small trees and large. A crown's shadow lies apart from it, as it stands on its trunk; the trunk is the small dark spot in it.
+#
+# Broadleaf trees, 3 to 6 cells across: round, narrow, spreading and lying to one side.
+[[symbols.slot]]
+id = "tree.broadleaf"
+generator = "tree.broadleaf.above"
+seeds = [1, 4]
+
+[symbols.slot.params]
+placed = { name = "broadleaf", size = [32768, 32768] }
+radius = [2.2, 1.7, 2.9, 2.5]
+shadow = 0.42
+trunk = 0.17
+
+# Conifers, 2.5 to 3.5 cells across: whorls of pointed boughs.
+[[symbols.slot]]
+id = "tree.conifer"
+generator = "tree.conifer.above"
+seeds = [1, 3]
+
+[symbols.slot.params]
+placed = { name = "conifer", size = [24576, 24576] }
+radius = [1.7, 1.3, 1.5]
+shadow = 0.42
+trunk = 0.13
+
+# Bare trees, 3 to 4 cells across.
+[[symbols.slot]]
+id = "tree.bare"
+generator = "tree.bare.above"
+seeds = [1, 2]
+
+[symbols.slot.params]
+placed = { name = "bare", size = [24576, 24576] }
+radius = [1.9, 1.65]
+shadow = 0.42
+trunk = 0.17
+
+# Bushes, 1 to 1.5 cells across: low, so their shadow is short, and without a trunk.
+[[symbols.slot]]
+id = "tree.bush"
+generator = "tree.bush.above"
+seeds = [1, 3]
+
+[symbols.slot.params]
+placed = { name = "bush", size = [12288, 12288] }
+radius = [0.55, 0.65, 0.78]
+shadow = 0.16
+trunk = 0.0
+
+# Groups of large rocks, 2 to 3 cells across.
+[[symbols.slot]]
+id = "terrain.rocks"
+generator = "terrain.rocks.above"
+seeds = [1, 3]
+
+[symbols.slot.params]
+placed = { name = "rocks", size = [20480, 20480] }
+stones = [3, 5]
+radius = [0.4, 0.78]
+spread = [0.6, 0.85]
+lesser = [1, 4]
+jag = 0.17
+shadow = 0.24
+
+# Tufts of reeds, about a cell across, some with their brown heads.
+[[symbols.slot]]
+id = "terrain.marsh"
+generator = "terrain.marsh.above"
+seeds = [1, 3]
+
+[symbols.slot.params]
+placed = { name = "reeds", size = [12288, 12288] }
+blades = [15, 21]
+long = [0.42, 0.7]
+heads = [2, 4]
+foot = 0.13
+shadow = 0.1

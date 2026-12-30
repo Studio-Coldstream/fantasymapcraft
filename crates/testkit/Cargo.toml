@@ -1,0 +1,74 @@
+[package]
+name = "fantasymapcraft-testkit"
+description = "FantasyMapCraft test support (dev-dependency only): an in-memory file system with crash and fault injection, the kill-test harness over the journal, the wet/dry parity measures and the conformance harness"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+# CIEDE2000 between two pictures (`parity`).
+craft-render-parity.workspace = true
+craft-testkit.workspace = true
+fantasymapcraft-base.workspace = true
+fantasymapcraft-journal.workspace = true
+fantasymapcraft-platform.workspace = true
+# The conformance harness (`conformance`, `cargo xtask conformance`): the corpus replayed through
+# `stroke`'s Hand and `brush`, drawn wet by `gpu` and dry by `derive`'s painted builder and
+# `render`. Only a dev crate may hold both renderers (they are the same layer). `engine` gives the
+# development pack's brushes only; it dev-depends on this crate, a cycle Cargo allows through a
+# dev-dependency.
+fantasymapcraft-brush.workspace = true
+fantasymapcraft-brush-model.workspace = true
+fantasymapcraft-derive.workspace = true
+fantasymapcraft-doc.workspace = true
+fantasymapcraft-engine.workspace = true
+fantasymapcraft-format.workspace = true
+fantasymapcraft-geom.workspace = true
+fantasymapcraft-gpu.workspace = true
+# The recipe versions of rivers and of paper that the golden maps show (`coverage`).
+fantasymapcraft-lines.workspace = true
+fantasymapcraft-marks.workspace = true
+fantasymapcraft-pack.workspace = true
+fantasymapcraft-paper.workspace = true
+fantasymapcraft-region.workspace = true
+fantasymapcraft-render.workspace = true
+fantasymapcraft-stroke.workspace = true
+# Every tool's commands, packs and label fonts: the determinism replay of the reference map.
+fantasymapcraft-tools.workspace = true
+# The large World fixture (`land`, R5 CO1a): land from WG2's generator.
+fantasymapcraft-worldgen.workspace = true
+# Pictures of failing handoffs (`--pictures`), for review.
+png.workspace = true
+# The feel rig's recordings (the corpus) and the report's JSON; exact floats, as the rig writes them.
+serde.workspace = true
+serde_json.workspace = true
+toml.workspace = true
+wgpu.workspace = true
+
+[[bin]]
+# `cargo xtask conformance` runs it.
+name = "fmc-conformance"
+path = "src/bin/fmc-conformance.rs"
+
+[[bin]]
+# `cargo xtask determinism` runs it.
+name = "fmc-determinism"
+path = "src/bin/fmc-determinism.rs"
+
+[dev-dependencies]
+# The kinds of place in a town that the golden maps must have.
+fantasymapcraft-city.workspace = true
+# Counts and limits every allocation of geom's booleans against the bound they report (#271).
+cap = { version = "0.1", features = ["stats"] }
+# `examples/r5_budgets.rs` saves and opens its map.
+
+# geom's booleans against their working-memory bound (#271). A binary of its own (beside
+# `tests/it`): its global allocator must not count any other test.
+[[test]]
+name = "geom_memory"
+path = "tests/geom_memory/main.rs"

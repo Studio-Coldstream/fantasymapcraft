@@ -1,0 +1,6 @@
+format = 2
+id = "basics"
+version = 1
+name = "Basics"
+licence = "CC0-1.0"
+modes = ["world", "city", "battle"]

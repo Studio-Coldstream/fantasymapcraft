@@ -1,0 +1,6 @@
+format = 2
+id = "test-basic"
+version = 1
+name = "Basic test pack"
+licence = "CC0-1.0"
+modes = ["world"]

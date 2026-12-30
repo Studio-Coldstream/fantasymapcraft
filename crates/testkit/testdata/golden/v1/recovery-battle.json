@@ -1,0 +1,25 @@
+{"meta.json": {"format":"fantasymapcraft.map","version":1,"app_version":"fantasymapcraft/0.2.0-rc.1","created":0,"modified":0,"map_id":"05f2f1821fd224a274e6a136b2f80d63","kind":"battle","title":"Cut off below","packs":[{"id":"basics","version":1,"content_hash":[253,218,184,73,28,137,247,124,207,108,115,194,241,199,28,193,17,146,179,230,96,186,186,171,132,148,225,158,172,176,57,29]},{"id":"battle-stone-and-timber","version":8,"content_hash":[135,85,52,174,221,65,22,44,68,14,70,18,83,25,120,244,85,185,172,47,114,193,141,135,204,168,192,144,107,82,216,170]}],"seq_high_water":25,"id_floor":65550},
+"document.json": {
+"layers": [
+{"insert_into":1,"kind":"battle.ground","locked":false,"nodes":[{"group":false,"id":1,"locked":false,"name":"Ground","visible":true}],"visible":true},
+{"insert_into":49163,"kind":"battle.terrain","locked":false,"nodes":[{"group":false,"id":49163,"locked":false,"name":"Terrain","visible":true}],"visible":true},
+{"insert_into":2,"kind":"battle.floors","locked":false,"nodes":[{"group":false,"id":2,"locked":false,"name":"Floors","visible":true}],"visible":true},
+{"insert_into":3,"kind":"battle.walls","locked":false,"nodes":[{"group":false,"id":3,"locked":false,"name":"Walls","visible":true}],"visible":true},
+{"insert_into":4,"kind":"battle.openings","locked":false,"nodes":[{"group":false,"id":4,"locked":false,"name":"Openings","visible":true}],"visible":true},
+{"insert_into":5,"kind":"battle.props","locked":false,"nodes":[{"group":false,"id":5,"locked":false,"name":"Props","visible":true}],"visible":true},
+{"insert_into":6,"kind":"battle.notes","locked":false,"nodes":[{"group":false,"id":6,"locked":false,"name":"Notes","visible":true}],"visible":true},
+{"insert_into":7,"kind":"battle.grid","locked":false,"nodes":[{"group":false,"id":7,"locked":false,"name":"Grid","visible":true}],"visible":true}
+],
+"map_look": {"colours":{"id":"stone-and-timber","pack":"battle-stone-and-timber"},"edges":{"id":"stone-and-timber","pack":"battle-stone-and-timber"},"filled_from":["battle-stone-and-timber"],"lines":{"id":"stone-and-timber","pack":"battle-stone-and-timber"},"paper_frame":{"id":"stone-and-timber","pack":"battle-stone-and-timber"},"symbols":{"id":"stone-and-timber","pack":"battle-stone-and-timber"},"text":{"id":"stone-and-timber","pack":"battle-stone-and-timber"}},
+"meta": {"extent":[-524288,-393216,524288,393216],"id":"05f2f1821fd224a274e6a136b2f80d63","kind":"battle","limits":{"max_extent_mu":1000000},"min_feature_mu":0.5,"seed":62,"title":"Cut off below"},
+"objects": [
+{"content":{"locked":false,"name":"Cliff","payload":{"surface":{"area":[{"outer":[[98304,-327680],[98304,-65536],[425984,-65536],[425984,-327680]]}],"kind":"rock"}}},"id":49164,"layer":49163},
+{"content":{"locked":false,"name":"Rooms and walls","payload":{"wall_plan":{"cell_log2":16,"next_opening":1,"next_room":2,"next_wall":5,"openings":[],"rooms":[{"floor":"planks","id":1}],"walls":[{"a":[-96,-64],"b":[0,-64],"blocks":true,"free":false,"id":1,"left":1,"material":"stone","support":[[-96,-64],[0,-64]]},{"a":[0,-64],"b":[0,32],"blocks":true,"free":false,"id":2,"left":1,"material":"stone","support":[[0,-64],[0,32]]},{"a":[0,32],"b":[-96,32],"blocks":true,"free":false,"id":3,"left":1,"material":"stone","support":[[0,32],[-96,32]]},{"a":[-96,32],"b":[-96,-64],"blocks":true,"free":false,"id":4,"left":1,"material":"stone","support":[[-96,32],[-96,-64]]}]}}},"id":16392,"layer":3},
+{"content":{"locked":false,"name":"prop.pillar","payload":{"instance":{"choice":{"slot":{"slot":"prop.pillar","variant_seed":1}},"placement":{"moved":false,"pinned":false,"scaled":false,"tombstone":false,"variant":false},"xform":{"flip":false,"rotation":0,"scale":65536,"x":-196608,"y":-65536}}}},"id":65549,"layer":5}
+],
+"packs": [
+{"content_hash":[253,218,184,73,28,137,247,124,207,108,115,194,241,199,28,193,17,146,179,230,96,186,186,171,132,148,225,158,172,176,57,29],"id":"basics","version":1},
+{"content_hash":[135,85,52,174,221,65,22,44,68,14,70,18,83,25,120,244,85,185,172,47,114,193,141,135,204,168,192,144,107,82,216,170],"id":"battle-stone-and-timber","version":8}
+],
+"settings": {"cell_sized":true,"clip_to_paper":true,"content_scale":64.0,"ground":"stone","raised_rocks":true}
+}}

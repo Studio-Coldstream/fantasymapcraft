@@ -1,0 +1,33 @@
+generator = "ink.vale"
+version = 1
+
+[params]
+slot = "settlement.town.clustered"
+
+[params.hand]
+hatch_angle = 0.02
+hatch_spacing = 420.0
+light = [-1.0, -1.0]
+step = 128.0
+stipple = 448.0
+taper = 0.3
+tolerance = 0.02
+variation = 0.35
+view = "oblique"
+wavelength = 3072.0
+weight = 300.0
+wobble = 64.0
+
+[params.placed]
+base_y = 12288
+footprint = 512
+name = "clustered-town"
+size = [22528, 12800]
+
+[params.shape]
+count = [12, 20]
+extra = 0.0
+height = [0.86, 0.92]
+kind = "clustered"
+size = [2100.0, 2700.0]
+width = [0.86, 0.92]

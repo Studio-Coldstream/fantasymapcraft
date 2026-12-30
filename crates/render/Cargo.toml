@@ -1,0 +1,48 @@
+[package]
+name = "fantasymapcraft-render"
+description = "FantasyMapCraft layer 6: the CPU reference renderer (bands, tiles, previews), PNG export and the SVG writer"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+crc32fast.workspace = true
+craft-pdf = { workspace = true, features = ["write"] }
+fantasymapcraft-base.workspace = true
+fantasymapcraft-derive.workspace = true
+fantasymapcraft-geom.workspace = true
+# Only to enable `force_support_fallback`, which makes `Level::fallback()` exist on every target.
+fearless_simd.workspace = true
+miniz_oxide.workspace = true
+png.workspace = true
+vello_cpu.workspace = true
+zune-core.workspace = true
+zune-jpeg.workspace = true
+
+[dev-dependencies]
+craft-pdf = { workspace = true, features = ["paths", "raster"] }
+# Stand-in faces for the label tests and golden (OFL-1.1, compiled in from craft-fonts; rule 25).
+craft-fonts.workspace = true
+# Land regions for the lines golden (an outline needs its owners).
+fantasymapcraft-brush-model.workspace = true
+# Core layers for the tests' groups, colours for their paints.
+fantasymapcraft-doc.workspace = true
+fantasymapcraft-pack.workspace = true
+# The native file system, only to rewrite the golden file when blessing (FMCRAFT_BLESS=1).
+fantasymapcraft-platform.workspace = true
+# Reads the JSON of the 3D models the tests write back.
+serde_json.workspace = true
+# The memory test's counting allocator (`tests/memory`, its own binary) and its process per case.
+cap = { version = "0.1", features = ["stats"] }
+fantasymapcraft-testkit.workspace = true
+
+# Counts every allocation of drawing a part against the part's bound (`memory`). A binary of its
+# own (beside `tests/it`): its global allocator must not count any other test.
+[[test]]
+name = "memory"
+path = "tests/memory/main.rs"

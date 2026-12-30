@@ -1,0 +1,18 @@
+[package]
+name = "fantasymapcraft-pack-build"
+description = "FantasyMapCraft between layers 6 and 7: what a pack's art and palettes are judged by, ours and others' alike"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+fantasymapcraft-base.workspace = true
+# The tones a realm's area and band are drawn at, so a colour is measured as the map shows it.
+fantasymapcraft-derive.workspace = true
+fantasymapcraft-geom.workspace = true
+fantasymapcraft-pack.workspace = true

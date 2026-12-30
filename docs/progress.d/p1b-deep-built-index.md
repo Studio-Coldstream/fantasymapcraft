@@ -1,0 +1,7 @@
+# A deep edit hands back the cell index its replay built, when it fits (D146, PR 4b, #341)
+
+- `region`: the replay hands back whatever index it holds at its end, the one it built included, but only where it can hold it through the final sharing within the last step's cap (what that step held, the index with it, and `SHARE_PER_VERTEX` a vertex of the result, now `region`'s); otherwise it drops it before the sharing, as before.
+- `brush-model`: `OutlineCells::carry_to_same` moves an index to a version holding the very region in other allocations, the index as it is. `region` moves the replay's index to the shared result with it, where a carry by what the two do not share went through every edge after a replay from the base (a 200k-coast deep edit test 13 times slower, from 84 s to 1109 s; now about as on `main`).
+- `engine`: the scheduler and the commit keep that index for the object as they keep one handed over, under the same guard, and never in place of another object's kept index. Session (g) and loaded coasts, whose strokes keep no index, have one from their first deep edit on. The result's copy of the stack's entries is charged from the start of a deep edit, as its reservation holds it, so the index is kept only where that copy fits too. No reservation changes.
+- `engine` tests: the handed-index hard-allocator cases gain tight variants, run at the least reservation at which the replay hands an index back (handed one or none), and a comb of straight teeth whose index outweighs a step through the whole ring.
+- Roadmap: R3.9 stays `[~]`.

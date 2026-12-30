@@ -1,0 +1,7 @@
+# Five ways a person could lose or expose work are mended
+
+- **A close never takes the only copy** (`engine`, `ui-egui`): before a saved map's recovery folder is cleared its file is looked at. Gone or changed, the close asks, with Save as first; a drive that is away is no question: the map stays in its recovery folder with a note of its file, and goes from there once the file is seen again.
+- **A saved map lets in whom it let in before** (`base`, `platform`; Unix): saving had given a private map the rights of any new file, and its temporary copy too. Exports and an automation's files the same; the recovery folders are their owner's alone.
+- **Recovery folders are there after a power cut from the first one on** (`platform`): each new folder's name is synced in the folder it is in before anything is kept in it, also after a try that failed or was cut short. A home folder's own parent, where we may not write, stops nothing.
+- **A recovery folder that cannot be read does not stop the start** (`platform`, `ui-egui`, the CLI): the others are offered, that one is named with its reason, and `recover --list` names it too. A data folder that cannot be used is said in the window.
+- **On Windows no file is written over that was not looked at** (`base`, `platform`, `testkit`): where files cannot be swapped, the old one is taken aside in one step and the new one takes the free name, so what a sync program puts there at the last moment stays. A crash between the two steps leaves both files beside the name. FAT under macOS keeps its small gap.

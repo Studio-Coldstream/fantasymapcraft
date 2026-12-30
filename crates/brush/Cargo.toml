@@ -1,0 +1,23 @@
+[package]
+name = "fantasymapcraft-brush"
+description = "FantasyMapCraft layer 4: the brush evaluator (tapered capsule, spine, dynamics, chain, dry body, the Hand adapter)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+fantasymapcraft-base.workspace = true
+fantasymapcraft-brush-model.workspace = true
+fantasymapcraft-geom.workspace = true
+# The Hand: `hand` adapts recipes to it and its knots to ribbons' (L4 → L1).
+fantasymapcraft-stroke.workspace = true
+
+[dev-dependencies]
+# Hostile-input sweeps (`hostile::hammer`) and the shared capsule test vectors (JSON).
+craft-testkit.workspace = true
+serde_json.workspace = true

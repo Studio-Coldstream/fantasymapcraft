@@ -1,0 +1,27 @@
+generator = "prop.rubble"
+version = 1
+
+[params]
+jag = 0.3
+radius = [0.07, 0.15]
+slot = "prop.rubble"
+spread = [0.3, 0.55]
+stones = [5, 11]
+
+[params.hand]
+hatch_angle = 0.02
+hatch_spacing = 115.0
+light = [-1.0, -1.0]
+step = 48.0
+stipple = 200.0
+taper = 0.04
+tolerance = 0.01
+variation = 0.2
+view = "top_down"
+wavelength = 1600.0
+weight = 130.0
+wobble = 14.0
+
+[params.placed]
+name = "rubble"
+size = [8192, 8192]

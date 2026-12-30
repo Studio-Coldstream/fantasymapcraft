@@ -1,0 +1,11 @@
+format = 2
+id = "world-parchment"
+version = 13
+name = "Parchment"
+licence = "CC0-1.0"
+modes = ["world"]
+area_slots = ["terrain.boulder", "terrain.field", "terrain.hill", "terrain.hill.bold", "terrain.hill.soft", "terrain.marsh", "terrain.mountain", "terrain.mountain.low", "terrain.mountain.low.fine", "terrain.mountain.low.hatched.short", "terrain.plain", "terrain.range.left", "terrain.range.middle", "terrain.range.right", "tree.bare", "tree.broadleaf", "tree.broadleaf.open", "tree.conifer", "tree.conifer.slender", "tree.dry", "tree.pine"]
+
+# Drawings kept for the maps that have them; anything new takes the second (D346).
+[kept_slots]
+"terrain.mountain.low.hatched" = "terrain.mountain.low.hatched.short"

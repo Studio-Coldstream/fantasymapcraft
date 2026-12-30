@@ -1,0 +1,20 @@
+# A house with a pitched roof, in an 8 by 8 map unit box.
+id = "town"
+mode = "world"
+slot = "settlement.town"
+weight = 1
+view = "oblique"
+size = [8192, 8192]
+anchor = [4096, 7168]
+default_size = 2048
+footprint = { outer = [[1024, 5120], [1024, 8192], [7168, 8192], [7168, 5120]] }
+
+[[parts]]
+role = "settlement"
+kind = "fill"
+fill = [{ outer = [[1024, 4096], [1024, 7168], [7168, 7168], [7168, 4096], [4096, 1024]] }]
+
+[[parts]]
+role = "ink"
+kind = "ink"
+line = { points = [[1024, 4096], [1024, 7168], [7168, 7168], [7168, 4096], [4096, 1024]], closed = true }
