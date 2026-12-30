@@ -15,7 +15,7 @@ You need a 64-bit PC with Windows 10 or 11.
 3. Go through the installer. It asks for no administrator.
 4. Choose FantasyMapCraft in the Start menu.
 
-The installer has been tried under Wine only, not on Windows itself yet.
+The installer has been tried by hand on Windows 11, not on Windows 10 yet.
 
 **Without installing (`.zip`)**
 

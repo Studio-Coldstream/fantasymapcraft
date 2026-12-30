@@ -42,7 +42,7 @@ FantasyMapCraft draws maps of worlds, towns and dungeons that look made by hand.
 |---|---|
 | Ubuntu 22.04, Debian 12 or newer | `.deb` |
 | Other Linux | `.tar.gz` |
-| Windows <!-- which versions: to be tried --> | `.msi`, or `.zip` to run without installing |
+| Windows <!-- Windows 11 was tried, Windows 10 not yet. --> | `.msi`, or `.zip` to run without installing |
 | Mac with Apple silicon | `.dmg` |
 
 `SHA256SUMS.txt` lets you check that a download arrived whole.

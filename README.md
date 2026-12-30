@@ -26,7 +26,7 @@ The first version is out as a **candidate**: good enough to use, and not yet tri
 
 | System | File | What to do |
 |---|---|---|
-| Windows 10 or 11 <!-- to be tried --> | `.msi` | Open it. If Windows says "protected your PC", press **More info**, then **Run anyway** |
+| Windows 10 or 11 | `.msi` | Open it. If Windows says "protected your PC", press **More info**, then **Run anyway** |
 | Windows, without installing | `.zip` | **Extract All**, then open `fantasymapcraft.exe` |
 | Mac with Apple silicon <!-- to be tried --> | `.dmg` | Drag it to Applications and open it there. The first time, allow it under **System Settings → Privacy & Security → Open Anyway** ([step by step](docs/manual/Install-on-a-Mac.md)) |
 | Ubuntu 22.04, Debian 12 or newer | `.deb` | Open it with your software installer, or `sudo apt install ./` and the file's name |

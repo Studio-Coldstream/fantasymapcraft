@@ -7,7 +7,7 @@ publishes. The Mac script signs ad hoc, without an Apple certificate.
 | System | Script | Makes | State |
 |---|---|---|---|
 | Linux | `linux/package.sh` | `.tar.gz`, `.deb`; an AppImage and its runtime's source when asked | built and tried |
-| Windows | `windows/package.sh`, run on Linux | an installer (`.msi`), a portable `.zip` | built; the zip tried on Windows, the installer only under Wine |
+| Windows | `windows/package.sh`, run on Linux | an installer (`.msi`), a portable `.zip` | built; the zip tried on Windows, 0.2.0-rc.2's installer by hand on Windows 11 |
 | macOS | `macos/package.sh`, run on an Apple silicon Mac | `.app` in a `.dmg` and `.zip` | built and tried on a Mac by script (signature, opening the image, all three kinds of map); nobody has sat at its window yet |
 | A browser | `web/package.sh` | a folder for a web server, as `.tar.gz` | built, and tried in Chromium and Firefox |
 

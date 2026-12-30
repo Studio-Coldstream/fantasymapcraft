@@ -9,7 +9,7 @@ released yet. Publishing, signing, paid hosted runs and the freeze of the map fo
 | What | State |
 |---|---|
 | The map format is final: `DRAFT` in `crates/format/src/bundle.rs` is false, with golden files of version 1 | done on 29 December 2026 |
-| Packages for Linux, Windows and macOS (`packaging/README.md`) | built for all three (0.2.0-rc.1, 29 December 2026); on Windows the portable program was tried by hand in an earlier build and the installer only under Wine, on macOS everything by script, and nobody has sat at its window yet |
+| Packages for Linux, Windows and macOS (`packaging/README.md`) | built for all three (0.2.0-rc.2, 30 December 2026); on Windows 11 the owner installed it and tried it by hand on 31 December 2026, on macOS everything by script, and nobody has sat at its window yet |
 | The app's id, `studio.coldstream.fantasymapcraft`, and the type of its files, `application/vnd.coldstream.fantasymapcraft+zip` | chosen by the owner; neither can change after the first release |
 | The repository is where it stays ("When the repository moves", below) | moved on 29 December 2026 to `Studio-Coldstream/fantasymapcraft`; still private, the owner makes it public |
 | The key that signs updates, its public half in the program one version before the first signed release ("Signing a release", below) | made by the owner on 29 December 2026, with a spare; both public halves are in the version after 0.1.5, so the release after that one is the first a program installs by itself |
